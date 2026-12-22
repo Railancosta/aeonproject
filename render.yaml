@@ -2,7 +2,7 @@ services:
   - type: web
     name: aeonproject
     runtime: static
-    plan: free
+  
     buildCommand: echo "AEON Project static site - no build step"
     staticPublishPath: .
     routes:
