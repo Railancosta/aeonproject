@@ -1,0 +1,1162 @@
+[
+  {
+    "counterevidence": "Some species show apparently programmed death, such as semelparous salmon or octopus after reproduction, proving that programmed life-history strategies exist in nature. Developmental pathways such as mTOR and IGF-1 also continue into adulthood and may actively drive aging-like phenotypes. These observations challenge a purely passive damage account, although they do not prove a human death program. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Foundations of aging biology",
+    "endpoints": [
+      "Median and maximum lifespan",
+      "Frailty and multimorbidity burden",
+      "Tissue DNA-damage and proteotoxicity markers"
+    ],
+    "evidence": "In humans, mortality and multimorbidity rise exponentially with age without a single deterministic switch, and identical-age individuals differ widely in function. In animals, altering maintenance pathways such as insulin signaling, autophagy or DNA repair changes lifespan in worms, flies and mice. In cells, accumulated DNA damage, senescence and proteotoxic stress impair function. No human study has identified a programmed aging timer whose blockade safely extends healthy life. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "B — human observational + animal causal",
+    "experiment": "Use genetically diverse mice randomized to enhanced DNA-repair or proteostasis interventions versus vehicle, with blinded assessment and pre-registered outcomes. Measure lifespan, frailty, cognition, cancer incidence, tissue damage markers and cause of death. Include young and old start ages, both sexes, and replication in a second strain. A programmed-clock model predicts abrupt synchronized failure; a damage-maintenance model predicts graded, tissue-specific delays proportional to reduced damage burden. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "Discovery of a conserved human pathway whose late-life inhibition prevents aging across tissues without reducing damage would falsify the purely damage-maintenance framing.",
+    "hypothesis": "Human aging results mainly from accumulated molecular damage and declining maintenance, not from an evolved program that actively causes death at a fixed age.",
+    "id": 1,
+    "mechanism": "Selection weakens with age because fewer individuals remain alive to reproduce, so late-acting harmful effects are purged inefficiently. Damage to DNA, proteins, lipids and organelles accumulates while repair, turnover and immune surveillance become less effective. The result is rising vulnerability across many systems rather than activation of one master death switch. Interventions should therefore slow damage, improve repair or restore resilience, and benefits should appear across multiple age-related outcomes.",
+    "predictions": [
+      "Improving repair capacity will delay several age-related diseases together rather than only one disease.",
+      "Aging rate will vary with damage exposure and maintenance capacity between genetically similar individuals.",
+      "No single gene knockout will abolish human aging without major developmental or cancer trade-offs."
+    ],
+    "references": [
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe",
+      "Kirkwood TBL, 1977, Nature, Evolution of ageing",
+      "Medawar PB, 1952, An Unsolved Problem of Biology, H.K. Lewis"
+    ],
+    "risks": "Overstating that aging is fully malleable can encourage unproven interventions. Enhancing repair or growth pathways may increase cancer, alter development or create tissue-specific harms. Claims must separate lifespan in model organisms from human healthspan, and Homo Aeternus must remain a research horizon, not a promise. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "aging-not-programmed-death",
+    "title": "Aging Is Not a Programmed Death Clock"
+  },
+  {
+    "counterevidence": "Some long-lived species combine high fecundity with long life, including many fish and trees, weakening a simple fixed-energy model. Resource acquisition varies between individuals, masking trade-offs. In humans, modern nutrition and medicine decouple reproduction from survival, and associations between parity and longevity are inconsistent across populations and sexes. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Foundations of aging biology",
+    "endpoints": [
+      "Lifespan and healthspan",
+      "DNA-repair and immune markers",
+      "Lifetime reproductive output"
+    ],
+    "evidence": "In fruit flies, selection for late reproduction extends lifespan and often reduces early fecundity, a classic animal result. In mice, dwarf and growth-hormone-deficient models live longer but have altered fertility and body size. Human observational studies link higher parity with shorter lifespan in some historical cohorts, but confounding by socioeconomic status, infection and maternal mortality is substantial. Cell studies show resource competition between proliferation and stress resistance. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "B — human observational + animal causal",
+    "experiment": "Randomize female mice to controlled breeding intensities with matched nutrition, housing and pathogen exposure, plus non-breeding controls. Track lifetime reproductive output, DNA damage, immune function, frailty, disease and lifespan, with blinded pathology. Repeat under abundant and restricted diets to test resource dependence. Pre-register whether effects persist after adjusting for body mass and litter size, and replicate in a genetically diverse stock. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "If increased reproductive effort never reduces maintenance or lifespan across resource conditions in controlled animal studies, the disposable-soma prediction fails in that system.",
+    "hypothesis": "Organisms allocate finite energy between reproduction and somatic maintenance, so increased early reproduction reduces investment in repair and accelerates later aging.",
+    "id": 2,
+    "mechanism": "Energy and biosynthetic capacity used for growth, mating and offspring cannot simultaneously fund DNA repair, protein turnover, immune defense and tissue renewal. Evolution favors allocation that maximizes lifetime reproductive success, not indefinite survival. When extrinsic mortality is high, heavy investment in a long-lived soma yields little fitness benefit. When mortality is low, greater maintenance evolves. The theory predicts measurable trade-offs that can shift with nutrition, reproductive effort and ecological risk.",
+    "predictions": [
+      "Experimentally increasing reproductive effort will reduce repair markers and shorten lifespan under controlled nutrition.",
+      "Selection for late-life reproduction will increase maintenance investment and lifespan in model organisms.",
+      "Trade-offs will be strongest under resource limitation and weaker when resources are abundant."
+    ],
+    "references": [
+      "Kirkwood TBL and Holliday R, 1979, Proceedings of the Royal Society B, The evolution of ageing and longevity",
+      "Rose MR, 1984, Evolution, Laboratory evolution of postponed senescence in Drosophila melanogaster",
+      "Westendorp RGJ and Kirkwood TBL, 1998, Nature, Human longevity at the cost of reproductive success"
+    ],
+    "risks": "Applying trade-off logic to human reproductive choices would be ethically inappropriate and scientifically unjustified. Animal findings may not translate because human life history, medicine and social support differ. Interventions suppressing reproduction or growth could harm fertility, bone, muscle and metabolism, so human claims require direct evidence. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "disposable-soma-theory",
+    "title": "Disposable Soma: Maintenance Versus Reproduction Trade-Offs"
+  },
+  {
+    "counterevidence": "Not every aging pathway shows an early benefit, and some longevity interventions improve both early function and late survival in animals. Pleiotropy can also be synergistic, with benefits at all ages. Human genetic associations are often small, context-dependent and confounded, so invoking antagonistic pleiotropy after the fact risks becoming an unfalsifiable explanation. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Foundations of aging biology",
+    "endpoints": [
+      "Age-specific treatment effects",
+      "Cancer and wound-healing incidence",
+      "Frailty, cognition and lifespan"
+    ],
+    "evidence": "In mice, increased p53 activity can suppress tumors but accelerate aging-like phenotypes in some models. Cellular senescence aids wound healing and tumor suppression in animals, yet persistent senescent cells drive inflammation and dysfunction. Human variants affecting growth and reproduction show associations with both fertility and later disease, although causal proof is limited. Cell experiments confirm that senescence programs arrest damaged cells while secreting inflammatory factors. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "B — human observational + animal causal",
+    "experiment": "Use inducible mouse models to modulate a candidate pathway, such as senescence signaling or mTOR activity, at young, middle and old ages. Include vehicle, early-only, late-only and continuous-treatment arms, both sexes and blinded outcomes. Measure fertility, growth, cancer, wound healing, frailty, cognition and lifespan. The hypothesis predicts a significant age-by-treatment interaction, with early harm and late benefit for the same intervention. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "If pathway modulation has identical effects regardless of age and no early fitness benefit is detectable, antagonistic pleiotropy does not explain that pathway.",
+    "hypothesis": "Some genes and pathways increase fitness early in life through growth, reproduction or tumor suppression, but cause aging-related harm later when selection is weaker.",
+    "id": 3,
+    "mechanism": "A variant that improves early survival or fertility can spread even if it damages tissues decades later, because its fitness benefit occurs before its cost. Growth signaling, inflammation, cellular senescence and p53-mediated tumor suppression illustrate this pattern. Early, these processes support development, wound healing and cancer prevention. Later, chronic activation promotes metabolic disease, tissue dysfunction and frailty. Timing therefore determines whether the same pathway is protective or harmful.",
+    "predictions": [
+      "Late-life inhibition of a pleiotropic pathway will help even when early inhibition harms development or fertility.",
+      "Variants increasing early reproductive success will show enrichment for late-life disease associations.",
+      "Transient, tissue-targeted modulation will outperform lifelong systemic suppression in safety."
+    ],
+    "references": [
+      "Williams GC, 1957, Evolution, Pleiotropy, natural selection, and the evolution of senescence",
+      "Tyner SD et al., 2002, Nature, p53 mutant mice that display early ageing-associated phenotypes",
+      "Campisi J, 2013, Nature Reviews Molecular Cell Biology, Aging, cellular senescence, and cancer"
+    ],
+    "risks": "Blocking protective pathways can increase cancer, impair healing or reduce fertility. Timing, dose and tissue specificity are critical, and mouse timing may not map to humans. Public communication must avoid implying that a youthful pathway is simply bad or that suppressing it will produce indefinite life. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "antagonistic-pleiotropy",
+    "title": "Antagonistic Pleiotropy: Early Benefits, Late Costs"
+  },
+  {
+    "counterevidence": "Antagonistic pleiotropy and disposable-soma mechanisms also explain aging and may dominate in some species. Human late-life selection is not zero because grandparents can improve descendant survival. Detecting purely late-acting germline mutations is difficult, and many age-related variants also affect earlier traits, blurring the distinction between theories. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Foundations of aging biology",
+    "endpoints": [
+      "Age-specific fitness decline",
+      "Accumulated deleterious variant burden",
+      "Rescue after outcrossing"
+    ],
+    "evidence": "In Drosophila, inbreeding depression increases with age for fitness traits, consistent with late-acting recessive mutations. Mutation-accumulation lines in worms and flies show declining late-life performance. Human genome-wide studies find many disease variants with age-dependent effects, and rare-variant burden contributes to late-onset disorders. Somatic mutations accumulate in human blood and tissues with age, sometimes expanding clonally and increasing disease risk. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "B — human observational + animal causal",
+    "experiment": "Maintain replicated Drosophila mutation-accumulation and control lines under identical conditions for many generations, minimizing selection. Measure age-specific survival, fecundity, stress resistance and gene expression, then sequence genomes to identify accumulated variants. Cross lines to test recessivity and rescue. Pre-register age-by-line interactions and replicate across independent lines. Parallel human analyses can test age-dependent rare-variant burden in large sequenced cohorts with careful ancestry control. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "If mutation-accumulation lines show no greater late-life than early-life fitness decline across replicates, mutation accumulation is not supported in that system.",
+    "hypothesis": "Deleterious mutations whose effects appear only late in life accumulate because natural selection is too weak at those ages to eliminate them efficiently.",
+    "id": 4,
+    "mechanism": "The force of selection declines after peak reproduction because fewer future offspring are affected by late survival. Mutations causing disease only in old age therefore persist at higher frequencies than mutations harming juveniles. Different late-acting mutations can affect different tissues, producing heterogeneous aging phenotypes. This selection shadow also permits germline and somatic genetic variation to contribute to age-related disease without requiring an aging program. Inbreeding should expose recessive late-acting effects more strongly.",
+    "predictions": [
+      "Inbreeding depression for fitness will increase with age in controlled animal populations.",
+      "Late-onset disease will show greater rare-variant and recessive burden than early-onset disease.",
+      "Somatic mutation burden will predict tissue dysfunction independently of chronological age."
+    ],
+    "references": [
+      "Medawar PB, 1952, An Unsolved Problem of Biology, H.K. Lewis",
+      "Hughes KA et al., 2002, Evolution, A test of evolutionary theories of aging",
+      "Jaiswal S et al., 2014, New England Journal of Medicine, Age-related clonal hematopoiesis associated with adverse outcomes"
+    ],
+    "risks": "Genetic explanations can be misused for deterministic or discriminatory claims about individuals. Most aging risk is polygenic, environmental and stochastic, not a single mutation. Somatic-mutation interventions could damage stem cells or increase cancer if applied without precise targeting and long-term monitoring. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "mutation-accumulation-theory",
+    "title": "Mutation Accumulation and the Selection Shadow"
+  },
+  {
+    "counterevidence": "Mortality deceleration at very old ages may reflect heterogeneity and selective survival rather than reliability limits. Gompertz parameters vary by cohort, cause of death and environment, so the law is descriptive rather than mechanistic. Some interventions in animals extend lifespan substantially, suggesting that specific pathways can have larger effects than a diffuse-failure model expects. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Foundations of aging biology",
+    "endpoints": [
+      "Mortality acceleration parameters",
+      "Multi-system physiological reserve",
+      "Cause-of-death heterogeneity"
+    ],
+    "evidence": "Human mortality approximately follows Gompertz exponential increase through much of adult life in many populations, though deceleration occurs at extreme ages. Animal studies show multi-system decline rather than one universal cause of death. Engineering reliability models reproduce mortality patterns when redundancy declines. Cell and tissue studies demonstrate reserve capacity, such as renal and pulmonary reserve, that masks damage until thresholds are crossed. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "B — human observational + animal causal",
+    "experiment": "Follow genetically diverse mice longitudinally with repeated measures of cardiac, renal, immune, metabolic and neuromuscular reserve, then record lifespan and pathology. Randomize animals to single-system versus multi-system maintenance interventions. Fit pre-registered reliability and Gompertz models and test whether reserve loss mediates mortality acceleration. Validate predictions in an independent cohort and compare against chronological-age-only models using out-of-sample performance. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "If one component explains nearly all mortality acceleration and fixing it abolishes exponential aging, diffuse reliability loss is not the dominant mechanism.",
+    "hypothesis": "Exponentially rising mortality with age emerges from many redundant subsystems failing over time, so improving the weakest components should flatten late-life mortality acceleration.",
+    "id": 5,
+    "mechanism": "Complex organisms contain redundant cells, organs and repair pathways that initially compensate for random damage. As redundancy is exhausted, small additional failures produce disproportionate functional loss. Reliability theory models aging as progressive loss of backup capacity in systems with many components. This explains why mortality accelerates even if individual damage events occur at roughly constant rates. It predicts heterogeneous failure modes and diminishing returns from fixing only one component.",
+    "predictions": [
+      "Single-system interventions will show diminishing returns unless multiple failure modes are addressed.",
+      "Measures of physiological reserve will predict mortality better than single biomarkers.",
+      "Mortality acceleration will correlate with loss of redundancy across organ systems."
+    ],
+    "references": [
+      "Gompertz B, 1825, Philosophical Transactions of the Royal Society, On the nature of the function expressive of the law of human mortality",
+      "Gavrilov LA and Gavrilova NS, 2001, Journal of Theoretical Biology, The reliability theory of aging and longevity",
+      "Vaupel JW et al., 1998, Science, Biodemographic trajectories of longevity"
+    ],
+    "risks": "Mathematical models can create false precision about maximum lifespan or intervention effects. Human mortality patterns reflect medicine, behavior and inequality, not biology alone. Multi-system interventions multiply safety risks and require staged testing rather than simultaneous unproven treatments. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "gompertz-mortality-reliability",
+    "title": "Gompertz Mortality and Reliability Theory"
+  },
+  {
+    "counterevidence": "Oxidative damage markers rise with age in many tissues, and some targeted mitochondrial antioxidants improve function in animals. Failure of oral vitamins may reflect poor targeting, wrong timing or inadequate dose rather than irrelevance of redox biology. Conversely, reactive species can extend lifespan through hormesis in worms, complicating simple damage models. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Foundations of aging biology",
+    "endpoints": [
+      "Mitochondrial oxidative damage",
+      "Muscle and cognitive function",
+      "Lifespan and cancer incidence"
+    ],
+    "evidence": "Early animal correlations between metabolic rate and lifespan were confounded by body size and phylogeny. In mice, overexpressing some antioxidant enzymes gives inconsistent lifespan effects, while mitochondrial mutator mice age prematurely. Human randomized trials of vitamin E and beta-carotene generally did not extend life and sometimes increased harm. Cell studies show localized oxidative damage and signaling effects that depend strongly on dose and compartment. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "B — human observational + animal causal",
+    "experiment": "Randomize aged mice to mitochondria-targeted redox modulation, systemic antioxidant, exercise, combined treatment or vehicle, with blinded functional testing. Measure compartment-specific reactive species, mitochondrial respiration, DNA and protein oxidation, muscle and cognitive function, cancer and lifespan. Include dose-response arms to detect hormesis and harm. Pre-register primary endpoints and replicate in both sexes and a second genetic background before any human translation. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "If global antioxidant suppression dose-dependently extends healthy lifespan without impairing adaptation, the localized-signaling hypothesis is wrong.",
+    "hypothesis": "Reactive oxygen species contribute to aging through localized damage and signaling disruption, but total metabolic rate or global antioxidant supplementation does not determine lifespan.",
+    "id": 6,
+    "mechanism": "Mitochondria and enzymes generate superoxide, hydrogen peroxide and other reactive species during normal metabolism. At low levels these molecules regulate signaling, immunity and adaptation; at high or mislocalized levels they oxidize DNA, proteins and lipids. Aging may reflect declining quality control and redox compartmentalization rather than simply faster metabolism. Effective interventions would restore specific redox circuits instead of indiscriminately scavenging all reactive species, which could block beneficial stress responses.",
+    "predictions": [
+      "Compartment-targeted redox repair will outperform systemic antioxidant vitamins on tissue function.",
+      "Oxidative damage in specific organelles will predict dysfunction better than whole-blood antioxidant capacity.",
+      "Suppressing physiological reactive species will blunt exercise and stress adaptations."
+    ],
+    "references": [
+      "Harman D, 1956, Journal of Gerontology, Aging: a theory based on free radical and radiation chemistry",
+      "Bjelakovic G et al., 2007, JAMA, Mortality in randomized trials of antioxidant supplements for primary and secondary prevention",
+      "Trifunovic A et al., 2004, Nature, Premature ageing in mice expressing defective mitochondrial DNA polymerase"
+    ],
+    "risks": "High-dose antioxidants can increase mortality or cancer in some human contexts and interfere with therapies. Redox manipulation may impair immunity, wound healing or exercise benefits. Marketing oxidative-stress tests as direct measures of biological age exceeds current evidence. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "oxidative-stress-rate-of-living",
+    "title": "Oxidative Stress: Damage Signal, Not Simple Rate of Living"
+  },
+  {
+    "counterevidence": "Inflammation is also essential for infection defense, wound repair and cancer surveillance, and some centenarians maintain high inflammatory markers with compensatory anti-inflammatory responses. Biomarker associations may reflect existing disease rather than cause. Broad anti-inflammatory drugs have produced mixed results and serious adverse effects in older adults. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Foundations of aging biology",
+    "endpoints": [
+      "IL-6 and CRP change",
+      "Physical and cognitive function",
+      "Serious infection rate"
+    ],
+    "evidence": "In humans, IL-6 and C-reactive protein predict frailty, cardiovascular events, disability and mortality in large cohorts. The CANTOS trial showed IL-1 beta blockade reduced cardiovascular events in selected patients, supporting causal inflammatory pathways, though infection risk rose. In mice, inhibiting NLRP3 or removing senescent cells improves metabolic and tissue function. Cell studies identify senescence-associated secretory phenotype factors as potent inflammatory drivers. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "A — human causal",
+    "experiment": "Conduct a randomized, placebo-controlled trial in older adults with elevated IL-6 but no active infection, testing a targeted anti-inflammatory intervention with pre-registered safety stopping rules. Measure inflammatory markers, gait speed, muscle mass, cognition, insulin sensitivity, infection and hospitalization over at least twelve months. Stratify by baseline inflammation and frailty. Require independent data monitoring and do not claim lifespan extension from short-term biomarker changes. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "If sustained reduction of target inflammation produces no functional benefit across high-inflammation subgroups, chronic inflammation is not a sufficient causal driver in that context.",
+    "hypothesis": "Persistent low-grade inflammation, driven by senescent cells, damaged mitochondria, gut permeability and immune remodeling, causally accelerates multiple age-related diseases.",
+    "id": 7,
+    "mechanism": "Aging tissues accumulate damage-associated molecular patterns, senescent cells secreting inflammatory factors, dysfunctional mitochondria releasing DNA, and altered gut barriers allowing microbial products into circulation. Innate immune sensors such as the NLRP3 inflammasome remain chronically activated. Cytokines including IL-6, IL-1 beta and TNF impair insulin signaling, muscle maintenance, vascular function and brain health. This creates a self-reinforcing loop in which inflammation causes damage and damage sustains inflammation.",
+    "predictions": [
+      "Reducing senescent-cell or inflammasome activity will lower IL-6 and improve multi-system function.",
+      "Inflammatory burden will predict multimorbidity better than any single cytokine alone.",
+      "Benefits will be greatest in people with high baseline inflammation and preserved immune competence."
+    ],
+    "references": [
+      "Franceschi C et al., 2000, Annals of the New York Academy of Sciences, Inflamm-aging: an evolutionary perspective on immunosenescence",
+      "Ridker PM et al., 2017, New England Journal of Medicine, Antiinflammatory therapy with canakinumab for atherosclerotic disease",
+      "Youm YH et al., 2013, Nature Medicine, Canonical Nlrp3 inflammasome links systemic low-grade inflammation to functional decline in aging"
+    ],
+    "risks": "Immunosuppression increases infection, may impair vaccination and cancer surveillance, and can mask fever. Older adults often have polypharmacy and kidney or liver impairment. Anti-inflammatory treatment must be indication-specific and medically supervised, not a general anti-aging prescription. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "inflammaging",
+    "title": "Inflammaging: Chronic Sterile Inflammation Drives Multimorbidity"
+  },
+  {
+    "counterevidence": "Immune aging varies widely; some older adults maintain robust responses, and memory immunity can remain protective for decades. Cytomegalovirus associations may reflect socioeconomic exposure or existing disease. Rejuvenating immunity could increase autoimmunity or lymphoproliferation, and thymic regrowth in humans remains experimental with limited long-term data. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Foundations of aging biology",
+    "endpoints": [
+      "Naive T-cell count and receptor diversity",
+      "Vaccine antibody and T-cell response",
+      "Infection clearance and autoimmunity"
+    ],
+    "evidence": "In humans, older adults show reduced naive T-cell counts, narrower T-cell receptor diversity, weaker vaccine responses and higher infection mortality. Cytomegalovirus seropositivity associates with immune remodeling and frailty in observational studies. In mice, aged hematopoietic stem cells transplanted into young recipients reproduce immune defects, proving cell-intrinsic aging. Cell studies show altered chromatin and polarity in aged stem cells. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "B — human observational + animal causal",
+    "experiment": "Randomize aged mice to hematopoietic stem-cell rejuvenation, thymic regeneration, anti-inflammatory treatment or control, then challenge with a novel vaccine antigen and controlled infection model. Measure naive and memory subsets, receptor diversity, antibody affinity, pathogen clearance, autoimmunity and survival, with blinded analysis. Include young controls and both sexes. Human translation requires phased trials using vaccine response as an endpoint before infection outcomes. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "If restoring naive diversity does not improve novel-antigen responses in aged animals, repertoire narrowing is not the limiting mechanism.",
+    "hypothesis": "Thymic involution, hematopoietic stem-cell aging and chronic antigen exposure narrow immune repertoire diversity, increasing infection, cancer and vaccine failure with age.",
+    "id": 8,
+    "mechanism": "The thymus shrinks after puberty, reducing production of naive T cells with new antigen specificities. Hematopoietic stem cells acquire DNA damage, epigenetic changes and myeloid bias, producing relatively more innate inflammatory cells and fewer lymphocytes. Persistent viruses such as cytomegalovirus expand memory clones that crowd repertoire space. The aged immune system therefore responds slowly to new threats while maintaining chronic inflammation, a combination that raises infection and tissue-damage risk.",
+    "predictions": [
+      "Naive T-cell diversity will predict vaccine response better than chronological age.",
+      "Restoring hematopoietic stem-cell function will improve response to novel antigens in aged animals.",
+      "Reducing chronic inflammatory signaling will improve lymphoid output without increasing autoimmunity."
+    ],
+    "references": [
+      "Nikolich-Zugich J, 2018, Nature Immunology, The twilight of immunity: emerging concepts in aging of the immune system",
+      "Rossi DJ et al., 2005, Nature, Cell intrinsic alterations underlie hematopoietic stem cell aging",
+      "Fahy GM et al., 2019, Aging Cell, Reversal of epigenetic aging and immunosenescent trends in humans"
+    ],
+    "risks": "Immune rejuvenation can provoke autoimmunity, cytokine toxicity or malignant transformation of stem cells. Gene editing and transplantation carry substantial risks. Vaccine and infection prevention remain proven strategies and should not be displaced by speculative immune-reset claims. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "immunosenescence",
+    "title": "Immunosenescence and Loss of Immune Diversity"
+  },
+  {
+    "counterevidence": "Progeroid syndromes are segmental and may not represent normal aging mechanisms. Some long-lived species tolerate substantial DNA damage through better downstream responses rather than fewer lesions. Enhancing repair could preserve mutated cells that should be eliminated, potentially increasing cancer, and mutation burden alone poorly predicts function in some tissues. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Hallmarks of aging",
+    "endpoints": [
+      "DNA lesion and mutation burden",
+      "Stem-cell regenerative function",
+      "Cancer incidence and lifespan"
+    ],
+    "evidence": "Humans with progeroid DNA-repair disorders such as Werner syndrome and Hutchinson-Gilford progeria show premature aging features, though not identical to normal aging. In mice, defects in ERCC1, Ku80 or mitochondrial DNA polymerase accelerate aging phenotypes. Human tissues accumulate somatic mutations and structural variants with age. Cell studies show persistent DNA-damage foci activating p53, p21 and inflammatory senescence programs. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "B — human observational + animal causal",
+    "experiment": "Use aged mice with inducible enhancement of a defined repair pathway in specific tissues, compared with inactive-enzyme controls. Measure lesion burden by sequencing and imaging, stem-cell function, senescence, cancer, frailty and lifespan under blinded assessment. Include DNA-damaging challenge and recovery phases to test repair capacity. Pre-register tissue-specific endpoints and monitor tumor incidence as a primary safety outcome throughout life. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "If reducing verified DNA damage does not improve tissue function or delay aging phenotypes, genomic instability is not causal in that tissue context.",
+    "hypothesis": "Accumulating nuclear and mitochondrial DNA damage, with declining repair fidelity, causally contributes to stem-cell dysfunction, senescence, cancer and tissue aging.",
+    "id": 9,
+    "mechanism": "Endogenous metabolism, replication errors, radiation and chemicals continually damage DNA through breaks, base lesions and crosslinks. Repair systems including base-excision, nucleotide-excision, homologous recombination and non-homologous end joining decline or become error-prone with age. Unrepaired damage triggers senescence, apoptosis, mutations and chromosomal instability. In stem cells, this reduces regenerative capacity; in differentiated cells, it alters transcription and metabolism. Damage signaling itself can drive inflammation and tissue dysfunction.",
+    "predictions": [
+      "Tissue DNA-damage burden will predict stem-cell dysfunction independently of age.",
+      "Improving repair fidelity will delay senescence and functional decline in aged animals.",
+      "Combined damage and repair-capacity measures will outperform mutation counts alone as biomarkers."
+    ],
+    "references": [
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe",
+      "Niedernhofer LJ et al., 2006, Nature, A new progeroid syndrome reveals that genotoxic stress suppresses the somatotroph axis",
+      "Vijg J and Dong X, 2020, Cell, Pathogenic mechanisms of somatic mutation and genome mosaicism in aging"
+    ],
+    "risks": "Manipulating DNA repair or p53 signaling can increase cancer or developmental defects. Gene therapy delivery may cause insertional mutagenesis and immune reactions. Commercial DNA-damage tests rarely prove clinical utility, and results should not guide unproven treatments. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "genomic-instability",
+    "title": "Genomic Instability as a Primary Aging Driver"
+  },
+  {
+    "counterevidence": "Laboratory mice have much longer telomeres than humans, limiting translation. Blood telomere length is influenced by cell composition, genetics and measurement error, and longer telomeres associate with higher cancer risk in Mendelian randomization studies. Many post-mitotic tissues age without substantial telomere shortening, so telomeres cannot explain all aging. Alternative explanations and context dependence must be tested rather than assumed away in rigorous analyses.",
+    "domain": "Hallmarks of aging",
+    "endpoints": [
+      "Shortest telomere length and dysfunction foci",
+      "Stem-cell and organ regeneration",
+      "Tumor incidence and lifespan"
+    ],
+    "evidence": "Humans with inherited telomerase or shelterin mutations develop bone-marrow failure, pulmonary fibrosis and liver disease, proving causal importance in regenerative tissues. Leukocyte telomere length associates with mortality and cardiovascular disease in observational cohorts, with modest effect sizes. In mice, telomerase deficiency accelerates aging phenotypes and reactivation can reverse some tissue degeneration. Cell experiments show telomere dysfunction foci trigger senescence even without extreme shortening. These lines of evidence are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication.",
+    "evidence_grade": "B — human observational + animal causal",
+    "experiment": "Use telomere-short mice randomized to transient, tissue-targeted telomerase activation versus inactive control, with long-term tumor surveillance. Measure shortest telomeres, dysfunction foci, stem-cell function, blood counts, lung and liver regeneration, frailty and lifespan. Include cancer-prone and cancer-resistant backgrounds to quantify trade-offs. Blind pathology assessment and pre-register stopping rules for malignancy before considering any human study. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication.",
+    "falsification": "If restoring telomere length in short-telomere tissues fails to restore regeneration, attrition is not the limiting cause there.",
+    "hypothesis": "Progressive telomere shortening in proliferative tissues triggers senescence and stem-cell exhaustion, contributing to aging when telomeres become critically short or dysfunctional.",
+    "id": 10,
+    "mechanism": "Telomeres are repetitive DNA-protein caps protecting chromosome ends. Because DNA polymerase cannot fully replicate chromosome termini, telomeres shorten with cell division unless telomerase extends them. Oxidative damage and replication stress accelerate loss. Critically short telomeres are recognized as DNA breaks, activating p53 and p21, causing senescence or apoptosis. In bone marrow, lung, liver and immune cells, this limits renewal, while telomerase reactivation can restore proliferation but raises cancer risk.",
+    "predictions": [
+      "Shortest-telomere burden in relevant stem cells will predict tissue failure better than mean blood length.",
+      "Transient telomerase activation will restore regeneration in telomere-short animals without immediate tumor increase.",
+      "Telomere dysfunction foci will predict senescence better than average telomere length."
+    ],
+    "references": [
+      "Blackburn EH et al., 2015, Nature Reviews Molecular Cell Biology, Human telomere biology: a contributory and interactive factor in aging, disease risks, and protection",
+      "Jaskelioff M et al., 2011, Nature, Telomerase reactivation reverses tissue degeneration in aged telomerase-deficient mice",
+      "Armanios M and Blackburn EH, 2012, Nature Reviews Genetics, The telomere syndromes"
+    ],
+    "risks": "Telomerase activation can immortalize precancerous cells and increase malignancy. Gene therapy may produce persistent expression beyond the intended window. Consumer telomere tests have variable accuracy and should not be used to sell telomerase activators with unproven human benefit. Independent safety monitoring and transparent reporting of adverse events are essential.",
+    "slug": "telomere-attrition",
+    "title": "Telomere Attrition Limits Regenerative Capacity"
+  },
+  {
+    "id": 11,
+    "slug": "epigenetic-alterations",
+    "title": "Epigenetic Alterations and Loss of Cellular Identity",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Age-related DNA methylation, histone and chromatin changes erode cell identity and gene regulation, and partial epigenetic reprogramming can restore function without erasing differentiation.",
+    "mechanism": "DNA methylation patterns, histone modifications, chromatin accessibility and nuclear architecture change with age in tissue-specific ways. These changes alter expression of stress-response, metabolic and identity genes, increase transcriptional noise and permit inappropriate activation of repetitive elements. Damage and altered metabolism feed into epigenetic drift. Partial reprogramming with Yamanaka factors aims to reset age-associated marks while stopping before pluripotency, preserving cell identity while restoring youthful gene-expression programs and regenerative capacity.",
+    "evidence": "In humans, methylation at specific CpG sites predicts chronological age with high accuracy across tissues, and epigenetic age acceleration associates with mortality and disease. In mice, in vivo partial reprogramming improved tissue regeneration and some aging phenotypes, while cyclic OSKM expression extended lifespan in a progeria model. Cell studies show reprogramming resets methylation age and heterochromatin. Human causal evidence that resetting epigenetic marks improves healthspan is still absent. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Epigenetic clocks may be biomarkers rather than drivers, recording damage and cell-composition changes without causing them. Reprogramming can cause teratomas, loss of identity, dysplasia and death in mice when expression is too strong or prolonged. Methylation changes differ by tissue and cell type, complicating a single rejuvenation target or universal clock interpretation. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Partial reprogramming will restore identity-gene expression before any loss of differentiation markers.",
+      "Epigenetic reset magnitude will correlate with functional recovery in aged tissues.",
+      "Transient, targeted epigenetic editing will be safer than systemic Yamanaka-factor expression."
+    ],
+    "experiment": "Randomize aged mice to transient partial reprogramming, inactive-factor control or vehicle, using tissue-specific inducible systems and dose escalation. Measure methylation age, chromatin accessibility, cell identity by single-cell sequencing, tissue function, regeneration after injury, tumor incidence and lifespan. Include young controls, both sexes and blinded pathology. Pre-register criteria for identity loss and malignancy, with long-term follow-up before any human consideration. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Epigenetic age and identity-gene expression",
+      "Tissue regeneration and function",
+      "Teratoma and cancer incidence"
+    ],
+    "falsification": "If epigenetic marks are reset without functional improvement, or function improves only after identity loss, partial reprogramming does not validate the hypothesis.",
+    "risks": "Reprogramming carries risks of cancer, teratoma, immune reactions to delivery vectors and irreversible identity changes. Epigenetic age tests are not proven surrogates for clinical benefit. Human application would require precise dosing, tissue targeting and years of cancer surveillance, not consumer rejuvenation claims. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Ocampo A et al., 2016, Cell, In vivo amelioration of age-associated hallmarks by partial reprogramming",
+      "Horvath S, 2013, Genome Biology, DNA methylation age of human tissues and cell types",
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 12,
+    "slug": "loss-of-proteostasis",
+    "title": "Loss of Proteostasis and Protein Aggregation",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Declining chaperone, proteasome and autophagy capacity allows misfolded proteins to accumulate, impairing cells and contributing to neurodegeneration, muscle loss and metabolic aging.",
+    "mechanism": "Cells maintain protein quality through chaperones that assist folding, the ubiquitin-proteasome system that degrades short-lived proteins, and autophagy that clears aggregates and organelles. Aging reduces heat-shock responses, proteasome activity and lysosomal function, while oxidative and glycation damage increases misfolding. Aggregates sequester essential factors, stress the endoplasmic reticulum and mitochondria, and spread between cells in some diseases. Long-lived neurons and muscle fibers are especially vulnerable because they cannot dilute damage by division.",
+    "evidence": "In humans, aggregated tau, amyloid, alpha-synuclein and TDP-43 characterize major neurodegenerative diseases, and proteostasis markers change in aged muscle and brain. In worms and mice, enhancing chaperones, proteasome subunits or autophagy can extend lifespan or improve function. Cell studies show that proteotoxic stress activates unfolded-protein responses and accelerates senescence. However, no human trial has proven that broadly enhancing proteostasis extends healthy lifespan. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Protein aggregates may sometimes be protective sequestration rather than the toxic species, with soluble oligomers causing harm. Enhancing degradation could remove needed proteins or support cancer-cell survival. Human diseases involve specific proteins and genetics, so a universal proteostasis decline may be consequence as much as cause of aging. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Proteasome and autophagy flux in muscle will predict strength decline independently of age.",
+      "Enhancing protein clearance will reduce aggregates and improve function in aged animals.",
+      "Aggregate burden plus clearance capacity will outperform aggregate burden alone as a biomarker."
+    ],
+    "experiment": "Randomize aged mice to a proteostasis-enhancing intervention, such as inducible chaperone or proteasome activation, versus inactive control in muscle and brain. Measure protein synthesis and degradation flux with isotope labeling, aggregate load, mitochondrial function, strength, cognition, cancer and lifespan. Use blinded assays, both sexes and dose-response arms. Pre-register whether functional improvement requires verified increased clearance rather than reduced protein production. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Protein degradation flux",
+      "Aggregate burden",
+      "Muscle strength and cognition"
+    ],
+    "falsification": "If verified increases in protein clearance do not reduce aggregates or improve function, loss of proteostasis is not limiting in that tissue.",
+    "risks": "Boosting protein turnover may aid tumors, alter immunity or disrupt essential signaling proteins. Proteasome and autophagy drugs can cause neuropathy, cytopenias and infection. Biomarkers of proteostasis in accessible human tissues remain limited, making dose selection and safety monitoring difficult. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe",
+      "Vilchez D et al., 2014, Nature Communications, Increased proteasome activity in human embryonic stem cells is regulated by PSMD11",
+      "Taylor RC and Dillin A, 2011, Cell, Aging as an event of proteostasis collapse"
+    ]
+  },
+  {
+    "id": 13,
+    "slug": "disabled-macroautophagy",
+    "title": "Disabled Macroautophagy and Lysosomal Failure",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Age-related decline in macroautophagy and lysosomal acidification impairs clearance of damaged mitochondria and aggregates, accelerating tissue dysfunction that autophagy restoration can delay.",
+    "mechanism": "Macroautophagy sequesters damaged organelles, protein aggregates and pathogens in autophagosomes that fuse with lysosomes for degradation. Aging reduces autophagy gene expression, lysosomal acidification and transcription factor EB activity in several tissues. Damaged mitochondria then persist, generating reactive species and releasing DNA that triggers inflammation. Lipofuscin accumulates in lysosomes, further impairing degradation. Restoring flux, not merely increasing autophagosome number, should improve quality control and metabolic flexibility.",
+    "evidence": "In mice, deletion of autophagy genes accelerates neurodegeneration, muscle wasting and aging-like phenotypes, while enhancing autophagy through Beclin-1 or TFEB improves function in some models. Spermidine, an autophagy inducer, extended lifespan in yeast, flies and mice in reported studies. Human observational studies link spermidine intake with lower mortality, but confounding is likely. Cell studies confirm lysosomal pH rises and flux declines with senescence. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Autophagy can support cancer survival, viral replication and excessive self-digestion, and its effects depend on tissue and disease stage. Static markers such as LC3 often misrepresent flux. Human trials of autophagy inducers for aging are lacking, and dietary associations cannot establish causality or optimal dose. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Autophagic flux, measured dynamically, will decline with age in human muscle and immune cells.",
+      "Restoring lysosomal acidification will improve mitochondrial quality and tissue function in aged animals.",
+      "Autophagy induction will benefit high-aggregate tissues more than low-damage tissues."
+    ],
+    "experiment": "Use aged mice expressing autophagy flux reporters, randomized to lysosomal-acidification restoration, autophagy induction, combined treatment or vehicle. Measure flux with and without lysosomal blockade, mitochondrial respiration, aggregate clearance, muscle and cognitive function, infection resistance, cancer and lifespan. Blind outcome assessment and include both sexes. Pre-register flux as the mechanistic endpoint so marker changes without clearance are not counted as success. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Autophagic flux and lysosomal pH",
+      "Mitochondrial quality and respiration",
+      "Function, cancer and lifespan"
+    ],
+    "falsification": "If restoring verified autophagic flux does not improve organelle quality or function, disabled macroautophagy is not a limiting driver in that context.",
+    "risks": "Systemic autophagy manipulation may promote tumor survival, alter immunity or damage tissues through excessive catabolism. Lysosomotropic drugs can injure retina, muscle and heart. Intermittent fasting or supplements marketed as autophagy activators lack proven human lifespan benefit and can harm frail older adults. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Madeo F et al., 2018, Science, Spermidine in health and disease",
+      "Rubinsztein DC et al., 2011, Nature Reviews Molecular Cell Biology, Autophagy and aging",
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 14,
+    "slug": "deregulated-nutrient-sensing-mtor-igf1",
+    "title": "Deregulated Nutrient Sensing: mTOR, IGF-1 and AMPK",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Chronic activation of growth-promoting nutrient pathways, especially mTOR and IGF-1 signaling with reduced AMPK activity, accelerates aging, while calibrated inhibition extends healthspan.",
+    "mechanism": "Nutrient sensors integrate amino acids, glucose, insulin and growth factors to decide between growth and maintenance. mTOR complex 1 stimulates protein synthesis and suppresses autophagy; IGF-1 and insulin signaling promote growth and reproduction; AMPK activates catabolism during energy stress. With aging and overnutrition, growth signaling may remain inappropriately high while stress responses weaken. Reducing mTOR or IGF-1 signaling shifts cells toward repair, autophagy and stress resistance, at potential cost to growth, fertility and immunity.",
+    "evidence": "In yeast, worms, flies and mice, reducing TOR or insulin/IGF signaling extends lifespan in many genetic models. Rapamycin extended lifespan in genetically heterogeneous mice even when started late in life. Humans with Laron syndrome, lacking growth-hormone receptor signaling, show low rates of cancer and diabetes in observational cohorts, though lifespan advantage is unproven. Cell studies confirm mTOR inhibition induces autophagy and reduces senescence-associated secretion. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "mTOR and IGF-1 are essential for muscle maintenance, wound healing, immunity and cognition, and inhibition can cause glucose intolerance, dyslipidemia, mouth ulcers and infection. Human rapamycin trials for aging are small and short. Effects vary by sex, strain, dose and timing, and lifelong pathway suppression may impair development and fertility. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Intermittent mTOR inhibition will preserve immune and muscle function better than continuous inhibition.",
+      "Benefit will correlate with autophagy and senescence-marker reduction, not weight loss alone.",
+      "Older adults with high growth-signaling activity will benefit more than those with low activity."
+    ],
+    "experiment": "Conduct a randomized, placebo-controlled trial of intermittent low-dose rapamycin or a rapalog in healthy older adults, with pre-registered dose, duration and safety monitoring. Measure vaccine response, infection, glucose and lipids, muscle mass and strength, cognition, inflammatory and senescence markers. Include independent data monitoring and stopping rules. Animal lifespan data justify testing function and safety, not claiming human life extension from biomarkers. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Vaccine response and infection rate",
+      "Muscle, metabolic and cognitive function",
+      "Adverse events and laboratory safety"
+    ],
+    "falsification": "If target engagement is achieved without functional benefit or with unacceptable metabolic and immune harm, calibrated mTOR inhibition fails as a human healthspan strategy.",
+    "risks": "Rapamycin is an immunosuppressant with risks of infection, pneumonitis, edema, dyslipidemia and impaired wound healing. Off-label anti-aging use lacks long-term human safety data. Nutrient-pathway manipulation in frail or sarcopenic older adults could worsen muscle loss and resilience. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Harrison DE et al., 2009, Nature, Rapamycin fed late in life extends lifespan in genetically heterogeneous mice",
+      "Guevara-Aguirre J et al., 2011, Science Translational Medicine, Growth hormone receptor deficiency is associated with a major reduction in pro-aging signaling, cancer, and diabetes in humans",
+      "Johnson SC et al., 2013, Nature, mTOR is a key modulator of ageing and age-related disease"
+    ]
+  },
+  {
+    "id": 15,
+    "slug": "mitochondrial-dysfunction",
+    "title": "Mitochondrial Dysfunction and Energy Failure",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Accumulating mitochondrial DNA mutations, defective mitophagy and altered dynamics reduce energy production and increase inflammatory signaling, contributing causally to aging phenotypes.",
+    "mechanism": "Mitochondria generate ATP, regulate calcium, synthesize metabolites and control apoptosis. Their DNA is exposed to reactive species and lacks protective histones, while replication errors accumulate. Aging impairs mitophagy, fusion-fission balance and mitochondrial biogenesis, allowing dysfunctional organelles to persist. Resulting ATP deficits affect brain, muscle, heart and stem cells; released mitochondrial DNA activates innate immunity; altered NAD and metabolite levels change epigenetic regulation. Quality control failure links energy decline to inflammation and senescence.",
+    "evidence": "Humans with mitochondrial DNA mutations develop premature multisystem disease, and aged human tissues accumulate clonally expanded mitochondrial deletions. Mitochondrial mutator mice show premature aging phenotypes, while improving mitophagy or NAD metabolism improves function in several animal models. Cell studies show defective mitochondria trigger senescence and inflammatory signaling. Human trials of NAD precursors raise NAD metabolites but have not proven lifespan or broad healthspan extension. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Mitochondrial reactive species can trigger beneficial hormesis, and some longevity models have increased mitochondrial activity rather than less damage. Mutator mice may exaggerate mutation load beyond normal aging. Supplement trials show biomarker changes without consistent functional benefit, and mitochondrial measures in blood may not reflect brain or muscle. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Mitophagy flux in muscle will predict exercise capacity and strength decline.",
+      "Restoring mitochondrial quality will improve function more than raising ATP alone.",
+      "Mitochondrial DNA release will correlate with inflammatory burden in aging tissues."
+    ],
+    "experiment": "Randomize aged mice to mitophagy enhancement, NAD precursor, combined treatment or vehicle, with tissue-specific mitochondrial reporters. Measure mitochondrial DNA mutation load, respiration, mitophagy flux, metabolomics, muscle endurance, cognition, inflammation, cancer and lifespan. Blind functional testing and include both sexes and dose response. Pre-register whether benefit requires improved mitochondrial quality rather than nonspecific weight or activity changes. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Mitochondrial respiration and mutation load",
+      "Muscle endurance and cognition",
+      "Inflammation and lifespan"
+    ],
+    "falsification": "If mitochondrial quality is verifiably restored without functional improvement, mitochondrial dysfunction is not limiting in that tissue and age group.",
+    "risks": "Mitochondrial enhancers may support tumor metabolism, alter redox signaling or interact with medicines. NAD precursors lack long-term human outcome data and can cause gastrointestinal or metabolic effects. Exercise remains a proven mitochondrial stimulus and should not be replaced by unproven supplements. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Trifunovic A et al., 2004, Nature, Premature ageing in mice expressing defective mitochondrial DNA polymerase",
+      "Sun N et al., 2016, Cell Metabolism, Measuring in vivo mitophagy",
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 16,
+    "slug": "cellular-senescence-sasp",
+    "title": "Cellular Senescence and the SASP",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Persistent senescent cells, through inflammatory secretions and tissue remodeling, drive aging dysfunction, and their selective removal or suppression improves healthspan.",
+    "mechanism": "Senescence is a stable cell-cycle arrest triggered by DNA damage, telomere dysfunction, oncogenes or stress. Senescent cells remain metabolically active and secrete cytokines, chemokines, proteases and growth factors known as the senescence-associated secretory phenotype. Acutely, this aids wound healing and tumor suppression by recruiting immune cells. Chronically, SASP spreads senescence, degrades extracellular matrix, impairs stem cells and sustains inflammation. Aging immune decline reduces senescent-cell clearance, allowing accumulation in multiple tissues.",
+    "evidence": "In mice, genetically clearing p16-positive senescent cells delayed aging phenotypes and extended lifespan in some models. Senolytic drugs improved function in aged or diseased mice and showed early signals in small human studies of diabetic kidney disease and pulmonary fibrosis. Human tissues accumulate senescence markers with age and disease. Cell studies define SASP composition and its paracrine effects on neighboring cells. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Senescence is heterogeneous; p16 and p21 also mark beneficial cell types, and removing them can impair wound healing, liver regeneration or blood-brain barrier integrity. Human senolytic trials are small, short and not powered for lifespan or major function. Some SASP components recruit immune clearance and may suppress tumors. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Senescent-cell burden in a tissue will predict local dysfunction and response to senolysis.",
+      "Intermittent senolytic dosing will improve function with less toxicity than continuous dosing.",
+      "SASP suppression will help when cell removal is unsafe or incomplete."
+    ],
+    "experiment": "Conduct a randomized, placebo-controlled trial of an intermittent senolytic regimen in older adults with a defined condition and measurable senescence biomarkers. Assess target engagement in accessible tissue, physical function, disease-specific endpoints, wound healing, blood counts, infection and cancer signals over extended follow-up. Use independent safety monitoring and pre-registered stopping rules. Animal lifespan results do not substitute for human efficacy and safety evidence. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Senescent-cell and SASP biomarkers",
+      "Physical and disease-specific function",
+      "Hematologic, wound and cancer safety"
+    ],
+    "falsification": "If senescent cells are verifiably reduced without functional benefit, or benefit occurs without target engagement, the causal senescence hypothesis fails for that indication.",
+    "risks": "Senolytics such as dasatinib and quercetin can cause cytopenias, bleeding, fluid retention and drug interactions. Removing senescent cells may impair healing or tumor surveillance. Long-term cancer and regeneration risks in healthy older adults are unknown, so preventive use remains experimental. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Baker DJ et al., 2016, Nature, Naturally occurring p16-positive cells shorten healthy lifespan",
+      "Kirkland JL and Tchkonia T, 2020, Journal of Internal Medicine, Senolytic drugs: from discovery to translation",
+      "Hickson LJ et al., 2019, EBioMedicine, Senolytics decrease senescent cells in humans: preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease"
+    ]
+  },
+  {
+    "id": 17,
+    "slug": "stem-cell-exhaustion",
+    "title": "Stem Cell Exhaustion and Regenerative Decline",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Aging stem cells lose self-renewal and differentiation balance through intrinsic damage and niche deterioration, causing impaired tissue repair that niche or stem-cell rejuvenation can partly restore.",
+    "mechanism": "Stem cells maintain blood, skin, gut, muscle and other tissues by balancing self-renewal with differentiation. DNA damage, epigenetic drift, mitochondrial dysfunction and altered polarity accumulate intrinsically. Extracellular matrix stiffening, inflammation, senescent niche cells and changed growth-factor signals further distort behavior. Aged hematopoietic stem cells become myeloid-biased; muscle satellite cells activate poorly; intestinal stem cells regenerate less effectively. Exhaustion therefore reflects both cell-intrinsic aging and a hostile microenvironment.",
+    "evidence": "In mice, aged hematopoietic stem cells transplanted into young recipients retain defects, proving intrinsic aging, while young niche signals can partly improve aged muscle stem cells. Human aging shows reduced vaccine responses, anemia risk, slower wound healing and clonal hematopoiesis. Cell studies identify epigenetic and metabolic changes in aged stem cells. No human therapy has proven broad stem-cell rejuvenation or lifespan extension. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Some stem-cell pools persist and function well into old age, and apparent exhaustion may reflect protective quiescence against cancer. Transplantation and culture can artifactually alter stem-cell behavior. Expanding stem cells risks clonal dominance, malignancy and ectopic tissue formation, especially when combined with growth factors or reprogramming. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Niche rejuvenation will improve aged stem-cell function without genetic modification of the cells.",
+      "Intrinsic epigenetic age of stem cells will predict regenerative capacity after transplantation.",
+      "Balanced differentiation, not stem-cell number alone, will correlate with tissue recovery."
+    ],
+    "experiment": "Use aged mice in a factorial design crossing young or aged stem cells with young or aged niches, plus niche-targeted anti-inflammatory or matrix treatment. Measure engraftment, lineage balance, tissue regeneration after injury, clonal diversity, tumor incidence and lifespan. Blind histology and include both sexes. Pre-register whether niche treatment rescues aged cells, distinguishing intrinsic from environmental mechanisms. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Stem-cell engraftment and lineage balance",
+      "Tissue regeneration after injury",
+      "Clonal diversity and tumor incidence"
+    ],
+    "falsification": "If neither young niche nor intrinsic rejuvenation restores balanced regeneration, stem-cell exhaustion is not reversible by those mechanisms in that tissue.",
+    "risks": "Stem-cell therapies can cause tumors, immune rejection, embolism, infection and unregulated clinic harms. Autologous does not mean safe. Human claims require controlled trials with long-term follow-up, standardized cell products and transparent reporting of adverse events. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Rossi DJ et al., 2005, Nature, Cell intrinsic alterations underlie hematopoietic stem cell aging",
+      "Conboy IM et al., 2005, Nature, Rejuvenation of aged progenitor cells by exposure to a young systemic environment",
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 18,
+    "slug": "altered-intercellular-communication",
+    "title": "Altered Intercellular Communication and Extracellular Vesicles",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Aging changes endocrine, neural, immune and extracellular-vesicle signaling so tissues receive pro-aging instructions, and restoring youthful communication improves multi-system function.",
+    "mechanism": "Cells coordinate through hormones, cytokines, metabolites, nerves and extracellular vesicles carrying proteins, lipids and RNA. Aging alters insulin, growth hormone, sex steroids, inflammatory mediators and vesicle cargo, while receptors and downstream signaling become resistant or hypersensitive. Senescent and damaged cells broadcast SASP and damage signals; healthy tissues lose trophic support. Heterochronic parabiosis experiments suggest circulating factors can influence stem cells, brain and muscle, although specific mediators and human relevance remain contested.",
+    "evidence": "In mice, young blood exposure or parabiosis improved muscle, liver and brain measures in several studies, while old blood impaired young tissues. Extracellular vesicles from young animals improved aging phenotypes in some models. Human observational studies link hormone and cytokine profiles with frailty and mortality. Cell studies show vesicle cargo changes with senescence and can transfer inflammatory or regenerative signals. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Parabiosis effects may reflect shared organs, activity, temperature or surgical stress rather than a single youthful factor. Candidate factors such as GDF11 have produced conflicting results. Human plasma transfusion trials for aging lack convincing efficacy and carry transfusion risks. Vesicle preparations are heterogeneous and difficult to standardize. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Defined vesicle cargo signatures will predict tissue dysfunction better than total vesicle count.",
+      "Removing pro-aging circulating factors will help more than adding uncharacterized young plasma.",
+      "Blocking SASP communication will improve stem-cell function without removing senescent cells."
+    ],
+    "experiment": "Use aged mice randomized to characterized young extracellular vesicles, vesicle-depleted plasma, old vesicles or vehicle, with standardized particle counts and cargo profiling. Measure muscle regeneration, cognition, inflammation, stem-cell function, thrombosis, cancer and lifespan under blinded assessment. Include dose response and both sexes. Pre-register cargo mediators and require replication with independently prepared vesicle batches before human translation. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Muscle and brain function",
+      "Inflammatory and SASP signaling",
+      "Thrombosis and tumor safety"
+    ],
+    "falsification": "If standardized young vesicles produce no benefit over depleted controls across batches, circulating vesicle rejuvenation is not supported in that model.",
+    "risks": "Blood products and vesicles can transmit infection, trigger immune reactions, promote clotting or support tumors. Unregulated young-plasma clinics expose recipients and donors to risk without proven benefit. Hormonal manipulation can cause cardiovascular, prostate, breast and metabolic harms. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Conboy IM et al., 2005, Nature, Rejuvenation of aged progenitor cells by exposure to a young systemic environment",
+      "Villeda SA et al., 2014, Nature Medicine, Young blood reverses age-related impairments in cognitive function and synaptic plasticity in mice",
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 19,
+    "slug": "chronic-inflammation-hallmark",
+    "title": "Chronic Inflammation as an Integrative Hallmark",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Chronic inflammation integrates damage from senescence, mitochondria, gut barrier failure and immune aging, and targeted reduction improves resilience when infection defense is preserved.",
+    "mechanism": "Inflammation normally resolves after infection or injury through lipid mediators, regulatory T cells and macrophage phenotype switching. Aging impairs resolution while increasing triggers: senescent cells, mitochondrial DNA, amyloid, lipid debris and microbial products. Innate sensors activate NF-kappaB and inflammasomes, producing IL-1 beta, IL-6 and TNF. These mediators cause insulin resistance, muscle catabolism, endothelial dysfunction, bone loss and neuroinflammation. Failed resolution, rather than inflammation alone, may be the key defect.",
+    "evidence": "Human cohort studies consistently associate IL-6, CRP and TNF pathways with frailty, cardiovascular disease, dementia risk and mortality. Randomized IL-1 beta blockade reduced cardiovascular events in CANTOS, and colchicine reduced events in selected coronary patients, proving some inflammatory pathways are causal in disease. Mouse inflammasome inhibition improves aging phenotypes. Cell studies map triggers from senescence and mitochondrial damage to cytokine production. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Anti-inflammatory benefits are disease-specific and accompanied by infection or gastrointestinal harms. Some inflammation is adaptive, and centenarians may show high inflammatory markers balanced by anti-inflammatory responses. Lowering CRP without improving function would indicate biomarker rather than driver status in a given context. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Pro-resolution therapies will improve function with fewer infections than broad cytokine blockade.",
+      "Inflammatory signatures will identify subgroups most likely to benefit from targeted treatment.",
+      "Reducing upstream triggers will lower multiple cytokines simultaneously."
+    ],
+    "experiment": "Randomize older adults with elevated inflammatory markers and cardiovascular or frailty risk to a targeted pro-resolution or cytokine-pathway intervention versus placebo. Measure cytokines, infection, vaccination response, gait speed, muscle mass, cognition, hospitalization and major disease events for at least one year. Stratify by baseline inflammation and use independent safety monitoring. Pre-specify that biomarker reduction without functional or clinical benefit is not success. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Inflammatory marker panel",
+      "Function and hospitalization",
+      "Serious infection and vaccine response"
+    ],
+    "falsification": "If targeted inflammation reduction is achieved but function and clinical events do not improve in high-inflammation subgroups, chronic inflammation is not sufficient as a therapeutic target there.",
+    "risks": "Anti-inflammatory drugs increase infection, may impair wound healing and interact with anticoagulants, statins and immunosuppressants. Colchicine and cytokine blockers require medical supervision and dose adjustment in kidney or liver disease. Broad suppression in healthy people is not justified by current evidence. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "A — human causal",
+    "references": [
+      "Furman D et al., 2019, Nature Medicine, Chronic inflammation in the etiology of disease across the life span",
+      "Ridker PM et al., 2017, New England Journal of Medicine, Antiinflammatory therapy with canakinumab for atherosclerotic disease",
+      "Franceschi C et al., 2018, Nature Reviews Endocrinology, Inflammaging: a new immune-metabolic viewpoint for age-related diseases"
+    ]
+  },
+  {
+    "id": 20,
+    "slug": "gut-dysbiosis-aging",
+    "title": "Gut Dysbiosis, Barrier Failure and Aging",
+    "domain": "Hallmarks of aging",
+    "hypothesis": "Age-related gut microbiome changes and intestinal barrier leak increase endotoxin exposure and inflammation, accelerating frailty and metabolic disease that targeted microbiome restoration can mitigate.",
+    "mechanism": "The gut microbiome ferments fiber into short-chain fatty acids, trains immunity, synthesizes vitamins and maintains mucus and epithelial tight junctions. Aging, antibiotics, low-fiber diets, polypharmacy and disease reduce diversity and beneficial taxa while expanding pathobionts. Barrier permeability allows lipopolysaccharide and other microbial products into blood, activating innate immunity. Altered bile acids and tryptophan metabolites affect liver, muscle and brain. Dysbiosis may therefore amplify inflammaging and sarcopenia.",
+    "evidence": "Human studies associate reduced microbiome diversity and specific taxa with frailty, inflammation and metabolic disease, though causality is uncertain. In mice, transferring microbiota from aged donors induced inflammation and impaired function in young recipients, while young microbiota improved aged recipients in some studies. Germ-free and antibiotic models show microbiome effects on immunity and metabolism. Cell and organoid studies confirm microbial metabolites regulate barrier integrity. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Microbiome composition varies by diet, geography, medication and sequencing method, making universal youthful signatures elusive. Fecal transplant benefits are proven mainly for recurrent Clostridioides difficile infection, not aging. Probiotics often fail to engraft or improve hard outcomes, and associations may reflect disease or diet rather than cause. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Barrier permeability and endotoxin activity will mediate microbiome associations with inflammation.",
+      "Fiber or defined microbial consortia will increase short-chain fatty acids and improve muscle function in deficient older adults.",
+      "Microbiome interventions will work best in people with low diversity and high permeability."
+    ],
+    "experiment": "Randomize older adults with low fiber intake and elevated inflammatory markers to a defined fiber plus microbial consortium intervention versus matched placebo diet control. Measure stool metagenomics, short-chain fatty acids, intestinal permeability, endotoxin activity, IL-6, muscle strength, cognition, gastrointestinal adverse events and infection for six months. Pre-register engraftment and metabolite endpoints and analyze by baseline diversity. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Microbiome diversity and short-chain fatty acids",
+      "Intestinal permeability and IL-6",
+      "Muscle strength and adverse events"
+    ],
+    "falsification": "If engraftment and metabolite changes occur without barrier, inflammatory or functional improvement, dysbiosis correction is not sufficient in that population.",
+    "risks": "Fecal transplant and live microbial products can transmit infection or antimicrobial resistance, especially in immunocompromised people. Probiotics may cause sepsis in vulnerable patients and are variably regulated. Dietary changes must account for diabetes, kidney disease, swallowing problems and malnutrition risk. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Thevaranjan N et al., 2017, Cell Host and Microbe, Age-associated microbial dysbiosis promotes intestinal permeability, systemic inflammation, and macrophage dysfunction",
+      "Wilmanski T et al., 2021, Nature Metabolism, Gut microbiome pattern reflects healthy ageing and predicts survival in humans",
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 21,
+    "slug": "horvath-epigenetic-clock",
+    "title": "Horvath Epigenetic Clock as a Measure of Biological Age",
+    "domain": "Aging clocks and biomarkers",
+    "hypothesis": "DNA methylation patterns measured by multi-tissue clocks capture cumulative aging processes and predict mortality and disease beyond chronological age, but changing the clock does not by itself prove rejuvenation.",
+    "mechanism": "The Horvath clock uses methylation levels at 353 CpG sites selected to predict chronological age across tissues. Methylation is regulated by DNA methyltransferases, TET enzymes, metabolism and cell identity, so patterns integrate developmental programs, damage and environmental exposures. Age acceleration, the residual after accounting for chronological age, may reflect faster biological aging or disease burden. Blood measurements also reflect immune-cell composition, requiring adjustment and tissue-specific interpretation.",
+    "evidence": "In humans, Horvath age acceleration associates with all-cause mortality, cardiovascular disease, cancer and cognitive decline in multiple cohorts, usually with modest incremental prediction. The clock is highly correlated with chronological age across tissues. In mice, methylation clocks track interventions and reprogramming. Cell studies show methylation age resets during induced pluripotency. No randomized human trial has shown that lowering Horvath age improves lifespan or healthspan. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Clock CpGs were selected for age prediction, not causal aging mechanisms, and may respond to cell-composition shifts, smoking, illness or technical batch effects. Different clocks disagree for the same individual. Interventions can change methylation without improving function, creating surrogate-endpoint risk if clocks are marketed as proof of rejuvenation. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Age acceleration will predict mortality after adjustment for cell composition and existing disease.",
+      "Interventions improving function will show concordant changes across multiple clocks, not one clock alone.",
+      "Tissue-specific clocks will outperform blood clocks for organ-specific outcomes."
+    ],
+    "experiment": "Embed clock measurement in a randomized trial of an intervention with known functional effects, such as structured exercise, collecting blood before, during and after treatment with standardized processing. Pre-register clock versions, cell-composition adjustment and functional primary endpoints. Test whether clock change mediates functional improvement and whether baseline acceleration predicts response. Replicate assays blindly across laboratories to quantify technical variability. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Horvath age acceleration",
+      "Physical and cognitive function",
+      "Assay reproducibility and cell composition"
+    ],
+    "falsification": "If clock changes repeatedly dissociate from functional outcomes in randomized trials, Horvath age is not a valid surrogate endpoint for rejuvenation.",
+    "risks": "Consumer epigenetic-age tests can cause anxiety, false reassurance and spending on unproven treatments. Results may affect insurance or employment if misused. Methylation data are sensitive health information requiring privacy protection and clear communication of uncertainty. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Horvath S, 2013, Genome Biology, DNA methylation age of human tissues and cell types",
+      "Chen BH et al., 2016, Aging, DNA methylation-based measures of biological age: meta-analysis and systematic review",
+      "Bell CG et al., 2019, Genome Biology, DNA methylation aging clocks: challenges and recommendations"
+    ]
+  },
+  {
+    "id": 22,
+    "slug": "grimage-dunedinpace-clocks",
+    "title": "GrimAge and DunedinPACE: Mortality and Pace-of-Aging Clocks",
+    "domain": "Aging clocks and biomarkers",
+    "hypothesis": "Second- and third-generation methylation clocks trained on mortality risk and longitudinal organ decline predict future disease better than chronological-age clocks and can stratify prevention trials.",
+    "mechanism": "GrimAge combines methylation surrogates for plasma proteins and smoking exposure to predict time to death. DunedinPACE was trained on repeated measures of organ-system decline in a birth cohort to estimate pace of aging, where values above one indicate faster decline. These clocks capture inflammatory, metabolic, cardiovascular and lifestyle signals embedded in blood methylation. Their strength is outcome prediction; their weakness is that components may reflect existing disease, smoking or socioeconomic exposures rather than intrinsic aging rate.",
+    "evidence": "In humans, GrimAge predicts mortality, coronary disease, cancer and frailty more strongly than first-generation clocks in several cohorts. DunedinPACE associates with cognitive decline, frailty and mortality and changes with interventions in some studies. Animal and cell validation is limited because training was human and blood-based. No trial has proven that slowing DunedinPACE or lowering GrimAge causally extends healthy life. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Prediction is not causation, and clocks trained on mortality may simply detect subclinical disease or smoking history. Performance varies by ancestry, age range, assay platform and cohort. Short-term clock fluctuations may reflect acute illness, medication or cell shifts rather than changed aging pace. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "GrimAge and DunedinPACE will improve risk stratification beyond standard clinical variables in external cohorts.",
+      "Interventions reducing cardiovascular events will produce concordant clock slowing over years.",
+      "Clock-guided trial enrichment will increase event rates without reducing generalizability excessively."
+    ],
+    "experiment": "Validate clocks prospectively in diverse cohorts with pre-registered outcomes, calibration and comparison against clinical risk scores. Then embed them in randomized prevention trials lasting several years, measuring disease events and function as primary endpoints. Test mediation and surrogate validity across multiple interventions. Standardize blood collection, cell adjustment and laboratory batches, and report performance by ancestry, sex and socioeconomic group. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Mortality and major disease events",
+      "Incremental prediction over clinical scores",
+      "Clock change versus functional change"
+    ],
+    "falsification": "If clocks add no calibrated predictive value externally or clock change does not track clinical benefit across trials, their use as aging endpoints is unjustified.",
+    "risks": "Risk scores can stigmatize individuals and widen health disparities if trained on unrepresentative cohorts. Commercial testing may overstate precision and encourage unproven interventions. Genetic and epigenetic privacy, consent and data-sharing protections are essential. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Lu AT et al., 2019, Aging, DNA methylation GrimAge strongly predicts lifespan and healthspan",
+      "Belsky DW et al., 2022, eLife, DunedinPACE, a DNA methylation biomarker of the pace of aging",
+      "Hillary RF et al., 2021, Clinical Epigenetics, Epigenetic measures of ageing predict the prevalence and incidence of major age-related diseases"
+    ]
+  },
+  {
+    "id": 23,
+    "slug": "proteomic-organ-aging-clocks",
+    "title": "Proteomic and Organ-Specific Aging Clocks",
+    "domain": "Aging clocks and biomarkers",
+    "hypothesis": "Plasma protein signatures can estimate aging of individual organs, identify people at elevated organ-specific disease risk, and guide targeted prevention before clinical disease appears.",
+    "mechanism": "Organs release proteins into blood through secretion, leakage and extracellular vesicles. Machine-learning models trained on organ-enriched proteins estimate brain, heart, liver, kidney, lung, immune and other organ ages relative to chronological age. Accelerated organ aging may reflect subclinical damage, inflammation, fibrosis or metabolic stress. Because proteins are functional molecules, some may also be causal mediators or drug targets rather than passive markers.",
+    "evidence": "In humans, a 2023 Nature Medicine study of thousands of plasma proteins found organ age gaps associated with disease and mortality; accelerated heart aging predicted heart failure and brain aging predicted cognitive decline. Proteomic clocks also predict mortality in cohort studies. Animal studies support organ-specific aging trajectories. No randomized trial has shown that treating a proteomic organ-age gap prevents disease or extends healthspan. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Plasma proteins are influenced by kidney clearance, acute illness, medication, body composition and assay platform. Organ enrichment does not guarantee organ origin. Models trained in relatively healthy cohorts may miscalibrate in diverse or ill populations, and multiple organ scores invite false positives without clinical pathways. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Organ age gaps will predict corresponding organ disease better than global biological age.",
+      "Proteomic changes will precede imaging or functional decline in longitudinal cohorts.",
+      "Targeted treatment of accelerated organ aging will reduce organ-specific events in enriched trials."
+    ],
+    "experiment": "Prospectively validate organ clocks in diverse cohorts with imaging, physiology and adjudicated disease outcomes, pre-registering thresholds and calibration. Then randomize people with accelerated aging of one organ to guideline-based intensive prevention versus usual care, measuring organ function and events. Standardize fasting, collection and assay batches, and test whether protein-score change mediates clinical benefit. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Organ-specific disease incidence",
+      "Imaging and physiological function",
+      "Calibration across demographic groups"
+    ],
+    "falsification": "If organ age gaps do not predict corresponding outcomes externally or guiding treatment by them does not improve outcomes, clinical utility is not established.",
+    "risks": "False-positive organ aging labels can trigger anxiety, invasive testing and overtreatment. Proteomic data may reveal incidental disease risk requiring counseling. Commercial panels need analytical validation, transparent algorithms and evidence that actions based on results help patients. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Oh HS et al., 2023, Nature Medicine, Organ aging signatures in the plasma proteome track health and disease",
+      "Lehallier B et al., 2019, Nature Medicine, Undulating changes in human plasma proteome profiles across the lifespan",
+      "Tanaka T et al., 2018, Aging Cell, Plasma proteomic signature of age in healthy humans"
+    ]
+  },
+  {
+    "id": 24,
+    "slug": "metabolomic-glycomic-biomarkers",
+    "title": "Metabolomic, Glycomic and Inflammatory Biomarker Panels",
+    "domain": "Aging clocks and biomarkers",
+    "hypothesis": "Panels combining metabolites, glycans, lipids and inflammatory proteins capture metabolic and immune aging and predict mortality and frailty better than single biomarkers.",
+    "mechanism": "Aging alters mitochondrial metabolism, amino-acid handling, lipid transport, glucose regulation and protein glycosylation. Immunoglobulin G glycans shift toward pro-inflammatory structures; metabolites such as creatinine, glucose, citrate and branched-chain amino acids reflect organ function and metabolic stress. Composite panels integrate these signals to estimate biological age or mortality risk. Their responsiveness to diet, exercise, illness and medication makes them useful for monitoring but vulnerable to short-term confounding.",
+    "evidence": "In humans, metabolomic mortality scores using markers such as GlycA, citrate, glucose and fatty-acid ratios predict death in large cohorts. IgG glycan age predicts chronological age and associates with inflammation and disease. Animal studies show metabolite profiles change with lifespan-extending interventions. Cell studies link metabolites to epigenetic regulation through NAD, alpha-ketoglutarate and acetyl-CoA. Causal human evidence that normalizing panels extends healthspan is lacking. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Many panel components reflect existing kidney, liver or cardiovascular disease rather than aging rate. Diet, fasting, circadian timing, medication and acute infection can shift results rapidly. Models may overfit cohorts and perform poorly across ancestries, platforms and age ranges without recalibration. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Standardized multi-omic panels will outperform single markers for frailty and mortality prediction.",
+      "Panel changes after exercise or diet will correlate with functional improvement over months.",
+      "Glycan and metabolite scores will identify inflammatory-metabolic subgroups for targeted trials."
+    ],
+    "experiment": "Collect fasting morning samples under standardized conditions in a randomized lifestyle or pharmacologic trial with functional endpoints. Pre-register panel algorithms, handling of medication and acute illness, and external validation cohorts. Measure repeatability over weeks, responsiveness over months and mediation of clinical outcomes. Compare incremental value against routine laboratory tests and clinical scores before recommending clinical use. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Frailty, mortality and disease events",
+      "Panel repeatability and responsiveness",
+      "Incremental value over routine labs"
+    ],
+    "falsification": "If panels add no validated prediction or their changes do not track functional benefit, they should not be used as aging surrogate endpoints.",
+    "risks": "Direct-to-consumer panels may medicalize normal variation and promote supplements without outcome evidence. Abnormal metabolites can indicate serious disease requiring proper evaluation. Data privacy and algorithm transparency are necessary, especially when scores influence insurance or employment decisions. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Deelen J et al., 2019, Nature Communications, A metabolic profile of all-cause mortality risk identified in an observational study of 44,168 individuals",
+      "Krištić J et al., 2014, Journals of Gerontology A, Glycans are a novel biomarker of chronological and biological ages",
+      "Horvath S and Raj K, 2018, Nature Reviews Genetics, DNA methylation-based biomarkers and the epigenetic clock theory of ageing"
+    ]
+  },
+  {
+    "id": 25,
+    "slug": "frailty-index-composite-biomarkers",
+    "title": "Frailty Index and Composite Physiological Biomarkers",
+    "domain": "Aging clocks and biomarkers",
+    "hypothesis": "Composite measures of deficits, strength, gait, cognition, inflammation and organ function predict adverse outcomes and trial response better than molecular clocks alone.",
+    "mechanism": "Aging manifests as loss of reserve across interacting systems. The frailty index counts accumulated health deficits, while physiological panels combine grip strength, gait speed, lung function, kidney function, blood pressure, cognition and inflammatory markers. These measures sit closer to clinical outcomes than molecular marks and capture disability, sarcopenia and multimorbidity. They also identify vulnerability to stressors such as surgery, infection or chemotherapy, guiding prevention and rehabilitation.",
+    "evidence": "In humans, frailty index and gait speed strongly predict mortality, hospitalization, disability and institutionalization across cohorts. Grip strength predicts cardiovascular and all-cause mortality in large international studies. Exercise and nutrition trials improve strength and function in older adults, providing causal evidence for components. Animal frailty indices correlate with molecular aging and intervention response. No composite score alone proves that aging itself has been slowed. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Frailty measures depend on which deficits are counted and can reflect socioeconomic disadvantage, disease burden or disability rather than biological aging rate. Improvement in one component may not reduce mortality. Molecular clocks may detect risk earlier, before functional deficits appear, so composites and molecular measures are complementary. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Combined frailty and molecular scores will outperform either alone for adverse-outcome prediction.",
+      "Interventions improving gait and strength will reduce hospitalization in frail older adults.",
+      "Frailty stratification will identify who benefits or is harmed by intensive treatments."
+    ],
+    "experiment": "Randomize frail older adults to multicomponent exercise, nutrition and medication-review intervention versus usual care, stratified by frailty index and molecular clock. Measure gait speed, grip strength, disability, falls, hospitalization, cognition, quality of life and mortality over at least one year. Blind assessors, pre-register deficit lists and analyze harms by baseline frailty. Test whether molecular changes mediate functional benefit. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Disability, falls and hospitalization",
+      "Gait speed, grip strength and cognition",
+      "Mortality and quality of life"
+    ],
+    "falsification": "If composite-guided intervention does not improve function or outcomes compared with usual care, its clinical utility for that population is not established.",
+    "risks": "Labeling people frail can cause stigma or therapeutic nihilism if used to deny care. Exercise and nutrition programs must be adapted to cardiac, joint and metabolic conditions. Scores should support individualized decisions, not rigid rationing or age discrimination. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "A — human causal",
+    "references": [
+      "Rockwood K and Mitnitski A, 2007, Mechanisms of Ageing and Development, Frailty in relation to the accumulation of deficits",
+      "Studenski S et al., 2011, JAMA, Gait speed and survival in older adults",
+      "Leong DP et al., 2015, Lancet, Prognostic value of grip strength: findings from the Prospective Urban Rural Epidemiology study"
+    ]
+  },
+  {
+    "id": 26,
+    "slug": "foxo3-longevity-genetics",
+    "title": "FOXO3 and Stress-Resistance Genetics of Longevity",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Protective FOXO3 variants enhance stress resistance, autophagy and metabolic regulation, increasing the probability of exceptional longevity in humans.",
+    "mechanism": "FOXO3 is a transcription factor downstream of insulin and IGF-1 signaling through AKT. When insulin signaling is low, FOXO3 enters the nucleus and activates genes for antioxidant defense, DNA repair, autophagy, proteostasis and cell-cycle control. Protective variants may alter expression or responsiveness in specific tissues, improving resilience to oxidative, metabolic and inflammatory stress. Effects likely depend on sex, ancestry, diet and other genes, and may trade off against growth or fertility in some contexts.",
+    "evidence": "Human association studies in Japanese-American men, German centenarians and multiple cohorts link FOXO3 variants such as rs2802292 with exceptional longevity, making it one of the most replicated longevity loci. In worms, daf-16, the FOXO homolog, is required for lifespan extension from reduced insulin signaling. Mouse and cell studies show FOXO3 regulates autophagy, stem-cell maintenance and stress resistance. Effect sizes in humans are modest and not deterministic. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Associations vary by population and variant, and linkage disequilibrium may implicate nearby regulatory elements rather than FOXO3 itself. Longevity studies suffer survival and cohort biases. Activating FOXO pathways could impair glucose regulation, muscle growth or tumor suppression depending on tissue and timing. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Protective FOXO3 carriers will show stronger stress-response gene induction in immune or muscle cells.",
+      "FOXO3 effects will interact with insulin sensitivity, diet and sex.",
+      "Tissue-specific FOXO3 enhancement will improve resilience in aged animals without metabolic harm."
+    ],
+    "experiment": "Recruit genotyped older adults across ancestries and measure FOXO3 expression, stress-response induction in blood cells, insulin sensitivity, inflammation, frailty and prospective outcomes, controlling for population structure. In parallel, use inducible tissue-specific FOXO3 activation in aged mice with metabolic, cancer and lifespan endpoints. Pre-register variants and replication cohorts; human genotype alone must not be used to prescribe interventions. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Exceptional longevity and frailty",
+      "Stress-response gene expression",
+      "Insulin sensitivity and cancer safety"
+    ],
+    "falsification": "If protective variants show no functional effect on FOXO3 regulation or stress resilience in replicated studies, the mechanistic claim fails.",
+    "risks": "Genetic longevity testing can be oversold, causing fatalism or false reassurance. FOXO activation drugs could disturb glucose, immunity or cancer surveillance. Ancestry-specific findings must not be generalized without validation, and genetic privacy protections are essential. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Willcox BJ et al., 2008, Proceedings of the National Academy of Sciences, FOXO3A genotype is strongly associated with human longevity",
+      "Flachsbart F et al., 2009, Proceedings of the National Academy of Sciences, Association of FOXO3A variation with human longevity confirmed in German centenarians",
+      "Kenyon C et al., 1993, Nature, A C. elegans mutant that lives twice as long as wild type"
+    ]
+  },
+  {
+    "id": 27,
+    "slug": "apoe-longevity-risk",
+    "title": "APOE: Lipid Transport, Dementia and Longevity Trade-Offs",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "APOE genotype influences longevity mainly through lipid metabolism, cardiovascular disease and Alzheimer risk, with epsilon2 favoring survival and epsilon4 reducing it.",
+    "mechanism": "Apolipoprotein E transports cholesterol and other lipids in blood and brain, influencing atherosclerosis, inflammation, amyloid clearance, tau pathology and neuronal repair. The epsilon4 isoform is less effective at lipid delivery and amyloid clearance and promotes inflammatory responses, increasing Alzheimer and cardiovascular risk. Epsilon2 is associated with lower LDL cholesterol and reduced Alzheimer risk but can contribute to type III hyperlipoproteinemia in some contexts. Effects are age-, sex- and ancestry-dependent.",
+    "evidence": "Human genome-wide and candidate studies consistently find APOE among the strongest genetic influences on lifespan, Alzheimer disease and cardiovascular risk; epsilon4 is depleted in centenarians and epsilon2 enriched. Mendelian and biomarker studies support lipid-mediated effects. Mouse humanized APOE models show isoform-specific brain and vascular phenotypes. Cell studies demonstrate differences in amyloid binding, lipidation and microglial responses. No APOE-targeted therapy has proven lifespan extension. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "APOE effects vary by ancestry and environment, and epsilon4 may have had early-life advantages in infection or fertility in some settings. Many epsilon4 carriers never develop dementia, and many non-carriers do. Modifying APOE could affect lipid metabolism, immunity and brain repair in unpredictable ways. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "APOE effects on longevity will be mediated substantially by cardiovascular and dementia incidence.",
+      "Epsilon4 carriers will benefit more from intensive lipid and blood-pressure control for dementia prevention.",
+      "APOE-targeted therapies will show isoform-specific safety and efficacy profiles."
+    ],
+    "experiment": "Analyze large prospective cohorts with APOE genotyping, lipid and imaging biomarkers, adjudicated cardiovascular and dementia outcomes and competing-risk models, stratified by ancestry and sex. For interventions, randomize epsilon4 carriers to intensive vascular-risk control versus standard care with cognitive and safety endpoints. Pre-register mediation analyses and avoid deterministic counseling based on genotype alone. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Cardiovascular and dementia incidence",
+      "Lipid and brain biomarkers",
+      "Mortality and cognitive function"
+    ],
+    "falsification": "If APOE genotype shows no association with longevity after accounting for cardiovascular and dementia outcomes across ancestries, its effect is fully mediated by those diseases.",
+    "risks": "APOE testing can cause anxiety, stigma and insurance or employment discrimination where protections are incomplete. Results require genetic counseling and clear communication that risk is probabilistic. Lipid or amyloid therapies have their own harms and must follow clinical indications. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Corder EH et al., 1993, Science, Gene dose of apolipoprotein E type 4 allele and the risk of Alzheimer's disease in late onset families",
+      "Schächter F et al., 1994, Nature Genetics, Genetic associations with human longevity at the APOE and ACE loci",
+      "Belloy ME et al., 2019, JAMA Neurology, A quarter century of APOE and Alzheimer's disease"
+    ]
+  },
+  {
+    "id": 28,
+    "slug": "igf1-ghr-laron-longevity",
+    "title": "Growth Hormone, IGF-1 and Laron Syndrome",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Reduced growth-hormone and IGF-1 signaling protects against cancer and diabetes and may extend healthspan, at costs to growth, body composition and possibly lifespan in humans.",
+    "mechanism": "Growth hormone stimulates hepatic IGF-1 production, promoting cell growth, protein synthesis, insulin antagonism and mTOR activation. Reduced signaling shifts metabolism toward insulin sensitivity, stress resistance and maintenance, resembling dwarf mouse models. In Laron syndrome, growth-hormone receptor mutations cause severe IGF-1 deficiency and short stature. Protection from proliferative and metabolic diseases may arise because cells grow and divide less, while bone, muscle and adipose tissue develop differently.",
+    "evidence": "Humans with Laron syndrome in Ecuador showed very low cancer and diabetes incidence in observational follow-up, despite obesity, but no proven lifespan extension and deaths from accidents and alcohol-related causes occurred. Ames and Snell dwarf mice and growth-hormone-receptor knockout mice live longer in many settings. Cell studies show reduced IGF-1 signaling increases stress resistance. Human IGF-1 levels associate with disease in U-shaped patterns, complicating simple lowering strategies. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Laron cohorts are small, genetically and environmentally specific, and may not generalize. Low IGF-1 in older adults associates with frailty, sarcopenia and mortality, possibly reflecting illness or malnutrition. Growth-hormone suppression can reduce bone density, muscle mass and quality of life. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Moderate IGF-1 reduction in midlife will lower cancer and diabetes risk more than late-life reduction.",
+      "Benefits will depend on preserving muscle and bone through exercise and nutrition.",
+      "Genetic instruments for lower IGF-1 will show disease-specific rather than universal longevity effects."
+    ],
+    "experiment": "Use Mendelian randomization and prospective cohorts to test IGF-1 signaling against cancer, diabetes, frailty, fractures and mortality across age groups, with pleiotropy sensitivity analyses. In animals, compare inducible adult-onset growth-hormone suppression with lifelong deficiency, measuring body composition, strength, cognition, cancer and lifespan. Human drug trials require indication-specific endpoints and long safety follow-up, not lifespan claims. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Cancer and diabetes incidence",
+      "Muscle, bone and frailty outcomes",
+      "Mortality and quality of life"
+    ],
+    "falsification": "If adult-onset IGF-1 reduction increases frailty without reducing cancer or diabetes in rigorous studies, healthspan benefit is not supported.",
+    "risks": "Suppressing growth hormone can harm bone, muscle, mood and metabolism, especially in older adults. Conversely, growth-hormone supplementation for anti-aging can cause diabetes, edema, joint pain and possibly cancer promotion. Endocrine manipulation requires specialist supervision and proven indications. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Guevara-Aguirre J et al., 2011, Science Translational Medicine, Growth hormone receptor deficiency is associated with a major reduction in pro-aging signaling, cancer, and diabetes in humans",
+      "Bartke A, 2011, Nature Reviews Endocrinology, Pleiotropic effects of growth hormone signaling in aging",
+      "Coschigano KT et al., 2000, Endocrinology, Assessment of growth parameters and life span of GHR/BP gene-disrupted mice"
+    ]
+  },
+  {
+    "id": 29,
+    "slug": "centenarian-rare-variants",
+    "title": "Centenarian Enrichment and Rare Protective Variants",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Exceptional longevity is enriched for rare protective variants and absence of disease-risk variants, rather than a single longevity gene, and these variants reveal druggable resilience pathways.",
+    "mechanism": "Centenarians survive beyond ages where cardiovascular disease, cancer and dementia usually occur. They may carry variants that improve lipid handling, DNA repair, immune regulation, proteostasis or metabolic resilience, and fewer high-risk alleles such as APOE epsilon4. Family studies suggest heritability increases at extreme ages. Rare variants with large effects can be detected by sequencing exceptionally healthy old people and comparing with younger controls, while accounting for ancestry, birth cohort and survival bias.",
+    "evidence": "Human studies show siblings of centenarians have higher chances of exceptional longevity, and centenarian genomes are depleted for some disease-risk alleles. Sequencing studies report candidate protective variants in genes affecting lipids, immunity and cellular maintenance, though replication is challenging. Animal knockouts of homologous pathways can extend lifespan. Cell assays can test variant effects on stress resistance. No single variant explains most centenarian survival. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Centenarians are survivors of specific historical environments, infections and diets, limiting generalizability. Small samples and multiple testing generate false positives. Protective-variant claims for genes such as CETP and KLOTHO have had mixed replication. Environment, chance and healthcare remain major contributors. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Centenarians will show lower burden of high-risk alleles for cardiovascular disease and dementia than matched controls.",
+      "Rare protective variants will cluster in lipid, immune and proteostasis pathways.",
+      "Variant effects validated in cells will predict resilience phenotypes in independent cohorts."
+    ],
+    "experiment": "Sequence large, ancestrally diverse cohorts of exceptionally healthy people aged ninety-five and older, their offspring and matched younger controls. Pre-register variant-burden tests, ancestry control and replication cohorts. Functionally test candidate variants in isogenic cell lines for stress, lipid and inflammatory responses. Require independent replication and prospective association before calling any variant protective or druggable. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Rare-variant burden by pathway",
+      "Disease-free survival",
+      "Functional validation in isogenic cells"
+    ],
+    "falsification": "If centenarian genomes show no replicated protective-variant enrichment beyond known loci, rare-variant explanations for exceptional longevity are weak.",
+    "risks": "Centenarian genetic data are sensitive and can identify families. Commercial longevity panels may exaggerate unreplicated variants. Findings must not be used for embryo selection or discrimination without ethical and legal review, and participants deserve clear return-of-results policies. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Perls TT et al., 2002, Proceedings of the National Academy of Sciences, Life-long sustained mortality advantage of siblings of centenarians",
+      "Sebastiani P et al., 2012, PLoS ONE, Whole genome sequences of a male and female supercentenarian, ages greater than 114 years",
+      "Milman S and Barzilai N, 2015, Journal of Endocrinology, Dissecting the mechanisms underlying unusually successful human health span and life span"
+    ]
+  },
+  {
+    "id": 30,
+    "slug": "gwas-lifespan-polygenic",
+    "title": "GWAS of Lifespan and Polygenic Longevity Scores",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Human lifespan is polygenic, with many small-effect variants in cardiovascular, metabolic, immune and brain pathways, and polygenic scores predict disease risk modestly rather than destiny.",
+    "mechanism": "Genome-wide association studies of parental lifespan and exceptional longevity identify loci near APOE, CDKN2B, LPA, LDLR, FOXO3 and other genes. Most variants influence lifespan indirectly by altering lipids, blood pressure, smoking behavior, immunity, cancer or dementia risk. Polygenic scores aggregate thousands of small effects. Heritability of lifespan is modest in twin studies but higher for exceptional survival, reflecting gene-environment interaction and selective survival.",
+    "evidence": "Human GWAS using parental lifespan in hundreds of thousands of participants identified multiple loci and showed genetic correlations with cardiovascular and metabolic traits. Polygenic scores predict mortality and disease modestly and perform worse across ancestries. Animal studies validate some homologous pathways causally. Cell and tissue expression data help prioritize causal genes. No polygenic score can predict individual lifespan accurately enough for deterministic decisions. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Parental lifespan is an imperfect proxy influenced by accidents, wars, infections and socioeconomic conditions. GWAS signals may reflect behavior and environment rather than intrinsic aging. Scores trained mainly in European ancestry transfer poorly, risking inequity. Genetic prediction can be confounded by assortative mating and dynastic effects. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Polygenic longevity scores will predict cardiovascular and dementia outcomes better than total lifespan.",
+      "Within-family analyses will shrink some GWAS effects attributed to environment.",
+      "Multi-ancestry GWAS will improve calibration and reveal additional loci."
+    ],
+    "experiment": "Conduct multi-ancestry GWAS of exceptional longevity and parental lifespan with within-family replication, fine-mapping and tissue-specific expression integration. Validate polygenic scores prospectively for disease, frailty and mortality, reporting calibration by ancestry and socioeconomic group. Functionally test prioritized genes in cells and animals. Pre-register that clinical use requires demonstrated benefit beyond standard risk factors. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Replicated longevity loci",
+      "Polygenic score calibration",
+      "Disease-specific prediction"
+    ],
+    "falsification": "If longevity polygenic scores add no prospective prediction beyond clinical and behavioral variables, their practical value is not established.",
+    "risks": "Polygenic scores can reinforce ancestry inequities and genetic determinism. Use in insurance, employment or embryo selection raises ethical and legal concerns. Communication must emphasize modest probabilities, environmental influence and the absence of a longevity destiny gene. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Pilling LC et al., 2017, Aging, Human longevity: 25 genetic loci associated in 389,166 UK biobank participants",
+      "Timmers PRHJ et al., 2019, eLife, Genomics of 1 million parent lifespans implicates novel pathways and common diseases and distinguishes survival chances",
+      "Deelen J et al., 2019, Nature Communications, Genome-wide association meta-analysis of human longevity identifies a novel locus conferring survival beyond 90 years of age"
+    ]
+  },
+  {
+    "id": 31,
+    "slug": "naked-mole-rat-longevity",
+    "title": "Naked Mole-Rat: Cancer Resistance and Proteostasis",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Naked mole-rats achieve exceptional rodent longevity through enhanced proteostasis, high-molecular-mass hyaluronan, contact inhibition and DNA repair, reducing cancer and tissue degeneration.",
+    "mechanism": "Naked mole-rats live over thirty years, far longer than similar-sized rodents, in eusocial underground colonies with low extrinsic mortality. Their cells produce high-molecular-mass hyaluronan that enhances contact inhibition through CD44 and p16 pathways, suppressing tumor growth. They show efficient protein folding, proteasome activity, autophagy and DNA repair, plus altered insulin and inflammatory signaling. Hypoxia tolerance and metabolic flexibility suit burrow life and may reduce oxidative damage.",
+    "evidence": "Animal studies document naked mole-rat lifespans exceeding thirty years and very low spontaneous cancer incidence, though tumors have been reported. Cell studies show early contact inhibition, high-molecular-mass hyaluronan and resistance to transformation. Comparative genomics identifies changes in DNA repair, proteostasis and immune genes. Transferring hyaluronan synthase to mice improved healthspan and cancer resistance in a 2023 study. Human relevance remains unproven. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Laboratory colonies, diet and social structure differ from wild conditions, and cancer absence was overstated in early reports. Mechanisms adapted to hypoxia and eusociality may not transfer to humans. Hyaluronan manipulation could affect wound healing, inflammation and tumor biology in context-dependent ways. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Enhancing high-molecular-mass hyaluronan signaling will reduce tumor formation in susceptible mice.",
+      "Naked mole-rat cells will maintain proteostasis under stress better than mouse cells at matched conditions.",
+      "DNA-repair capacity will predict cancer resistance across rodent species after phylogenetic control."
+    ],
+    "experiment": "Compare naked mole-rat, mouse and other rodent cells under identical stress, measuring hyaluronan size, contact inhibition, proteasome flux, DNA repair and transformation. In mice, test inducible hyaluronan-synthase expression with cancer challenge, wound healing, inflammation, frailty and lifespan endpoints. Blind pathology, include both sexes and pre-register tumor and safety outcomes. Human translation requires separate pharmacology and toxicology. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Cancer incidence and transformation resistance",
+      "Proteostasis and DNA-repair capacity",
+      "Wound healing and lifespan in mice"
+    ],
+    "falsification": "If hyaluronan enhancement does not reduce transformation or cancer in controlled models, it is not a sufficient explanation for naked mole-rat resistance.",
+    "risks": "Altering hyaluronan or contact inhibition could impair wound repair, immunity or tissue regeneration and might support some tumors. Exotic-species mechanisms are frequently oversold as human therapies. Animal research must meet welfare standards and avoid extracting simplistic longevity claims. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Buffenstein R, 2008, Journal of Comparative Physiology B, Negligible senescence in the longest living rodent, the naked mole-rat",
+      "Tian X et al., 2013, Nature, High-molecular-mass hyaluronan mediates the cancer resistance of the naked mole rat",
+      "Zhang Z et al., 2023, Nature, Increased hyaluronan by naked mole-rat Has2 improves healthspan in mice"
+    ]
+  },
+  {
+    "id": 32,
+    "slug": "bowhead-whale-longevity",
+    "title": "Bowhead Whale: DNA Repair and Cancer Suppression at Large Size",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Bowhead whales combine large body size with lifespans over two hundred years through enhanced DNA repair, cell-cycle control and tumor suppression that counter Peto paradox expectations.",
+    "mechanism": "Large animals have many cells and long lives, so cancer risk should be high unless tumor suppression evolves. Bowhead whales show genomic changes in DNA repair, cell-cycle regulation, immunity and metabolism, including altered CIRBP and other stress-response genes. Efficient double-strand-break repair and controlled proliferation may prevent malignant transformation while preserving tissue renewal. Cold-water metabolism, low reproductive rate and ecological factors may also contribute to slow aging.",
+    "evidence": "Animal evidence from hunted bowhead whales, eye-lens dating and historical harpoon points supports lifespans exceeding two hundred years. Comparative genomics identified candidate longevity genes and positive selection in repair pathways. Cell studies reported efficient DNA double-strand-break repair in bowhead whale cells compared with other mammals. Human causal evidence is absent, and whale physiology, size and environment differ profoundly from humans. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Age estimates for the oldest whales are indirect and sample sizes are small. Genomic candidates may reflect cold adaptation, diving or body size rather than longevity. Efficient repair in cultured cells does not prove whole-organism cancer suppression or identify a safe human intervention. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Bowhead cells will repair double-strand breaks more accurately than cells from shorter-lived mammals under matched conditions.",
+      "Candidate repair variants will reduce mutation accumulation when expressed in human cell models.",
+      "Across mammals, DNA-repair efficiency will correlate with lifespan after controlling for body mass and phylogeny."
+    ],
+    "experiment": "Culture primary cells from bowhead and comparator mammals under identical conditions, induce defined DNA damage and measure repair kinetics, fidelity by sequencing, senescence and transformation. Express candidate whale variants in isogenic human cells and test mutation burden and growth control. Use phylogenetic comparative analysis across species. Pre-register damage doses and blind scoring; do not infer human therapy from cell repair alone. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "DNA-break repair speed and fidelity",
+      "Mutation accumulation after damage",
+      "Transformation and senescence rates"
+    ],
+    "falsification": "If bowhead cells show no superior repair fidelity under matched conditions, enhanced repair does not explain their longevity and cancer resistance.",
+    "risks": "Boosting DNA repair or cell-cycle control in humans could preserve damaged cells or impair immunity and regeneration. Whale research must respect conservation and Indigenous subsistence contexts. Candidate genes require toxicology before any therapeutic speculation. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Keane M et al., 2015, Cell Reports, Insights into the evolution of longevity from the bowhead whale genome",
+      "George JC et al., 1999, Canadian Journal of Zoology, Age and growth estimates of bowhead whales via aspartic acid racemization",
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 33,
+    "slug": "bat-longevity",
+    "title": "Bats: Flight, Immunity and Exceptional Longevity for Size",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Bats evolved long lifespans for their body size through flight-related predator avoidance, enhanced DNA repair, controlled inflammation and antiviral immunity that limits immunopathology.",
+    "mechanism": "Flight reduces predation, favoring investment in maintenance and long reproductive life. Bats sustain high metabolic rates during flight yet show efficient mitochondria, DNA repair and proteostasis. Their immune systems tolerate many viruses with dampened inflammasome and interferon responses, reducing tissue damage while controlling infection. Hibernation and torpor in some species lower energy expenditure and damage accumulation. Selection therefore coupled longevity with viral tolerance and metabolic flexibility.",
+    "evidence": "Animal records show some bat species living over thirty years despite small size, far beyond allometric expectations. Comparative genomics finds selection in DNA repair, immunity and tumor-suppression genes. Cell studies show bat cells resist DNA damage and viral-induced inflammation. Human evidence is indirect; bats also carry viruses dangerous to humans, and tolerance mechanisms cannot be assumed safe or transferable. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Longevity records come from few marked individuals and may not represent typical wild lifespan. Flight, hibernation, roosting ecology and body temperature confound genetic explanations. Dampening inflammation could increase infection risk in humans, and bat immune adaptations are species-specific. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Bat cells will show lower inflammatory damage after viral challenge than mouse cells at matched viral load.",
+      "DNA-repair efficiency will correlate with bat lifespan across species after phylogenetic control.",
+      "Torpor use will predict longevity independently of body mass in comparative analyses."
+    ],
+    "experiment": "Compare primary cells from long- and short-lived bat species and rodents under identical oxidative, DNA-damage and viral challenges, measuring repair, inflammasome activation, cell death and viral replication. Combine with phylogenetic comparative genomics across bats. Use appropriate biosafety and animal-welfare approvals. Pre-register whether tolerance means lower damage at equal pathogen burden, not merely lower infection. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "DNA repair and mutation accumulation",
+      "Inflammatory damage at matched viral load",
+      "Cross-species lifespan correlations"
+    ],
+    "falsification": "If bat cells show no superior repair or inflammatory control under matched challenges, those mechanisms do not explain bat longevity in the tested species.",
+    "risks": "Bat-virus research carries biosafety and dual-use concerns and must follow strict containment and governance. Immune dampening in humans could worsen infection. Conservation risks arise if longevity interest encourages disturbance of bat colonies or wildlife trade. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Austad SN and Fischer KE, 1991, Journal of Zoology, Mammalian aging, metabolism, and ecology: evidence from the bats and marsupials",
+      "Zhang G et al., 2013, Science, Comparative analysis of bat genomes provides insight into the evolution of flight and immunity",
+      "Gorbunova V et al., 2020, Nature, The role of retrotransposable elements in ageing and age-associated diseases"
+    ]
+  },
+  {
+    "id": 34,
+    "slug": "turtle-negligible-senescence",
+    "title": "Turtles and Negligible Senescence",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Some turtles show negligible or very slow senescence through indeterminate growth, robust immunity, DNA repair and low metabolic damage, challenging universal aging-rate assumptions.",
+    "mechanism": "Many turtles grow throughout life, maintain reproduction at old ages and experience low extrinsic mortality due to shells. Continued growth may dilute damage and sustain stem-cell function, while efficient DNA repair, antioxidant defenses and immune regulation limit degeneration. Ectothermy lowers metabolic rate and reactive-species production. Negligible senescence does not mean immortality; mortality still occurs from disease, predation, reproduction and environmental stress, and aging may be slow rather than absent.",
+    "evidence": "Animal demographic studies are mixed: some turtle populations show slow decline, while painted turtles showed declining survival and reproduction with adult age. Giant tortoises can live well over one hundred years. Comparative genomics of giant tortoises identifies candidate DNA-repair and immune genes. Cell studies suggest stress resistance in some reptile models. Human translation is speculative because ectothermy, growth pattern and life history differ fundamentally. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Age estimation in wild turtles is difficult, and apparent negligible senescence may reflect selective disappearance of frail individuals or improving reproduction with size. Captive records exaggerate typical lifespan. Molecular mechanisms remain poorly tested compared with rodents, and slow metabolism alone does not explain longevity across species. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Longitudinal turtle cohorts will show stable immune and reproductive function after controlling for body size.",
+      "Turtle cells will resist DNA damage and senescence more than cells from shorter-lived reptiles.",
+      "Growth rate will correlate with maintenance of function in indeterminate growers."
+    ],
+    "experiment": "Follow marked turtle populations longitudinally with known-age individuals where possible, measuring survival, reproduction, immune function, telomeres, DNA damage and body size. Compare primary cells from long- and short-lived reptiles under matched stress for repair, senescence and transformation. Use phylogenetic controls and pre-register demographic models distinguishing individual aging from selective disappearance. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Age-specific survival and reproduction",
+      "Immune function and DNA damage",
+      "Cellular stress resistance"
+    ],
+    "falsification": "If known-age longitudinal data show clear functional and survival decline after size and selection controls, negligible senescence is not supported for that species.",
+    "risks": "Long-lived reptiles are vulnerable to collection and habitat loss; research must prioritize conservation. Extrapolating ectotherm mechanisms to human therapy is unjustified without mammalian validation. Captive longevity records should not be marketed as evidence for human life-extension products. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Congdon JD et al., 2001, Experimental Gerontology, Turtle lifespans: myth or reality",
+      "Quesada V et al., 2019, Nature Ecology and Evolution, Giant tortoise genomes provide insights into longevity and age-related disease",
+      "Warner DA et al., 2016, Proceedings of the National Academy of Sciences, Decades of field data reveal that turtles senesce in the wild"
+    ]
+  },
+  {
+    "id": 35,
+    "slug": "hydra-planarian-regeneration",
+    "title": "Hydra and Planarians: Stem Cells, Regeneration and Negligible Aging",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Hydra and planarians avoid aging through continuous stem-cell renewal, efficient DNA repair and whole-body regeneration, revealing mechanisms that maintain tissue identity indefinitely under protected conditions.",
+    "mechanism": "Hydra possess continuously dividing interstitial and epithelial stem cells that replace body tissues, with FoxO signaling supporting stem-cell maintenance and stress resistance. Planarians maintain pluripotent neoblasts capable of regenerating entire bodies, using telomerase, DNA repair and precise patterning signals. Damaged cells are replaced rather than accumulated, and reproduction by fission or regeneration resets tissue age. These animals lack many human organs, adaptive immunity and cancer constraints, limiting direct translation.",
+    "evidence": "Animal studies show Hydra mortality and reproduction remain stable over years under laboratory conditions, consistent with negligible senescence. Planarians regenerate after severe injury and maintain telomere length in asexual strains through telomerase regulation. Cell and molecular studies identify FoxO, Wnt and DNA-repair pathways required for stem-cell maintenance. Human evidence is absent; human stem cells are more restricted and tumor risk is far higher. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Laboratory protection removes predators, infection and starvation that kill wild animals. Sexual planarians and some Hydra strains show aging or mortality increases. Continuous stem-cell proliferation in humans would raise cancer risk, and whole-body regeneration depends on body plans unlike vertebrates. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Disrupting FoxO or DNA repair will induce aging-like decline in Hydra stem cells.",
+      "Planarian neoblasts will maintain genome stability over many regeneration cycles better than differentiated cells.",
+      "Regeneration capacity will correlate with telomerase regulation and stem-cell quality control."
+    ],
+    "experiment": "Maintain replicated Hydra and planarian lines under controlled conditions, tracking mortality, reproduction, regeneration speed and stem-cell function over years. Perturb FoxO, telomerase and DNA-repair genes with RNA interference or genome editing, including rescue controls. Measure mutation accumulation by sequencing and tumor-like growth. Pre-register demographic criteria for negligible senescence and distinguish individual aging from clonal replacement. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Mortality and reproduction over time",
+      "Regeneration speed and fidelity",
+      "Stem-cell mutation burden"
+    ],
+    "falsification": "If mortality and reproductive decline increase with age under protected conditions after clonal controls, negligible senescence is not supported for that strain.",
+    "risks": "Regenerative mechanisms may inspire unsafe stem-cell or gene therapies with cancer risk. Invertebrate findings require vertebrate validation before human claims. Laboratory negligible aging must never be presented as proof that human immortality is achievable. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Martínez DE, 1998, Experimental Gerontology, Mortality patterns suggest lack of senescence in hydra",
+      "Tan TCJ et al., 2012, Proceedings of the National Academy of Sciences, Telomere maintenance and telomerase activity are differentially regulated in asexual and sexual worms",
+      "López-Otín C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 36,
+    "slug": "turquoise-killifish-aging-model",
+    "title": "Turquoise Killifish as a Vertebrate Aging Model",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "The short-lived turquoise killifish recapitulates vertebrate aging in months, enabling genetic and drug screens whose hits require validation in mice and humans.",
+    "mechanism": "Turquoise killifish evolved in ephemeral African ponds, maturing rapidly and living only a few months in captivity. They develop sarcopenia, cognitive decline, neurodegeneration, cancer and gut dysbiosis resembling vertebrate aging. Their small size, external development and genome editing permit high-throughput lifespan screens. Diapause embryos survive dry seasons, offering insights into suspended animation and stress resistance. Rapid aging may reflect life-history adaptation rather than accelerated human aging mechanisms alone.",
+    "evidence": "Animal studies show killifish lifespan of roughly four to six months under laboratory conditions, with age-related decline across tissues. Genetic manipulation and drug treatments, including resveratrol and gut-microbiota transfer, altered lifespan or function in reported experiments. Cell and transcriptomic studies show conserved aging signatures. Human relevance is indirect and requires mammalian replication because fish physiology, temperature and reproduction differ. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Laboratory strains vary in lifespan, husbandry strongly affects survival, and some drug effects have not replicated robustly. Rapid aging may involve developmental or reproductive trade-offs absent in humans. Screens can identify toxins or appetite effects mistaken for rejuvenation. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Killifish aging signatures will overlap conserved vertebrate pathways more than species-specific stress responses.",
+      "Hits from killifish screens that replicate in mice will show stronger human biomarker associations.",
+      "Gut-microbiota transfer from young killifish will improve aged gut and systemic function."
+    ],
+    "experiment": "Conduct randomized, blinded lifespan screens in genetically defined killifish with standardized husbandry, water quality, diet and pathogen control. Measure survival, swimming performance, cognition-like behavior, histopathology, cancer and molecular aging markers. Require dose response and replication in a second strain, then test prioritized hits in mice. Pre-register exclusions and distinguish reduced feeding or toxicity from healthspan improvement. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Lifespan and swimming performance",
+      "Tissue pathology and cancer",
+      "Conserved molecular aging signatures"
+    ],
+    "falsification": "If killifish hits repeatedly fail mouse replication or reflect husbandry artifacts, the model has limited predictive value for mammalian aging.",
+    "risks": "High-throughput animal screens raise welfare obligations and false-positive risks. Fish drug exposure through water does not predict human dose or safety. Commercial claims based solely on killifish lifespan would be misleading. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Cellerino A et al., 2016, Biological Reviews, From the bush to the bench: the annual Nothobranchius fishes as a new model system in biology",
+      "Valenzano DR et al., 2015, Cell, The African turquoise killifish genome provides insights into evolution and genetic architecture of lifespan",
+      "Smith P et al., 2017, eLife, Regulation of life span by the gut microbiota in the short-lived African turquoise killifish"
+    ]
+  },
+  {
+    "id": 37,
+    "slug": "c-elegans-daf2-insulin-signaling",
+    "title": "C. elegans daf-2 and Insulin Signaling Longevity",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Reducing insulin/IGF signaling through daf-2 activates DAF-16/FOXO stress programs and doubles worm lifespan, revealing conserved maintenance pathways whose human effects are smaller and context-dependent.",
+    "mechanism": "In Caenorhabditis elegans, insulin-like peptides activate the DAF-2 receptor, triggering AKT signaling that excludes DAF-16/FOXO from the nucleus. Reduced daf-2 signaling allows DAF-16 to induce antioxidant, chaperone, autophagy, antimicrobial and metabolic genes. Animals enter a stress-resistant state resembling dauer diapause but can remain reproductive with appropriate alleles and timing. Longevity requires coordinated changes in proteostasis, lipid metabolism and immunity rather than a single antioxidant gene.",
+    "evidence": "Animal evidence is strong: daf-2 mutants live about twice as long as wild type, and daf-16 loss suppresses this extension. Genetic screens identified many longevity pathways in worms. Human FOXO3 associations and Laron syndrome provide convergent but weaker evidence. Cell studies confirm FOXO transcriptional programs. Worms lack many human organs, adaptive immunity and cancer patterns, so effect sizes do not transfer directly. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Some worm longevity effects depend on laboratory diet, bacterial food, temperature and reproduction, and can reflect dietary restriction or developmental delay. Insulin signaling reduction in mammals can cause diabetes and frailty. FOXO activation may impair growth and glucose control depending on tissue. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Adult-onset daf-2 reduction will extend lifespan without developmental delay.",
+      "DAF-16 target induction will predict stress resistance across long-lived worm mutants.",
+      "Mammalian FOXO activation will benefit specific tissues only within narrow dose windows."
+    ],
+    "experiment": "Use temperature-sensitive or adult-onset daf-2 manipulation in synchronized worms with controlled bacterial diet, reproduction and temperature. Measure lifespan, motility, proteostasis, stress resistance, fertility and gene expression, with daf-16 rescue and loss controls. Blind survival scoring where feasible and replicate across laboratories. Test homologous pathway modulation in mice before drawing human conclusions. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Lifespan and motility",
+      "DAF-16 target gene induction",
+      "Fertility and stress resistance"
+    ],
+    "falsification": "If adult-onset daf-2 reduction fails to extend lifespan under controlled diet and temperature, developmental or dietary confounding explains the effect.",
+    "risks": "Suppressing insulin signaling in humans can cause hyperglycemia, muscle loss and frailty. Worm lifespan doubling is often misused to market supplements. Translation requires mammalian safety, tissue specificity and functional endpoints, not analogy alone. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Kenyon C et al., 1993, Nature, A C. elegans mutant that lives twice as long as wild type",
+      "Kimura KD et al., 1997, Science, Daf-2, an insulin receptor-like gene that regulates longevity and diapause in Caenorhabditis elegans",
+      "Lin K et al., 1997, Science, Daf-16: an HNF-3/forkhead family member that can function to double the life-span of Caenorhabditis elegans"
+    ]
+  },
+  {
+    "id": 38,
+    "slug": "drosophila-longevity-pathways",
+    "title": "Drosophila Longevity: Selection, Insulin and Proteostasis",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Fruit-fly longevity responds to selection and to insulin, TOR, proteostasis and mitochondrial pathways, demonstrating evolvable maintenance programs with trade-offs in reproduction and stress resistance.",
+    "mechanism": "Drosophila aging involves declining gut barrier function, muscle and neuronal degeneration, immune activation and proteostasis loss. Reduced insulin signaling through Chico/IRS and FOXO, altered TOR activity, enhanced autophagy and mitochondrial quality control can extend lifespan. Selection for late reproduction increases stress resistance and maintenance investment. Gut stem-cell overproliferation and dysbiosis drive intestinal aging, linking local tissue homeostasis to systemic mortality.",
+    "evidence": "Animal studies show laboratory selection for postponed senescence extends fly lifespan, and mutants in insulin signaling, TOR and autophagy pathways alter longevity. Dietary restriction extends lifespan in many fly experiments, though mechanisms involve specific amino acids and reproduction. Human genetic convergence includes FOXO3 and metabolic loci, but direct causal evidence is limited. Cell studies in fly gut and neurons identify conserved proteostasis mechanisms. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Fly lifespan is sensitive to diet composition, mating, infection, temperature and genetic background, causing replication failures. Long-lived mutants often have reduced fertility, body size or activity. Insects lack adaptive immunity and many human disease processes, limiting translation. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Late-reproduction selection will increase proteostasis and stress resistance across replicated fly lines.",
+      "Gut-barrier preservation will predict lifespan better than whole-body antioxidant markers.",
+      "Insulin-pathway longevity will require FOXO and autophagy in specific tissues."
+    ],
+    "experiment": "Maintain replicated selection and control fly lines under identical diet, density, mating and pathogen conditions. Measure lifespan, fecundity, gut permeability, climbing ability, proteostasis flux and gene expression. Cross long-lived lines to test genetic architecture and manipulate candidate pathways tissue-specifically. Pre-register demographic analysis and replicate in independent genetic backgrounds before mammalian translation. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Lifespan and fecundity",
+      "Gut barrier and climbing function",
+      "Proteostasis and stress resistance"
+    ],
+    "falsification": "If selected lines show no maintenance or stress-resistance advantage under common conditions, postponed senescence is not explained by those mechanisms.",
+    "risks": "Fly results are frequently overgeneralized to human diets and supplements. Interventions reducing reproduction or growth in insects may harm human fertility, muscle or immunity. Animal welfare and genetic-background controls remain essential for credible claims. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Rose MR, 1984, Evolution, Laboratory evolution of postponed senescence in Drosophila melanogaster",
+      "Clancy DJ et al., 2001, Science, Extension of life-span by loss of CHICO, a Drosophila insulin receptor substrate protein",
+      "Biteau B et al., 2010, Nature, Lifespan extension by preserving proliferative homeostasis in Drosophila"
+    ]
+  },
+  {
+    "id": 39,
+    "slug": "ames-dwarf-mouse-longevity",
+    "title": "Ames Dwarf Mice and Mammalian Longevity Pathways",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Prop1-deficient Ames dwarf mice live exceptionally long through reduced growth hormone, prolactin and thyroid signaling, enhanced stress resistance and delayed cancer, illustrating mammalian trade-offs.",
+    "mechanism": "Ames dwarf mice carry Prop1 mutations impairing pituitary development, reducing growth hormone, prolactin and thyroid-stimulating hormone. Low IGF-1 signaling shifts metabolism toward insulin sensitivity, adiponectin production, antioxidant defense and proteostasis. Delayed reproductive maturation, smaller body size, altered temperature and reduced cell proliferation may lower cancer and metabolic disease. Longevity therefore emerges from endocrine reprogramming early in life, not a single adult drug target.",
+    "evidence": "Animal studies report Ames dwarf mice living roughly fifty percent longer than controls in some colonies, with delayed aging phenotypes and reduced cancer. Similar longevity occurs in Snell dwarf and growth-hormone-receptor knockout mice. Human Laron syndrome shows protection from cancer and diabetes but unproven lifespan extension. Cell studies from dwarf mice show enhanced stress resistance. Effects vary by sex, diet, strain and husbandry. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Dwarf mice have developmental abnormalities, infertility, obesity and temperature-regulation differences that complicate translation. Longevity may depend on laboratory protection and genetic background. Adult-onset growth-hormone suppression in normal mice or humans may not reproduce lifelong endocrine programming and could harm bone and muscle. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Adult-onset growth-hormone suppression will reproduce only part of Ames dwarf longevity.",
+      "Stress-resistance signatures in dwarf tissues will predict delayed pathology.",
+      "Preserving muscle and bone will be required for any human benefit from reduced growth signaling."
+    ],
+    "experiment": "Compare Ames dwarf, control and adult-onset growth-hormone-suppressed mice under identical husbandry, measuring lifespan, cancer, glucose metabolism, body composition, strength, cognition, fertility and tissue stress markers. Include both sexes, dietary controls and blinded pathology. Pre-register whether adult suppression matches dwarf phenotypes. Human inference requires cohort and Mendelian-randomization evidence plus safety trials for specific indications. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "Lifespan and cancer incidence",
+      "Metabolic, muscle and bone function",
+      "Stress-resistance molecular signatures"
+    ],
+    "falsification": "If adult-onset suppression produces no healthspan benefit and dwarf longevity depends entirely on development, the pathway is not a practical adult intervention target.",
+    "risks": "Endocrine suppression can impair fertility, bone density, muscle mass, mood and wound healing. Growth-hormone manipulation for anti-aging lacks proven human lifespan benefit. Mouse longevity percentages must not be converted into promised human years. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Brown-Borg HM et al., 1996, Nature, Dwarf mice and the ageing process",
+      "Bartke A and Brown-Borg H, 2004, Current Topics in Developmental Biology, Life extension in the dwarf mouse",
+      "Coschigano KT et al., 2000, Endocrinology, Assessment of growth parameters and life span of GHR/BP gene-disrupted mice"
+    ]
+  },
+  {
+    "id": 40,
+    "slug": "elephant-tp53-cancer-resistance",
+    "title": "Elephants, TP53 Duplication and Peto Paradox",
+    "domain": "Genetics of longevity and long-lived species",
+    "hypothesis": "Elephants resist cancer despite large size and long life partly through multiple TP53 copies that enhance DNA-damage-induced apoptosis, illustrating enhanced tumor suppression in long-lived species.",
+    "mechanism": "Cancer risk should rise with cell number and lifespan, yet large long-lived animals do not show proportionally higher cancer rates, a pattern called Peto paradox. African elephants carry about twenty TP53 gene copies, including retrogenes, potentially increasing p53 signaling after DNA damage. Enhanced apoptosis removes damaged cells before malignant transformation, at possible cost to regeneration. Additional mechanisms include DNA repair, contact inhibition, immune surveillance and lower metabolic or reproductive rates.",
+    "evidence": "Animal comparative data show elephants have low reported cancer mortality relative to body size, though necropsy data are incomplete. Cell studies found elephant lymphocytes undergo more apoptosis after DNA damage than human cells, associated with TP53 retrogenes. Comparative genomics across mammals links tumor-suppressor duplication with body size in some analyses. Human TP53 mutations cause Li-Fraumeni syndrome with high cancer risk, proving pathway importance but not elephant-copy transferability. These findings are complementary, but effect sizes, tissue specificity and translation to normal human aging require independent replication and careful control of confounding.",
+    "counterevidence": "Cancer incidence in wild elephants is poorly measured, and captive data may undercount disease. Extra TP53 copies may be inactive, tissue-specific or compensated by regulators. Enhancing p53 in humans can cause bone-marrow failure, infertility, tissue atrophy and accelerated aging in mouse models. Alternative explanations, context dependence and publication bias must be tested explicitly rather than assumed away in rigorous analyses.",
+    "predictions": [
+      "Elephant cells will show stronger p53-dependent apoptosis after matched DNA damage than human cells.",
+      "TP53 copy number will correlate with body mass and cancer resistance across mammals after phylogenetic control.",
+      "Transient p53 enhancement will reduce tumor initiation but impair regeneration in mice."
+    ],
+    "experiment": "Compare primary cells from elephants and related mammals under identical DNA-damage doses, measuring TP53 expression, apoptosis, senescence, repair fidelity and transformation, with p53 inhibition controls. Analyze cancer and body-size data across mammals using phylogenetic models and data-quality weighting. Test transient, tissue-targeted p53 modulation in mice for tumor prevention versus regeneration and aging harms before any human speculation. All analyses, exclusions and primary comparisons should be specified before unblinding, with raw data and code preserved for independent replication and audit.",
+    "endpoints": [
+      "p53-dependent apoptosis after damage",
+      "Mutation and transformation rates",
+      "Regeneration and tissue-atrophy harms"
+    ],
+    "falsification": "If elephant cells show no enhanced p53 response or copy number does not relate to cancer resistance comparatively, TP53 duplication is not a sufficient explanation.",
+    "risks": "Activating p53 can destroy stem cells, impair fertility and accelerate tissue aging. Gene-copy insertion into humans would be high-risk germline or somatic engineering without proven benefit. Elephant conservation and noninvasive research ethics must take priority over extractive longevity claims. Independent safety monitoring and transparent reporting of adverse events are essential before broader use.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Abegglen LM et al., 2015, JAMA, Potential mechanisms for cancer resistance in elephants and comparative cellular response to DNA damage in humans",
+      "Sulak M et al., 2016, eLife, TP53 copy number expansion is associated with the evolution of increased body size and an enhanced DNA damage response in elephants",
+      "Peto R et al., 1975, British Journal of Cancer, Cancer and ageing in mice and men"
+    ]
+  }
+]

@@ -1,0 +1,1161 @@
+[
+  {
+    "id": 41,
+    "slug": "senescent-cell-burden-drives-aging",
+    "title": "Senescent cell burden causally contributes to aging phenotypes",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "Reducing senescent cell burden in aged mammals will improve multiple tissue functions compared with matched controls, in proportion to verified clearance.",
+    "mechanism": "DNA damage, telomere attrition, oncogenic stress and mitochondrial dysfunction can trigger stable cell-cycle arrest through p16INK4a and p53-p21 pathways. Senescent cells resist apoptosis and secrete SASP factors including cytokines, proteases and growth factors. Persistent SASP remodels extracellular matrix, impairs stem-cell niches, promotes inflammation and alters neighboring cell identity, converting a local tumor-suppressive response into chronic tissue dysfunction. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "In mice, genetic clearance of p16Ink4a-positive cells delayed cataracts, sarcopenia and fat loss in a progeroid model and extended healthy lifespan in naturally aged animals. Transplanting senescent cells into young mice caused frailty-like dysfunction. In humans, senescent markers increase with age and disease, but causal evidence is indirect and tissue sampling is sparse. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies.",
+    "counterevidence": "Senescence also aids wound healing, embryonic development and tumor suppression, so burden alone may not predict harm. p16 is expressed by some non-senescent immune cells, and clearance models may remove other pathogenic populations. Human associations are confounded by disease, adiposity, smoking and treatment exposure. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Verified clearance precedes functional improvement",
+      "Benefit scales with baseline senescent burden",
+      "SASP reduction mediates part of the effect"
+    ],
+    "experiment": "Randomize aged mice of both sexes to inducible senescent-cell clearance or vehicle, with young controls, blinded functional testing and tissue quantification of p16, p21, SA-beta-galactosidase and SASP proteins. Measure frailty, strength, cognition, glucose tolerance and pathology over remaining lifespan, controlling litter, cage and microbiome effects. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Frailty and physical function",
+      "Tissue senescent-cell burden",
+      "Healthspan and lifespan"
+    ],
+    "falsification": "If verified, substantial clearance produces no functional benefit across tissues and sexes, the causal burden hypothesis is falsified for that context.",
+    "risks": "Clearing senescent cells could impair wound repair, liver regeneration and tumor surveillance, or remove beneficial immune cells. Long-term effects in humans are unknown, and marker-based targeting may miss heterogeneous senescent states or injure stressed but recoverable cells. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Baker DJ et al., 2011, Nature, Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders",
+      "Baker DJ et al., 2016, Nature, Naturally occurring p16Ink4a-positive cells shorten healthy lifespan in mice",
+      "Campisi J, 2013, Nature Reviews Molecular Cell Biology, Aging, cellular senescence, and cancer"
+    ]
+  },
+  {
+    "id": 42,
+    "slug": "p16-positive-cell-clearance",
+    "title": "Selective clearance of p16INK4a-positive cells improves healthspan",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "Intermittent elimination of p16INK4a-high cells will delay age-related dysfunction without requiring continuous suppression of cell-cycle checkpoints.",
+    "mechanism": "p16INK4a inhibits CDK4/6, maintains retinoblastoma protein in its active hypophosphorylated state and enforces G1 arrest. In INK-ATTAC and related mouse models, a drug-inducible caspase is expressed from the p16 promoter, allowing timed apoptosis of p16-high cells. Removing these cells reduces SASP exposure and may restore progenitor function in muscle, fat and other tissues. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Baker and colleagues showed delayed aging phenotypes in BubR1 progeroid mice and improved healthspan in naturally aged INK-ATTAC mice. Xu and colleagues found that clearing senescent cells alleviated frailty in old mice and after senescent-cell transplantation. Human p16 expression in T cells and tissues correlates with chronological age and some functional measures. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies.",
+    "counterevidence": "p16 is neither universal nor exclusive to senescence; macrophages and other cells can express it. Genetic clearance systems may be more complete and specific than any drug. Benefits in progeroid mice may overstate effects in normal human aging, where senescent cells are rarer and more heterogeneous. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "p16-high cell depletion reduces SASP",
+      "Muscle and adipose function improve",
+      "Intermittent dosing retains benefit"
+    ],
+    "experiment": "Use naturally aged INK-ATTAC mice randomized to intermittent activator or vehicle, plus wild-type activator controls to isolate drug effects. Blind assessors, quantify p16-high cells by single-cell profiling, and follow strength, endurance, renal function, cognition, tumors and survival with prespecified interim safety analyses. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Physical function composite",
+      "p16-high cell fraction",
+      "Tumor incidence and survival"
+    ],
+    "falsification": "If p16-high cells are depleted as verified molecularly but function and pathology do not improve, selective p16 clearance is not sufficient.",
+    "risks": "Removing p16-expressing immune or structural cells could compromise host defense, wound closure and cancer control. Human translation lacks an equivalent selective, inducible system, and biomarker thresholds for p16-high pathogenic cells are not clinically validated. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Baker DJ et al., 2016, Nature, Naturally occurring p16Ink4a-positive cells shorten healthy lifespan in mice",
+      "Xu M et al., 2018, Nature Medicine, Senolytics improve physical function and increase lifespan in old age",
+      "Liu J et al., 2019, Aging Cell, Expression of p16INK4a in peripheral blood T-cells is a biomarker of human aging"
+    ]
+  },
+  {
+    "id": 43,
+    "slug": "sasp-drives-inflammaging",
+    "title": "The senescence-associated secretory phenotype drives inflammaging",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "Suppressing SASP signaling without killing senescent cells will reduce chronic inflammation and improve tissue function in aged organisms.",
+    "mechanism": "Persistent DNA-damage signaling activates NF-kappaB, C/EBPbeta, mTOR and MAPK pathways that drive secretion of interleukins, chemokines, matrix metalloproteinases and pro-fibrotic factors. SASP recruits immune cells, induces paracrine senescence, degrades matrix and alters endothelial, adipose and neural function. Its composition varies by inducer, cell type and time, creating context-dependent inflammatory networks. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Human senescent cells in culture secrete defined SASP factors, and circulating IL-6 and other inflammatory markers predict frailty and mortality observationally. In mice, genetic or pharmacologic SASP suppression improved some metabolic and physical outcomes. Senescent-cell transplantation increased circulating inflammatory mediators and dysfunction, supporting a secreted component. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Inflammation in aging also arises from infection, adiposity, gut permeability, clonal hematopoiesis and chronic disease. SASP can recruit immune clearance and support repair, so suppression may be harmful after injury. Circulating cytokines are non-specific and may be consequences rather than causes of tissue damage. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "SASP suppression lowers IL-6 and chemokines",
+      "Function improves without cell clearance",
+      "Paracrine senescence declines"
+    ],
+    "experiment": "Randomize aged mice to a SASP-modulating intervention, senolytic comparator, vehicle and young reference groups. Verify senescent-cell number remains unchanged in the senomorphic arm, profile tissue and plasma secretomes, and measure metabolism, strength, cognition and response to a standardized wound or infection challenge. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Plasma and tissue SASP panel",
+      "Physical and metabolic function",
+      "Wound and infection response"
+    ],
+    "falsification": "If SASP factors are suppressed to young levels without functional improvement, SASP is not a sufficient causal driver in that setting.",
+    "risks": "Broad cytokine or NF-kappaB suppression can increase infection and cancer risk and impair repair. Biomarker panels may not capture local SASP, and chronic treatment could disturb immune surveillance in older adults with latent infections or malignancy. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Coppé JP et al., 2008, PLoS Biology, Senescence-associated secretory phenotypes reveal cell-nonautonomous functions of oncogenic RAS and the p53 tumor suppressor",
+      "Freund A et al., 2010, Molecular Cell, Inflammatory networks during cellular senescence: causes and consequences",
+      "Franceschi C et al., 2018, Nature Reviews Endocrinology, Inflammaging: a new immune-metabolic viewpoint for age-related diseases"
+    ]
+  },
+  {
+    "id": 44,
+    "slug": "dasatinib-quercetin-senolytic",
+    "title": "Dasatinib plus quercetin selectively clears senescent cells",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "Intermittent dasatinib plus quercetin will reduce senescent-cell burden and improve function in aged tissues more than either agent alone.",
+    "mechanism": "Senescent cells depend on pro-survival networks including BCL-2 family proteins, PI3K/AKT, tyrosine kinases and HSP90. Dasatinib inhibits multiple tyrosine kinases, while quercetin affects PI3K, BCL-2 and other pathways. Their combination was identified by transcriptomic and pharmacologic screening to induce apoptosis preferentially in senescent preadipocytes and endothelial cells while sparing many non-senescent cells. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "In aged mice, dasatinib plus quercetin reduced senescent-cell abundance, improved physical function and increased post-treatment survival in one study. A small open-label human study in diabetic kidney disease reported reduced senescent markers in adipose tissue and skin after three days of treatment, without a placebo group or clinical efficacy endpoint. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies.",
+    "counterevidence": "Selectivity is incomplete and cell-type dependent; dasatinib is a cytotoxic cancer drug with hematologic and pulmonary toxicities. Human evidence is small, short and uncontrolled for efficacy. Quercetin bioavailability is low and variable, and marker reductions may reflect cell loss or assay variation rather than durable rejuvenation. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Combination exceeds single agents",
+      "Senescent markers fall in target tissue",
+      "Function improves after clearance"
+    ],
+    "experiment": "Conduct a randomized, double-blind, placebo-controlled trial in older adults with a measurable senescence-associated condition, using intermittent dosing only under medical supervision. Obtain paired tissue biopsies where ethical, prespecify senescent-cell quantification, functional endpoints, pharmacokinetics, adverse events and durability over at least twelve months. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Tissue senescent-cell burden",
+      "Physical function",
+      "Serious adverse events"
+    ],
+    "falsification": "If placebo-controlled treatment does not reduce senescent burden or improve prespecified function, clinical senolytic efficacy is falsified at that dose.",
+    "risks": "Dasatinib can cause myelosuppression, bleeding, fluid retention and pulmonary arterial hypertension; quercetin can interact with drug metabolism. Use outside trials risks harm without proven benefit, especially in frail people taking anticoagulants or multiple medicines. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Zhu Y et al., 2015, Aging Cell, The Achilles' heel of senescent cells: from transcriptome to senolytic drugs",
+      "Xu M et al., 2018, Nature Medicine, Senolytics improve physical function and increase lifespan in old age",
+      "Hickson LJ et al., 2019, EBioMedicine, Senolytics decrease senescent cells in humans: preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease"
+    ]
+  },
+  {
+    "id": 45,
+    "slug": "fisetin-senotherapeutic",
+    "title": "Fisetin acts as a senotherapeutic in aging tissues",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "Fisetin will reduce senescent-cell burden or SASP and improve age-related function in a dose-dependent, tissue-specific manner.",
+    "mechanism": "Fisetin is a flavonoid that can inhibit PI3K/AKT and mTOR-related signaling, modulate BCL-2 family survival pathways and reduce oxidative and inflammatory signaling. In some senescent cell types these actions lower the apoptotic threshold, while in others fisetin mainly suppresses SASP. Metabolism and tissue exposure determine whether senolytic, senomorphic or antioxidant effects predominate. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Yousefzadeh and colleagues reported that fisetin reduced senescence markers in aged mice and human adipose explants and improved healthspan measures. Other cell studies show selective killing of senescent endothelial cells. Human randomized evidence for aging outcomes is lacking, and dietary exposure does not establish pharmacologic efficacy or optimal dosing. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies.",
+    "counterevidence": "Results vary by cell type, senescence inducer and concentration, often above achievable human plasma levels. Fisetin has pleiotropic effects, so functional changes may not prove senolysis. Mouse healthspan findings require independent replication, both-sex analysis and careful control of diet, microbiome and baseline pathology. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Tissue exposure predicts senolysis",
+      "SASP falls after treatment",
+      "Benefit requires senescent-cell presence"
+    ],
+    "experiment": "Randomize aged mice to vehicle and several fisetin schedules, measuring plasma and tissue metabolites, senescent-cell burden by orthogonal markers, frailty, cognition, metabolism and pathology. Include young and senescent-cell-depleted controls to test whether benefits depend on senescent cells rather than general antioxidant effects. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Senescent-cell burden",
+      "Frailty and cognition",
+      "Exposure-response relationship"
+    ],
+    "falsification": "If adequate tissue exposure produces no senolysis, SASP change or functional benefit, the senotherapeutic hypothesis fails for that regimen.",
+    "risks": "Fisetin supplements vary in purity and may interact with medicines or affect bleeding and glucose control. High-dose safety in older adults, pregnancy, liver or kidney disease is not established, and supplement use should not substitute for proven care. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Yousefzadeh MJ et al., 2018, EBioMedicine, Fisetin is a senotherapeutic that extends health and lifespan",
+      "Kirkland JL and Tchkonia T, 2020, Cell, Senolytic drugs: from discovery to translation",
+      "Justice JN et al., 2019, Mechanisms of Ageing and Development, Cellular senescence biomarker p16INK4A+ cell burden in thigh adipose is associated with poor physical function in older women"
+    ]
+  },
+  {
+    "id": 46,
+    "slug": "bcl2-inhibition-senolysis",
+    "title": "BCL-2 family inhibition induces senolysis but with narrow therapeutic index",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "Inhibiting BCL-2, BCL-xL or related survival proteins will kill defined senescent subsets, with toxicity determined by dependence in normal tissues.",
+    "mechanism": "Many senescent cells upregulate anti-apoptotic BCL-2, BCL-xL and BCL-W to withstand pro-apoptotic SASP and DNA-damage signals. BH3-mimetic drugs such as navitoclax neutralize these proteins, freeing BAX and BAK to permeabilize mitochondria and activate caspases. The same proteins protect platelets, lymphocytes and other normal cells, predicting on-target adverse effects. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Chang and colleagues showed navitoclax cleared senescent cells and rejuvenated hematopoietic and muscle stem-cell compartments in aged mice. ABT-737 and related compounds kill several senescent cell types in culture. Human cancer trials establish pharmacology and toxicities, but not senolytic efficacy for aging indications. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Some senescent cells are resistant because they rely on MCL-1 or other pathways. Navitoclax causes thrombocytopenia through BCL-xL inhibition in platelets. Mouse rejuvenation endpoints may reflect stem-cell niche changes rather than systemic aging reversal, and long-term cancer or immune effects remain uncertain. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "BCL-xL-dependent subsets die first",
+      "Platelet toxicity tracks exposure",
+      "Resistant cells upregulate MCL-1"
+    ],
+    "experiment": "Compare BH3 mimetics with different selectivity in aged mice and human tissue explants, using BH3 profiling to predict sensitivity. Randomize animals to intermittent schedules, quantify senescent subsets, platelets, immune cells, stem-cell function and tumors, and include platelet-sparing formulations or targeted delivery arms. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Senescent subset clearance",
+      "Platelet and immune toxicity",
+      "Stem-cell function"
+    ],
+    "falsification": "If senescent cells are not preferentially killed at tolerable exposures, BCL-2 inhibition lacks a usable senolytic window.",
+    "risks": "Thrombocytopenia, neutropenia, bleeding, infection and gastrointestinal injury are material risks. Targeted delivery is experimental, and cancer-drug dosing cannot be extrapolated to healthy older adults or unsupervised longevity use. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Chang J et al., 2016, Nature Medicine, Clearance of senescent cells by ABT263 rejuvenates aged hematopoietic stem cells and improves healthspan in mice",
+      "Zhu Y et al., 2016, Aging Cell, Identification of a novel senolytic agent, navitoclax, targeting the Bcl-2 family of anti-apoptotic factors",
+      "Kirkland JL and Tchkonia T, 2020, Cell, Senolytic drugs: from discovery to translation"
+    ]
+  },
+  {
+    "id": 47,
+    "slug": "senomorphics-mtor-jak",
+    "title": "Senomorphics suppress SASP through mTOR and JAK-STAT signaling",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "Modulating mTOR or JAK-STAT signaling will suppress SASP and improve function without eliminating senescent cells.",
+    "mechanism": "mTORC1 promotes translation of SASP regulators including MAPKAPK2 and IL-1alpha, while JAK-STAT signaling amplifies cytokine responses in senescent and neighboring cells. Rapamycin and related rapalogs reduce mTORC1 activity; JAK inhibitors interrupt cytokine receptor signaling. These senomorphic actions can lower inflammatory secretion while leaving arrested cells in place, potentially preserving structural or tumor-suppressive roles. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "In cultured human senescent cells, rapamycin suppressed SASP and paracrine senescence. JAK inhibition reduced inflammation and improved physical function in aged mice. Human rapalog and JAK-inhibitor trials in other diseases show immunologic activity, but direct evidence that senomorphic action improves human aging outcomes remains limited. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "mTOR and JAK pathways are essential for immunity, hematopoiesis, wound healing and metabolism. Suppressing SASP may allow senescent cells to persist or accumulate, and benefits may reflect general anti-inflammatory effects. Rapamycin can cause dyslipidemia, glucose intolerance, mouth ulcers and infection risk depending on dose. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "SASP falls without cell loss",
+      "Inflammatory function improves",
+      "Withdrawal causes SASP rebound"
+    ],
+    "experiment": "Randomize aged mice to rapalog, JAK inhibitor, senolytic, combination and vehicle arms with blinded outcomes. Verify senescent-cell counts, secretome, immune competence, wound healing, metabolism and frailty, then withdraw treatment to test rebound and durability while monitoring infection and tumor incidence. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "SASP secretome",
+      "Frailty and metabolism",
+      "Infection and wound healing"
+    ],
+    "falsification": "If pathway inhibition suppresses SASP biomarkers but does not improve function or worsens host defense, senomorphic benefit is not established.",
+    "risks": "Immunosuppression, metabolic disturbance, cytopenias, lipid changes and impaired repair are plausible harms. Chronic use in healthy people lacks safety justification, and drug interactions through CYP pathways can be clinically significant. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Laberge RM et al., 2015, Nature Cell Biology, MTOR regulates the pro-tumorigenic senescence-associated secretory phenotype by promoting IL1A translation",
+      "Herranz N et al., 2015, Nature Cell Biology, mTOR regulates MAPKAPK2 translation to control the senescence-associated secretory phenotype",
+      "Xu M et al., 2015, Proceedings of the National Academy of Sciences, JAK inhibition alleviates the cellular senescence-associated secretory phenotype and frailty in old age"
+    ]
+  },
+  {
+    "id": 48,
+    "slug": "immune-clearance-senescence",
+    "title": "Restoring immune surveillance clears senescent cells",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "Enhancing NK-cell, macrophage or T-cell recognition of senescent cells will reduce burden and improve tissue homeostasis in aging.",
+    "mechanism": "Senescent cells display stress ligands, altered MHC presentation and chemokines that can recruit NK cells, macrophages and cytotoxic T cells. Aging, chronic inflammation and checkpoint signaling impair surveillance, while some senescent cells upregulate PD-L1 or HLA-E to evade killing. Restoring recognition or removing inhibitory signals could permit endogenous clearance without directly cytotoxic drugs. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Mouse studies show NK cells limit senescent-cell accumulation in liver and other tissues, and perforin deficiency increases senescence-associated pathology. Vaccination against senescence-associated antigens reduced burden in mouse models. Human immune aging correlates with inflammation and disease, but direct proof of failed senescent-cell surveillance is limited. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Immune activation can cause tissue injury, autoimmunity and cytokine toxicity. Senescent antigens may be shared with healthy stressed cells, and tumors exploit similar pathways. Mouse antigen models may not represent heterogeneous human senescence, and enhanced clearance could impair wound healing where senescent cells are transiently useful. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "NK function predicts burden",
+      "Checkpoint blockade increases clearance",
+      "Antigen-specific T cells reduce SASP"
+    ],
+    "experiment": "Use aged mice with inducible senescent-cell reporters randomized to NK enhancement, checkpoint modulation, antigen vaccination or controls. Track immune infiltration, senescent-cell fate, tissue function, autoimmunity and tumor surveillance, with depletion experiments to prove which immune population mediates clearance. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Senescent-cell clearance rate",
+      "Tissue function",
+      "Autoimmunity and tissue injury"
+    ],
+    "falsification": "If immune enhancement increases infiltration but not senescent-cell removal or function, surveillance restoration is insufficient.",
+    "risks": "Immune therapies can trigger colitis, pneumonitis, endocrinopathies, cytokine release and loss of tolerance. Older adults have higher baseline autoimmunity and cancer complexity, requiring controlled trials and long follow-up before any preventive use. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Krizhanovsky V et al., 2008, Cell, Senescence of activated stellate cells limits liver fibrosis",
+      "Sagiv A et al., 2016, Aging Cell, NKG2D ligands mediate immunosurveillance of senescent cells",
+      "Wang TW et al., 2022, Nature, Blocking PD-L1-PD-1 improves senescence surveillance and ageing phenotypes"
+    ]
+  },
+  {
+    "id": 49,
+    "slug": "brain-glia-senescence",
+    "title": "Senescent glia contribute to cognitive aging and neurodegeneration",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "Clearing senescent astrocytes, microglia or oligodendrocyte progenitors will reduce neuroinflammation and preserve cognition in aging brain models.",
+    "mechanism": "Brain cells can enter senescence-like states after DNA damage, proteotoxic stress, amyloid or tau exposure. Senescent glia secrete inflammatory and matrix-remodeling factors, impair synaptic support, alter lipid metabolism and may spread dysfunction to neurons. Because neurons are post-mitotic and long-lived, glial niche quality strongly influences network resilience and repair. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "In tauopathy mice, clearing p16-positive cells prevented gliosis and cognitive decline. Senescent oligodendrocyte progenitors accumulate near amyloid plaques in mouse and human tissue, and senolytic treatment improved outcomes in models. Human post-mortem studies associate senescence markers with Alzheimer pathology, but causality and cell identity remain debated. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Marker expression in brain is ambiguous, and microglial states form continua rather than a single senescent category. Post-mortem tissue cannot establish temporal order. Clearing glia could impair amyloid containment, myelination, synaptic pruning and responses to injury, especially if replacement capacity is limited. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Glial senescence precedes synapse loss",
+      "Clearance lowers neuroinflammation",
+      "Cognition improves with burden reduction"
+    ],
+    "experiment": "Use aged and disease-model mice with cell-type-specific senescence reporters and inducible clearance in astrocytes, microglia or oligodendrocyte progenitors separately. Randomize, blind behavior and histology, and measure synapses, myelin, amyloid or tau, electrophysiology, gliosis and adverse neurological effects. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Cognition and synaptic density",
+      "Cell-type senescent burden",
+      "Myelin and pathology measures"
+    ],
+    "falsification": "If cell-specific clearance reduces markers without preserving synapses or cognition, glial senescence is not a dominant causal driver.",
+    "risks": "Brain-penetrant senolytics may injure neurons, vasculature or immune cells and interact with psychiatric or antiepileptic medicines. Human trials need biomarkers proving target engagement in brain, which are currently inadequate for routine stratification. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Bussian TJ et al., 2018, Nature, Clearance of senescent glial cells prevents tau-dependent pathology and cognitive decline",
+      "Zhang P et al., 2019, Nature, Senolytic therapy alleviates Aβ-associated oligodendrocyte progenitor cell senescence and cognitive deficits in an Alzheimer's disease model",
+      "Musi N et al., 2018, Aging Cell, Tau protein aggregation is associated with cellular senescence in the brain"
+    ]
+  },
+  {
+    "id": 50,
+    "slug": "senescence-biomarkers",
+    "title": "Multimarker senescence panels can stratify aging risk",
+    "domain": "Cellular senescence and senotherapeutics",
+    "hypothesis": "A validated panel combining tissue, blood and imaging markers will predict functional decline better than chronological age or single cytokines.",
+    "mechanism": "Senescence is heterogeneous, so no single marker captures arrest, DNA damage, lysosomal expansion, chromatin change and SASP across tissues. Panels may combine p16 or p21 expression, DNA-methylation patterns, circulating SASP proteins, metabolomics and functional measures. Machine-learning integration could estimate burden and treatment response if assays are standardized and biologically anchored. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "p16INK4a expression in blood T cells and adipose tissue correlates with age and physical function in human cohorts. SASP proteins predict frailty, multimorbidity and mortality in observational studies. Mouse reporter models show tissue-specific accumulation, supporting panel approaches, but human reference standards and causal thresholds are not established. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Markers are influenced by infection, cancer, obesity, medicines and acute stress. Blood may not reflect brain, muscle or vascular senescence. Panels trained on chronological age can become circular clocks rather than measures of senescent cells, and commercial tests may outpace validation, reproducibility and clinical utility. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Panel outperforms age alone",
+      "Markers change with verified clearance",
+      "Prediction validates externally"
+    ],
+    "experiment": "Prospectively recruit diverse older adults with repeated blood, adipose or skin sampling where ethical, functional testing and incident disease follow-up. Pre-register panel construction, lock algorithms before validation, compare against age and clinical models, and test responsiveness in randomized senotherapeutic trials with tissue target engagement. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Incident frailty prediction",
+      "Assay reproducibility",
+      "Treatment-response discrimination"
+    ],
+    "falsification": "If the panel does not improve external prediction or respond to verified clearance, it should not be used as a senescence measure.",
+    "risks": "False labeling can cause anxiety, insurance or employment discrimination and unnecessary treatment. Invasive sampling, data privacy and unequal access require governance, and biomarker change alone must not be marketed as rejuvenation. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Justice JN et al., 2019, Mechanisms of Ageing and Development, Cellular senescence biomarker p16INK4A+ cell burden in thigh adipose is associated with poor physical function in older women",
+      "Liu J et al., 2019, Aging Cell, Expression of p16INK4a in peripheral blood T-cells is a biomarker of human aging",
+      "Basisty N et al., 2020, PLoS Biology, A proteomic atlas of senescence-associated secretomes for human cells"
+    ]
+  },
+  {
+    "id": 51,
+    "slug": "partial-reprogramming-osk",
+    "title": "Transient OSK partial reprogramming reverses age-associated epigenetic states",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "Brief, controlled expression of OCT4, SOX2 and KLF4 will reset epigenetic age marks while preserving cell identity and function.",
+    "mechanism": "Yamanaka factors remodel chromatin accessibility, enhancer activity and DNA methylation. Short pulses may restore youthful gene-expression programs and heterochromatin without completing pluripotency, whereas prolonged expression erases lineage identity. The therapeutic window depends on dose, duration, cell type, delivery and the stability of identity networks that resist dedifferentiation. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Ocampo and colleagues showed cyclic OSKM expression ameliorated aging hallmarks and extended lifespan in progeroid mice. Lu and colleagues used OSK to restore vision in mouse optic nerve injury and glaucoma models. Human cells show epigenetic age reversal after transient reprogramming in culture, but no human in-vivo efficacy is established. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies.",
+    "counterevidence": "Most lifespan evidence is from progeroid mice, not normal aging. Reprogramming can cause teratomas, dysplasia and loss of identity, and epigenetic clock reversal may not equal functional rejuvenation. Delivery to human tissues, immune responses and long-term cancer risk remain unresolved. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Epigenetic age falls before identity loss",
+      "Function improves after pulses",
+      "Benefit persists after factor withdrawal"
+    ],
+    "experiment": "Randomize naturally aged mice to inducible OSK pulses at several doses and durations versus vehicle and continuous-expression controls. Use lineage tracing, single-cell transcriptomics and methylation profiling, blinded functional tests, tumor surveillance and long-term follow-up to map the identity-preserving window in multiple tissues. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Epigenetic age and identity score",
+      "Tissue function",
+      "Dysplasia and tumor incidence"
+    ],
+    "falsification": "If epigenetic marks reset only when identity is lost or tumors increase, safe partial reprogramming is falsified for that regimen.",
+    "risks": "Oncogenesis, teratoma formation, tissue disorganization and immune reactions to vectors are major risks. Human use would require precise delivery, controllable expression, cancer monitoring and regulated trials, not unsupervised gene-therapy experimentation. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Ocampo A et al., 2016, Cell, In Vivo Amelioration of Age-Associated Hallmarks by Partial Cellular Reprogramming",
+      "Lu Y et al., 2020, Nature, Reprogramming to recover youthful epigenetic information and restore vision",
+      "Browder KC et al., 2022, Nature Aging, In vivo partial reprogramming alters age-associated molecular changes during physiological aging in mice"
+    ]
+  },
+  {
+    "id": 52,
+    "slug": "oskm-teratoma-window",
+    "title": "The reprogramming safety window is defined by dose and duration",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "There is a measurable dose-duration threshold below which partial reprogramming rejuvenates cells and above which pluripotency and tumor risk rise sharply.",
+    "mechanism": "Transcription-factor networks exhibit nonlinear transitions: low or transient OSKM activity remodels age-associated chromatin, while sustained high activity activates endogenous pluripotency circuits and suppresses lineage programs. c-MYC additionally drives proliferation and genomic instability. Cell-cycle state, p53 competence and tissue niche modify thresholds, making universal dosing unlikely. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Mouse studies show continuous OSKM can cause teratomas and mortality, whereas cyclic induction was safer in progeroid models. Excluding c-MYC reduced tumor risk in optic nerve experiments. Human cell maturation-phase transient reprogramming restored youthful marks without full pluripotency in culture, but in-vivo thresholds are unknown. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Safety in short mouse experiments does not exclude late tumors or rare dedifferentiated clones. Biomarkers of identity may miss small dangerous populations. Progeroid and injured tissues may respond differently from healthy aged human organs, and vector persistence can convert a pulse into chronic expression. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Tumor risk rises nonlinearly with dose",
+      "OSK is safer than OSKM",
+      "Identity markers predict adverse transition"
+    ],
+    "experiment": "Perform dose-duration matrix studies in aged mice with barcoded lineage tracing and single-cell profiling, including OSK versus OSKM and vector-only controls. Follow animals for lifespan, necropsy all tumors, quantify residual pluripotent cells by sensitive assays and test whether early biomarkers predict later dysplasia. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Identity-preserving dose range",
+      "Teratoma and cancer incidence",
+      "Residual pluripotent-cell frequency"
+    ],
+    "falsification": "If rejuvenation and tumorigenic transition cannot be separated by dose, duration or biomarkers, clinical partial reprogramming lacks a safety window.",
+    "risks": "Even rare transformed clones could be lethal, and monitoring may not detect them before growth. Germline exposure, vector integration and off-target expression must be excluded, with long-term registries in any future human trial. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Ocampo A et al., 2016, Cell, In Vivo Amelioration of Age-Associated Hallmarks by Partial Cellular Reprogramming",
+      "Lu Y et al., 2020, Nature, Reprogramming to recover youthful epigenetic information and restore vision",
+      "Gill D et al., 2022, eLife, Multi-omic rejuvenation of human cells by maturation phase transient reprogramming"
+    ]
+  },
+  {
+    "id": 53,
+    "slug": "epigenetic-clock-reversal",
+    "title": "Epigenetic clock reversal predicts functional rejuvenation only when coupled to physiology",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "Interventions that reverse DNA-methylation age will improve function only if clock changes reflect restored regulatory networks rather than cell-composition shifts.",
+    "mechanism": "DNA-methylation clocks capture age-associated CpG changes shaped by development, cell identity, inflammation and environmental exposure. Reprogramming, metabolic interventions or immune-cell shifts can move clock estimates without necessarily repairing tissue. Causal interpretation requires linking specific CpG regulatory changes to gene expression, cell function and organismal outcomes across tissues. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Horvath and Hannum clocks predict chronological age and mortality risk observationally. Partial reprogramming reverses methylation age in mouse and human cells. Small human studies of lifestyle or growth-hormone-related interventions report clock changes, but sample sizes, confounding and lack of hard endpoints prevent causal conclusions. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Clocks differ by tissue and algorithm and can be gamed by altering blood-cell proportions. Methylation age may be a biomarker, not a driver. Regression to the mean, batch effects and selective reporting can create apparent rejuvenation, especially in small uncontrolled studies. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Clock change correlates with function",
+      "Cell composition does not explain effect",
+      "Multiple clocks agree across tissues"
+    ],
+    "experiment": "Embed methylation profiling in randomized trials with paired tissue and blood samples, cell-type deconvolution, blinded batch processing and prespecified functional endpoints. Compare interventions expected to change composition only versus regulatory state, and test mediation of functional outcomes by clock change in external cohorts. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Methylation age change",
+      "Functional endpoint change",
+      "Cell-composition-adjusted effect"
+    ],
+    "falsification": "If clock reversal repeatedly occurs without functional benefit, methylation age is not a sufficient surrogate for rejuvenation.",
+    "risks": "Commercial clock testing can mislead consumers and encourage unproven interventions. Privacy risks arise from epigenetic data, and surrogate approval without clinical benefit could expose patients to harmful treatments. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Horvath S, 2013, Genome Biology, DNA methylation age of human tissues and cell types",
+      "Hannum G et al., 2013, Molecular Cell, Genome-wide methylation profiles reveal quantitative views of human aging rates",
+      "Lu AT et al., 2019, Aging, DNA methylation GrimAge strongly predicts lifespan and healthspan"
+    ]
+  },
+  {
+    "id": 54,
+    "slug": "reprogramming-optic-nerve",
+    "title": "OSK reprogramming restores youthful epigenetic information in retinal ganglion cells",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "Controlled OSK expression in retinal ganglion cells will restore axon regeneration and visual function after injury or glaucomatous stress.",
+    "mechanism": "Retinal ganglion cells lose regenerative capacity with age partly through epigenetic silencing of growth programs. OSK expression can remodel DNA methylation and chromatin, reactivating developmental axon-growth genes while preserving neuronal identity if expression is transient. TET enzymes and DNA demethylation appear required for the regenerative effect in mouse models. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Lu and colleagues reported that OSK promoted axon regeneration after optic nerve crush, restored vision in glaucoma and aged mice, and reversed methylation age patterns. Effects depended on TET1 and TET2. Human evidence is absent, and mouse retinal anatomy, immune privilege and injury models differ from human glaucoma. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies.",
+    "counterevidence": "Axon regrowth does not guarantee correct targeting, synapse formation or durable vision. Viral delivery, inflammation and intraocular pressure confound outcomes. Glaucoma involves vascular, metabolic and biomechanical factors beyond ganglion-cell epigenetics, and aged human neurons may have irreversible axon loss. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Methylation reset precedes regeneration",
+      "Axons reconnect to targets",
+      "Visual function improves durably"
+    ],
+    "experiment": "Randomize aged and glaucoma-model animals to OSK vector, control vector and standard pressure-lowering care, with masked visual testing, retinal imaging, axon tracing and single-cell profiling. Include dose escalation, tumor and inflammation monitoring, and replication in a larger-eye model before human translation. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Visual function",
+      "Axon regeneration and targeting",
+      "Ocular inflammation and tumors"
+    ],
+    "falsification": "If methylation resets without axon targeting or visual improvement, epigenetic rejuvenation is insufficient for retinal repair.",
+    "risks": "Intraocular gene therapy can cause inflammation, retinal detachment, cataract and vision loss. Off-target reprogramming in proliferative retinal cells could cause tumors, requiring long-term ophthalmic surveillance. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Lu Y et al., 2020, Nature, Reprogramming to recover youthful epigenetic information and restore vision",
+      "Kane AE and Sinclair DA, 2019, Nature Reviews Genetics, Epigenetic changes during aging and their reprogramming potential",
+      "Yang JH et al., 2023, Cell, Loss of epigenetic information as a cause of mammalian aging"
+    ]
+  },
+  {
+    "id": 55,
+    "slug": "reprogramming-skin-wound",
+    "title": "Partial reprogramming improves skin repair without erasing keratinocyte identity",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "Transient reprogramming of aged skin cells will accelerate wound closure and restore barrier function while maintaining epidermal lineage programs.",
+    "mechanism": "Aged keratinocytes and fibroblasts show altered chromatin, reduced proliferation, senescence and impaired matrix production. Brief OSK or chemical reprogramming may restore youthful enhancer activity, collagen organization and stem-cell responsiveness. Wound healing requires coordinated inflammation, angiogenesis, re-epithelialization and remodeling, so cell rejuvenation must integrate with immune and vascular signals. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Transient reprogramming rejuvenated human fibroblasts and keratinocyte-related functions in culture, including collagen production. Mouse partial reprogramming improved some skin and muscle regenerative measures. Human wound evidence is indirect, and chronic wounds in diabetes or vascular disease involve ischemia, infection and neuropathy beyond cell age. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Faster closure can produce weak, fibrotic or cancer-prone skin. Reprogramming may increase proliferation of mutated clones common in sun-exposed skin. In-vitro rejuvenation often uses young culture conditions that do not reproduce aged dermis, microbiome, blood supply or mechanical forces. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Re-epithelialization accelerates",
+      "Barrier function normalizes",
+      "Identity and tumor markers remain stable"
+    ],
+    "experiment": "Use aged mice and human skin explants randomized to transient reprogramming, vehicle and standard wound care, with standardized wounds and blinded histology. Measure closure, tensile strength, barrier recovery, angiogenesis, infection, lineage identity, clonal expansion and tumor formation over extended follow-up. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Wound closure and strength",
+      "Epidermal identity score",
+      "Dysplasia and infection"
+    ],
+    "falsification": "If wounds close faster but barrier, strength or safety worsen, partial reprogramming is not therapeutically rejuvenating for skin.",
+    "risks": "Skin cancers, keloids, infection and delayed healing are key risks, especially in diabetes and immunosuppression. Topical or viral delivery must avoid systemic exposure and germline or environmental release concerns. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Gill D et al., 2022, eLife, Multi-omic rejuvenation of human cells by maturation phase transient reprogramming",
+      "Browder KC et al., 2022, Nature Aging, In vivo partial reprogramming alters age-associated molecular changes during physiological aging in mice",
+      "Rando TA and Chang HY, 2012, Cell Stem Cell, Aging, rejuvenation, and epigenetic reprogramming: resetting the aging clock"
+    ]
+  },
+  {
+    "id": 56,
+    "slug": "chemical-reprogramming",
+    "title": "Chemical cocktails can partially rejuvenate cells without transgenes",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "Defined small-molecule cocktails will reverse age-associated transcriptomic and epigenetic signatures in human cells without inducing pluripotency.",
+    "mechanism": "Small molecules can inhibit kinases, epigenetic enzymes and metabolic pathways that maintain aged chromatin states. Combinations originally developed for chemical pluripotency may, at lower intensity or shorter duration, remodel enhancers and restore youthful gene expression. Avoiding viral transgenes could improve control, washout and manufacturability if specificity and toxicity are acceptable. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Yang and colleagues reported chemical cocktails that reversed transcriptomic age signatures in human cells within days. Earlier chemical reprogramming generated pluripotent cells from mouse somatic cells. Evidence remains cell-culture based, with limited demonstration of durable function, in-vivo delivery, tissue specificity or safety in aged organisms. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Transcriptomic age scores can shift through stress, proliferation or cell selection rather than rejuvenation. Cocktails contain pleiotropic compounds with unknown interactions and possible carcinogenicity. Culture reversal may disappear after washout, and aged tissues impose extracellular, immune and vascular constraints absent in dishes. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Age signatures reverse after washout",
+      "Identity remains intact",
+      "Function improves beyond proliferation"
+    ],
+    "experiment": "Test cocktails in primary aged human cells from multiple donors and tissues with vehicle, single-agent and OSK controls. Use blinded omics, identity scoring, functional assays, genomic stability testing and washout durability, then advance only reproducible combinations to aged-animal pharmacokinetic and toxicity studies. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Transcriptomic and methylation age",
+      "Cell identity and function",
+      "Genomic instability and toxicity"
+    ],
+    "falsification": "If signature reversal reflects selection or stress and does not persist with improved function, chemical rejuvenation is not established.",
+    "risks": "Small molecules can injure liver, kidney, marrow and developing tissues and may promote tumors. Supplement-like marketing would be unsafe without pharmaceutical-grade purity, dosing, interaction studies and regulated trials. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "Yang JH et al., 2023, Aging, Chemically induced reprogramming to reverse cellular aging",
+      "Hou P et al., 2013, Science, Pluripotent stem cells induced from mouse somatic cells by small-molecule compounds",
+      "Gill D et al., 2022, eLife, Multi-omic rejuvenation of human cells by maturation phase transient reprogramming"
+    ]
+  },
+  {
+    "id": 57,
+    "slug": "epigenetic-editing-aging",
+    "title": "Targeted epigenetic editing can correct age-associated regulatory drift",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "Guiding epigenetic editors to specific age-drifted loci will restore youthful gene expression and cell function without genome-wide reprogramming.",
+    "mechanism": "CRISPR-based dCas9 fusions can recruit DNA methyltransferases, demethylases, histone acetyltransferases or repressors to chosen promoters and enhancers. If particular CpG or histone changes causally silence repair genes or activate inflammatory programs, locus-specific editing could reverse them while preserving identity. Delivery, durability and off-target epigenetic effects determine feasibility. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Epigenetic editing has altered gene expression and phenotypes in cultured cells and mouse models for imprinting, metabolism and neurological targets. Aging-specific causal loci are less established; most age-associated methylation sites are biomarkers. Human therapeutic evidence for epigenetic editing in aging is absent. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Age drift is genome-wide and cell-type specific, so editing a few loci may be insufficient. Editors can bind off target, spread marks beyond intended regions or trigger immune responses. Methylation changes may be compensatory, and reversing them could activate retrotransposons or oncogenes. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Edited loci restore expression",
+      "Function improves without global reset",
+      "Off-target marks remain minimal"
+    ],
+    "experiment": "Identify candidate loci by causal perturbation screens in aged human cells, then test dCas9 editors against inactive-editor and non-targeting controls. Measure genome-wide methylation, chromatin, transcriptome, function and clonal growth, followed by tissue-targeted animal studies with biodistribution and long-term tumor monitoring. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Target-locus epigenetic change",
+      "Gene expression and function",
+      "Genome-wide off-target effects"
+    ],
+    "falsification": "If precise locus correction does not alter expression or function, those marks are not causal aging drivers.",
+    "risks": "Durable epigenetic changes could be difficult to reverse and may affect future cell generations. Delivery vectors, immune reactions and unintended germline exposure require stringent containment and ethical oversight. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "Liu XS et al., 2016, Cell, Editing DNA methylation in the mammalian genome",
+      "Kearns NA et al., 2015, Nature Methods, Cas9 effector engineering for targeted gene regulation and epigenetic editing",
+      "Kane AE and Sinclair DA, 2019, Nature Reviews Genetics, Epigenetic changes during aging and their reprogramming potential"
+    ]
+  },
+  {
+    "id": 58,
+    "slug": "heterochromatin-sirt6",
+    "title": "Loss of heterochromatin and SIRT6 dysfunction accelerate aging",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "Preserving SIRT6-dependent heterochromatin will limit retrotransposon activation, DNA damage and age-related tissue decline.",
+    "mechanism": "SIRT6 is an NAD+-dependent deacetylase that maintains heterochromatin at telomeres and repetitive elements, supports DNA repair and represses LINE1 retrotransposons. Aging and DNA damage can redistribute sirtuins and loosen heterochromatin, increasing genomic instability and innate immune activation. Restoring SIRT6 activity may stabilize repetitive DNA and inflammatory control. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Sirt6-deficient mice show premature aging phenotypes, while SIRT6 overexpression extended lifespan in male mice in one study. Human SIRT6 variants and expression associate with longevity and metabolic traits observationally. Cell studies link SIRT6 loss to LINE1 activation and interferon responses, but human causal intervention evidence is lacking. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Mouse knockout phenotypes may reflect developmental or metabolic defects rather than normal aging. SIRT6 has many substrates, and overexpression effects are sex- and context-dependent. Retrotransposon activation may be a consequence of damage, and suppressing it could impair needed immune or stress responses. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Heterochromatin marks are preserved",
+      "LINE1 activity declines",
+      "DNA damage and inflammation fall"
+    ],
+    "experiment": "Use inducible, tissue-specific SIRT6 gain- and loss-of-function in adult mice to avoid developmental confounding, randomized against catalytically inactive controls. Measure heterochromatin, LINE1 RNA and insertions, DNA damage, metabolism, frailty, cancer and lifespan in both sexes with blinded pathology. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Heterochromatin and LINE1 activity",
+      "DNA damage burden",
+      "Healthspan and cancer incidence"
+    ],
+    "falsification": "If SIRT6 restoration normalizes heterochromatin without improving tissue function, heterochromatin loss is not a dominant driver.",
+    "risks": "Activating sirtuins may alter glucose, lipid and immune regulation and could support tumor metabolism in some contexts. NAD+-pathway interventions have broad effects and require cancer and metabolic monitoring. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Mostoslavsky R et al., 2006, Cell, Genomic instability and aging-like phenotype in the absence of mammalian SIRT6",
+      "Kanfi Y et al., 2012, Nature, The sirtuin SIRT6 regulates lifespan in male mice",
+      "Simon M et al., 2019, Cell Metabolism, SIRT6 is a key regulator of mitochondrial function in the brain"
+    ]
+  },
+  {
+    "id": 59,
+    "slug": "dna-methylation-drift",
+    "title": "DNA methylation drift contributes to loss of cell identity with age",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "Age-associated methylation drift at enhancers will reduce transcriptional fidelity and impair stress responses in long-lived cells.",
+    "mechanism": "Maintenance methylation is imperfect, and environmental exposures, replication history and altered DNMT or TET activity produce stochastic gains and losses at CpGs. Enhancer drift can weaken lineage transcription-factor binding, activate cryptic programs and increase cell-to-cell variability. In stem cells, drift may be propagated to progeny and alter differentiation. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Human and mouse studies show reproducible age-associated methylation changes and increased epigenetic variability with age. Clocks based on these changes predict mortality and disease. Experimental perturbation of methylation machinery alters differentiation and aging phenotypes in models, but specific drift events causing human functional decline remain incompletely mapped. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Many methylation changes are adaptive, neutral or secondary to inflammation and cell-composition change. Bulk tissue averages hide rare pathogenic cells. Correcting drift globally could erase needed cell identity or imprinted marks, and clock sites may not be the causal regulatory sites. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Drift predicts transcriptional noise",
+      "Enhancer drift impairs stress response",
+      "Correction restores fidelity"
+    ],
+    "experiment": "Track single-cell methylation and transcriptomes longitudinally in mouse stem-cell lineages and human donor cells, then perturb candidate enhancers with epigenetic editing. Compare edited, inactive-editor and unedited clones for identity fidelity, differentiation, stress response and clonal expansion under controlled conditions. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Single-cell methylation variability",
+      "Transcriptional fidelity",
+      "Differentiation and stress response"
+    ],
+    "falsification": "If drift does not predict dysfunction or correction does not restore fidelity, methylation drift is mainly a biomarker.",
+    "risks": "Epigenetic interventions can disturb imprinting, retrotransposon silencing and tumor suppression. Longitudinal human sampling is invasive in many tissues, and data governance must prevent discriminatory use of epigenetic risk scores. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Horvath S, 2013, Genome Biology, DNA methylation age of human tissues and cell types",
+      "Issa JP, 2014, Nature Reviews Genetics, Aging and epigenetic drift: a vicious cycle",
+      "Sen P et al., 2016, Cell Metabolism, Epigenetic mechanisms of longevity and aging"
+    ]
+  },
+  {
+    "id": 60,
+    "slug": "histone-modification-aging",
+    "title": "Age-related histone modification imbalance alters gene regulation",
+    "domain": "Epigenetic reprogramming",
+    "hypothesis": "Restoring youthful histone acetylation and methylation balance will improve stress resistance and tissue function in aged cells.",
+    "mechanism": "Histone marks such as H3K9ac, H3K27me3, H3K9me3 and H4K20me3 regulate chromatin compaction and gene expression. Aging alters histone supply, modifying enzymes and reader proteins, causing redistribution rather than uniform loss or gain. These changes can silence repair genes, derepress repeats and reduce dynamic responses to stress or differentiation cues. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Yeast, worm, fly and mouse studies link histone-modifying enzymes to lifespan and age phenotypes. Human cells show age-associated chromatin changes, and senescence involves heterochromatin foci and altered histone marks. Direct human evidence that modifying histone balance safely improves aging outcomes is absent. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Histone changes are highly context dependent and may compensate for DNA damage. Broad HDAC or methyltransferase inhibition affects thousands of genes and can cause cytopenias, cardiac effects and developmental toxicity. Model-organism lifespan effects often depend on diet, reproduction and genetic background. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Youthful mark distribution is restored",
+      "Stress-induced transcription improves",
+      "Repeat derepression declines"
+    ],
+    "experiment": "Use aged primary human cells and mouse tissues with targeted modulation of specific histone enzymes, including catalytically inactive controls. Map chromatin by ChIP-seq or CUT&RUN, measure transcription dynamics after stress, function, genomic stability and tumor-related proliferation, then test tissue-restricted delivery in animals. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Histone mark distribution",
+      "Stress-response transcription",
+      "Function and genomic stability"
+    ],
+    "falsification": "If histone marks normalize without improved dynamic regulation or function, mark imbalance is not a sufficient causal target.",
+    "risks": "Epigenetic drugs can cause marrow suppression, fatigue, cardiac conduction effects and teratogenicity. Chronic preventive use in healthy people would require exceptional safety evidence and biomarker-guided dosing. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Sen P et al., 2016, Cell Metabolism, Epigenetic mechanisms of longevity and aging",
+      "Pal S and Tyler JK, 2016, Science Advances, Epigenetics and aging",
+      "Kane AE and Sinclair DA, 2019, Nature Reviews Genetics, Epigenetic changes during aging and their reprogramming potential"
+    ]
+  },
+  {
+    "id": 61,
+    "slug": "hsc-aging-rejuvenation",
+    "title": "Rejuvenating aged hematopoietic stem cells restores balanced blood production",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "Correcting intrinsic and niche defects in aged hematopoietic stem cells will restore lymphoid output and immune competence without increasing leukemia risk.",
+    "mechanism": "Hematopoietic stem cells accumulate DNA damage, epigenetic drift, mitochondrial dysfunction and altered polarity with age, while marrow niches become inflammatory and adipose-rich. Aged HSCs show myeloid bias, reduced regenerative capacity and clonal expansion. Interventions may target autophagy, polarity, inflammatory signaling or niche factors to restore balanced differentiation. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Mouse HSCs show cell-intrinsic aging after transplantation into young recipients, and young niche signals partially improve function. Human aging associates with clonal hematopoiesis, myeloid bias and reduced vaccine responses. Ex-vivo expansion and gene correction are clinically established for some blood disorders, but rejuvenation for normal aging is unproven. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies.",
+    "counterevidence": "Transplantation stress itself alters HSC behavior, and mouse marrow differs from human. Clonal hematopoiesis can be adaptive or pre-malignant depending on mutation. Enhancing stem-cell proliferation may accelerate exhaustion or leukemia, and immune decline also reflects thymic involution and peripheral T-cell aging. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Lymphoid output increases",
+      "Clonal diversity is preserved",
+      "Vaccine response improves"
+    ],
+    "experiment": "Compare aged mouse HSCs treated ex vivo or in vivo with candidate rejuvenation versus vehicle, followed by competitive transplantation into young and aged recipients. Track lineage output, clonal barcodes, mutations, immune challenge, marrow niche state and leukemia over lifespan with blinded hematopathology. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Lineage-balanced reconstitution",
+      "Clonal diversity and mutations",
+      "Immune challenge response"
+    ],
+    "falsification": "If treated HSCs do not improve balanced reconstitution or immune function, intrinsic rejuvenation is insufficient.",
+    "risks": "Manipulating HSCs risks leukemia, marrow failure, infection and graft complications. Human translation requires mutation screening, long-term follow-up and restriction to regulated settings with clear clinical indications. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Rossi DJ et al., 2005, Proceedings of the National Academy of Sciences, Cell intrinsic alterations underlie hematopoietic stem cell aging",
+      "Jaiswal S et al., 2014, New England Journal of Medicine, Age-related clonal hematopoiesis associated with adverse outcomes"
+    ]
+  },
+  {
+    "id": 62,
+    "slug": "muscle-satellite-cell-aging",
+    "title": "Restoring satellite-cell function improves aged muscle regeneration",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "Reactivating quiescence control and niche signaling in aged muscle satellite cells will improve regeneration and strength after injury.",
+    "mechanism": "Satellite cells reside under the basal lamina and activate after injury to proliferate, differentiate and fuse into fibers. Aging alters Notch, Wnt, p38 MAPK, autophagy and systemic factors, pushing some cells into senescence or fibrogenic fates. Fibrosis, denervation, vascular decline and inflammation further limit repair beyond the stem cells themselves. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Conboy and colleagues showed young systemic environment rejuvenated aged muscle progenitors in parabiosis. Sousa-Victor and colleagues found geriatric satellite cells switch from reversible quiescence to senescence. Human aged muscle shows reduced satellite-cell abundance in some muscles and impaired regeneration, though exercise can partially preserve function. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Parabiosis effects may reflect dilution of aged factors, shared organs or surgical stress rather than a single youthful molecule. Human sarcopenia involves motor neurons, mitochondria, protein synthesis and activity, not only satellite cells. Forcing proliferation could exhaust stem cells or increase fibrosis and tumor risk. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Satellite-cell activation normalizes",
+      "Fiber regeneration improves",
+      "Strength recovery accelerates"
+    ],
+    "experiment": "Randomize aged mice to niche-targeted intervention, exercise comparator, combination and vehicle after standardized muscle injury. Use lineage tracing, single-cell profiling, force measurements, fibrosis quantification and repeated-injury challenges to test stem-cell reserve, with both sexes and blinded histology. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Regenerated fiber quality",
+      "Muscle force recovery",
+      "Satellite-cell reserve after repeat injury"
+    ],
+    "falsification": "If satellite-cell markers normalize but force and repeat regeneration do not improve, satellite-cell rejuvenation is not sufficient.",
+    "risks": "Growth-factor or Wnt manipulation can cause fibrosis, heterotopic ossification or tumors. Human trials must separate drug effects from rehabilitation, nutrition and activity, and monitor falls and cardiovascular risk. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Conboy IM et al., 2005, Nature, Rejuvenation of aged progenitor cells by exposure to a young systemic environment",
+      "Sousa-Victor P et al., 2014, Nature, Geriatric muscle stem cells switch reversible quiescence into senescence",
+      "Brack AS et al., 2007, Science, Increased Wnt signaling during aging alters muscle stem cell fate and increases fibrosis"
+    ]
+  },
+  {
+    "id": 63,
+    "slug": "neural-stem-cell-hippocampus",
+    "title": "Enhancing hippocampal neural stem-cell function improves cognitive aging",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "Restoring neurogenic niche signals in the aged hippocampus will increase functional new neurons and improve pattern separation.",
+    "mechanism": "Adult hippocampal neural stem cells in the dentate gyrus generate granule neurons that integrate into circuits supporting learning and pattern separation. Aging reduces proliferation through altered Wnt, BMP, Notch, vascular and immune signals, while inflammation and senescence impair differentiation. Exercise, enrichment and metabolic state modulate the niche. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Mouse studies show young systemic factors and exercise enhance neurogenesis and cognition, while aged milieu suppresses progenitor activity. Human post-mortem studies report persistent hippocampal neurogenesis into older age, though magnitude and functional importance are debated. Direct causal human evidence is lacking. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Adult human neurogenesis measurement is technically difficult and contested. Cognitive aging also reflects synapse loss, vascular disease, sleep, sensory impairment and neurodegeneration. Increasing proliferation without correct integration could cause aberrant circuits, seizures or depletion of stem-cell reserve. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "New neurons integrate synaptically",
+      "Pattern separation improves",
+      "Niche inflammation declines"
+    ],
+    "experiment": "Use aged mice with inducible lineage tracing randomized to niche intervention, exercise, combination and control conditions. Measure newborn neuron survival, dendritic integration, electrophysiology, pattern-separation behavior, seizure activity and stem-cell reserve, controlling stress, sleep and enrichment across cages. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Integrated newborn neurons",
+      "Pattern-separation performance",
+      "Aberrant integration or seizures"
+    ],
+    "falsification": "If neurogenesis increases without circuit integration or cognitive benefit, stem-cell activation alone is not rejuvenating.",
+    "risks": "Brain interventions risk seizures, mood changes, tumors and off-target vascular effects. Human biomarkers for neurogenesis are inadequate, so trials would need validated imaging or fluid proxies and careful cognitive endpoints. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Villeda SA et al., 2011, Nature, The ageing systemic milieu negatively regulates neurogenesis and cognitive function",
+      "Katsimpardi L et al., 2014, Science, Vascular and neurogenic rejuvenation of the aging mouse brain by young systemic factors",
+      "Boldrini M et al., 2018, Cell Stem Cell, Human hippocampal neurogenesis persists throughout aging"
+    ]
+  },
+  {
+    "id": 64,
+    "slug": "msc-secretome-aging",
+    "title": "Mesenchymal stromal cell secretome improves aged tissue repair",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "Defined extracellular vesicles or secreted factors from mesenchymal stromal cells will improve repair in aged tissues without requiring cell engraftment.",
+    "mechanism": "Mesenchymal stromal cells secrete cytokines, growth factors, lipids and extracellular vesicles containing proteins and RNAs that modulate macrophages, endothelial cells, fibroblasts and stem-cell niches. Benefits in many models are paracrine and transient rather than due to long-term differentiation. Donor age, tissue source, culture conditions and vesicle isolation strongly affect potency. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Animal studies report improved wound, cardiac, kidney and neurological outcomes after MSCs or conditioned medium. Human trials show feasibility and some disease-specific signals, but heterogeneity, small samples and inconsistent endpoints limit conclusions. No MSC secretome product is established as a general anti-aging therapy. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "MSC identity is heterogeneous, and vesicle preparations may contain contaminants or pro-coagulant material. Positive animal studies are vulnerable to publication bias and non-physiologic injury models. Immunomodulation can impair infection or cancer surveillance, and donor-derived products raise transmissible-agent and batch-consistency concerns. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Vesicle potency predicts repair",
+      "Macrophage inflammation resolves",
+      "Benefit occurs without engraftment"
+    ],
+    "experiment": "Manufacture characterized vesicle batches from young and aged donors, randomize aged animals to vesicles, vesicle-depleted medium, recombinant factor controls and vehicle. Predefine potency assays, biodistribution, dose response, functional endpoints, thrombosis, infection and tumor monitoring, with independent batch replication. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Tissue repair function",
+      "Vesicle potency biomarkers",
+      "Thrombosis and tumor events"
+    ],
+    "falsification": "If characterized secretome does not outperform depleted controls, paracrine rejuvenation claims are falsified for that preparation.",
+    "risks": "Unregulated stem-cell clinics pose infection, embolism, immune reaction and financial exploitation risks. Products require donor screening, sterility, potency standards and regulated trials before clinical use. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Caplan AI and Correa D, 2011, Cell Stem Cell, The MSC: an injury drugstore",
+      "Pittenger MF et al., 2019, npj Regenerative Medicine, Mesenchymal stem cell perspective: cell biology to clinical progress",
+      "Dominici M et al., 2006, Cytotherapy, Minimal criteria for defining multipotent mesenchymal stromal cells"
+    ]
+  },
+  {
+    "id": 65,
+    "slug": "ipsc-cell-replacement",
+    "title": "iPSC-derived cell replacement can restore lost cell types in aging diseases",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "Transplanting quality-controlled iPSC-derived cells will replace lost neurons, retinal cells or pancreatic beta cells and improve organ function.",
+    "mechanism": "Induced pluripotent stem cells can be differentiated into defined lineages, expanded and screened before transplantation. Replacement aims to restore cell number and function rather than rejuvenate remaining aged tissue. Success requires maturation, vascular integration, immune compatibility, correct circuitry or hormone responsiveness and absence of residual pluripotent or mutated clones. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Human iPSC-derived retinal pigment epithelial and dopaminergic neuron trials have begun for macular degeneration and Parkinson disease, building on animal engraftment studies. Stem-cell-derived islet products show insulin production in early human studies. Long-term efficacy, durability and comparative benefit remain under investigation. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Transplanted cells may fail to integrate, be rejected, form tumors or reproduce disease if genetic risk persists. Aged host niches can impair survival. Manufacturing variability, cost and immunosuppression limit scalability, and early trial improvements may reflect placebo, surgery or selection effects. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Grafts survive and mature",
+      "Organ-specific function improves",
+      "No residual pluripotent cells expand"
+    ],
+    "experiment": "Conduct randomized trials where feasible against standard care or sham-controlled designs when ethical, using GMP cell products with genomic screening and prespecified functional endpoints. Track graft survival by imaging or biomarkers, immune suppression burden, tumors, durability and patient-reported outcomes for years. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Graft survival and maturation",
+      "Organ function",
+      "Tumor and rejection events"
+    ],
+    "falsification": "If grafts survive without meaningful functional improvement, cell replacement alone is insufficient for that disease stage.",
+    "risks": "Tumorigenicity, rejection, infection from immunosuppression, surgical injury and high cost are major concerns. Patients need transparent consent about experimental status and long-term monitoring obligations. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Takahashi K and Yamanaka S, 2006, Cell, Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors",
+      "Mandai M et al., 2017, New England Journal of Medicine, Autologous induced stem-cell-derived retinal cells for macular degeneration",
+      "Doi D et al., 2020, Nature, Pre-clinical study of induced pluripotent stem cell-derived dopaminergic progenitor cells for Parkinson's disease"
+    ]
+  },
+  {
+    "id": 66,
+    "slug": "organoids-tissue-engineering",
+    "title": "Engineered tissues and organoids can model and replace aged organ function",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "Vascularized engineered tissues derived from rejuvenated or young cells will integrate and restore function better than aged-cell constructs.",
+    "mechanism": "Organoids self-organize from stem cells into miniature tissue structures, while tissue engineering combines cells, scaffolds, perfusion and mechanical cues to build larger constructs. Aging affects cell potency, matrix stiffness, vascularization and immune compatibility. Prevascularization and maturation bioreactors aim to overcome diffusion limits and support integration after implantation. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Intestinal, retinal, cerebral and other organoids model development and disease in culture. Engineered skin and cartilage products have clinical uses, and bioartificial organs remain experimental. Animal studies show vascularized constructs can survive, but complex aged-organ replacement in humans is not established. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Organoids often remain fetal-like, lack full vasculature, innervation and immune components, and vary between batches. Scaling to human organs faces perfusion, thrombosis, manufacturing and regulatory hurdles. Modeling aging in organoids is difficult because reprogramming resets many age marks. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Vascularization improves survival",
+      "Construct function matches native tissue",
+      "Integration persists without fibrosis"
+    ],
+    "experiment": "Compare engineered constructs made from young, aged and rejuvenated cells in immunocompetent animal models, with scaffold-only and native-tissue controls. Measure perfusion, function, fibrosis, immune response, tumor formation and durability under physiological load, using standardized manufacturing and blinded assessment. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Construct perfusion and survival",
+      "Organ-specific function",
+      "Fibrosis and tumor formation"
+    ],
+    "falsification": "If constructs vascularize but do not sustain organ-level function, tissue engineering is not yet a replacement strategy.",
+    "risks": "Implants can thrombose, infect, fibrose or form tumors, and donor-cell sourcing raises ethical and consent issues. Cost and manufacturing complexity could worsen health inequities without scalable production. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Clevers H, 2016, Cell, Modeling development and disease with organoids",
+      "Lancaster MA and Knoblich JA, 2014, Science, Organogenesis in a dish: modeling development and disease using organoid technologies",
+      "Langer R and Vacanti JP, 1993, Science, Tissue engineering"
+    ]
+  },
+  {
+    "id": 67,
+    "slug": "axolotl-regeneration-genes",
+    "title": "Regeneration programs in axolotls identify conserved repair pathways",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "Activating conserved axolotl regeneration pathways in mammalian tissues will improve scarless repair without uncontrolled growth.",
+    "mechanism": "Axolotls regenerate limbs, heart, spinal cord and parts of brain through blastema formation, immune modulation, nerve dependence and reactivation of developmental genes. Macrophages, retinoic acid, Wnt, FGF, BMP and extracellular-matrix remodeling coordinate patterning. Mammals retain fragments of these pathways but often default to fibrosis and limited progenitor expansion. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Axolotl genome and transcriptome studies identify regeneration-associated genes and cell states. Salamander macrophage depletion causes fibrosis instead of regeneration. Mammalian digit-tip and heart models show limited regenerative capacity influenced by nerves, macrophages and developmental signaling, supporting partial conservation. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Axolotl regeneration depends on life history, immune system, genome and tissue architecture not present in adult humans. Blastema-like growth in mammals risks tumors or malformed structures. Gene expression similarity does not prove that activating a pathway will pattern a complex human organ correctly. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Pathway activation reduces fibrosis",
+      "Progenitors form patterned tissue",
+      "Growth stops after repair"
+    ],
+    "experiment": "Test candidate pathways in mammalian wound, digit, heart or nerve models using inducible, local activation and lineage tracing. Compare vehicle, pathway inhibition and developmental-stage controls, measuring patterning, function, fibrosis, nerve dependence and tumor formation over long follow-up. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Scarless repair and patterning",
+      "Functional recovery",
+      "Uncontrolled growth"
+    ],
+    "falsification": "If pathway activation increases proliferation without patterned functional repair, conservation is insufficient for regeneration.",
+    "risks": "Developmental pathway manipulation can cause malformations, tumors and ectopic tissue. Local, transient delivery and strict stopping controls would be essential in any translational attempt. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Tanaka EM, 2016, Cell Stem Cell, The molecular and cellular choreography of appendage regeneration",
+      "Godwin JW et al., 2013, Proceedings of the National Academy of Sciences, Macrophages are required for adult salamander limb regeneration",
+      "Nowoshilow S et al., 2018, Nature, The axolotl genome and the evolution of key tissue formation regulators"
+    ]
+  },
+  {
+    "id": 68,
+    "slug": "mammalian-limb-blastema",
+    "title": "Inducing a controlled blastema-like state could extend mammalian regeneration",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "A transient, nerve- and immune-supported blastema-like progenitor state will regenerate patterned mammalian tissue beyond normal scar repair.",
+    "mechanism": "Blastema formation requires wound epithelium signals, nerve-derived factors, macrophage polarization, matrix remodeling and progenitor cells that retain positional memory. Mammalian wounds usually close rapidly with fibrosis, limiting progenitor expansion. Sequential modulation of inflammation, BMP, Wnt, retinoic acid and mechanical forces might reopen a regenerative window while preserving positional identity. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Mouse digit tips regenerate when amputation is distal and nail-associated Wnt signaling is intact, but proximal amputations scar. Fetal mammals heal scarlessly at some stages. Experimental BMP and wound treatments improved digit regeneration in mice, though complete limb regeneration remains unachieved. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Digit-tip regeneration is not equivalent to limb regeneration with joints, muscles, nerves and vasculature. Positional memory in adult human cells is poorly understood. Prolonged progenitor states may produce tumors, heterotopic bone or nonfunctional tissue, and infection risk rises if wound closure is delayed. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Progenitors retain positional identity",
+      "Patterned structures form",
+      "Function exceeds scar repair"
+    ],
+    "experiment": "Use mouse digit and limb injury models with staged local interventions, nerve manipulation and lineage tracing, randomized against standard closure. Measure skeletal pattern, muscle, nerve and vascular integration, function, infection and tumors, with predefined stopping rules for uncontrolled growth. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Patterned tissue formation",
+      "Functional use of regenerated part",
+      "Infection and tumor incidence"
+    ],
+    "falsification": "If interventions produce only larger scars or unpatterned growth, blastema induction has not achieved regeneration.",
+    "risks": "Delaying wound closure can cause infection, pain and tissue loss. Growth-factor combinations require precise dosing and monitoring, and human limb application would be ethically and surgically complex. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "Poss KD et al., 2002, Science, Fgf-dependent blastemal cell proliferation in regenerating zebrafish fins",
+      "Han M et al., 2003, Development, Limb regeneration in higher vertebrates: developing a roadmap",
+      "Takeo M et al., 2013, Nature, Wnt activation in nail epithelium couples nail growth to digit regeneration"
+    ]
+  },
+  {
+    "id": 69,
+    "slug": "thymus-regeneration-foxn1",
+    "title": "FOXN1-driven thymic regeneration restores naive T-cell production",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "Increasing FOXN1 activity in aged thymic epithelial cells will rebuild thymic architecture and improve naive T-cell output and vaccine responses.",
+    "mechanism": "Thymic epithelial cells support T-cell selection and maturation, with FOXN1 controlling their differentiation and expression of chemokines, cytokines and antigen-presentation machinery. Aging causes thymic involution, adipose replacement and reduced naive T-cell export. Restoring epithelial progenitor function could broaden T-cell receptor diversity and improve responses to new infections and vaccines. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Bredenkamp and colleagues showed forced FOXN1 expression regenerated aged mouse thymus and increased T-cell production. Human thymic involution correlates with reduced naive T cells, while thymus transplantation and growth-factor studies show partial immune reconstitution in specific contexts. General rejuvenation in healthy older adults is unproven. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Peripheral T-cell aging, chronic viral exposure and hematopoietic stem-cell bias also limit immunity. Regenerated thymus may produce autoreactive T cells if selection is imperfect. Mouse FOXN1 induction used genetic engineering not directly translatable, and human thymic tissue accessibility is limited. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Thymic epithelial architecture improves",
+      "Naive T-cell output rises",
+      "Vaccine response broadens"
+    ],
+    "experiment": "Use aged mice with inducible thymic epithelial FOXN1 modulation versus controls, measuring thymic structure, T-cell receptor diversity, naive output, vaccine and infection challenge, autoimmunity and tumors. Follow with human thymic organoid and tissue studies to assess conservation and delivery feasibility. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Naive T-cell production",
+      "T-cell receptor diversity",
+      "Autoimmunity and infection outcomes"
+    ],
+    "falsification": "If thymic structure improves without diverse naive T-cell output or immune benefit, FOXN1 regeneration is insufficient.",
+    "risks": "Autoimmunity, lymphoproliferation and thymic tumors are concerns. Immune enhancement could worsen inflammatory disease, and interventions must be tested in people with defined immune deficits before preventive use. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Bredenkamp N et al., 2014, Development, Regeneration of the aged thymus by a single transcription factor",
+      "Palmer DB, 2013, Frontiers in Immunology, The effect of age on thymic function",
+      "Fahy GM et al., 2019, Aging Cell, Reversal of epigenetic aging and immunosenescent trends in humans"
+    ]
+  },
+  {
+    "id": 70,
+    "slug": "skin-stem-cell-niche",
+    "title": "Rejuvenating the epidermal stem-cell niche preserves barrier and repair",
+    "domain": "Stem cells and regeneration",
+    "hypothesis": "Restoring dermal niche signals and stem-cell polarity will maintain epidermal renewal and wound repair in aged skin.",
+    "mechanism": "Epidermal stem cells in basal layer and hair follicles renew skin under control of dermal fibroblasts, basement membrane, nerves, vessels and immune cells. Aging alters collagen, stiffness, Wnt and BMP signaling, stem-cell competition and differentiation. Mutant clones expand in sun-exposed skin, changing niche dynamics and cancer risk. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Mouse studies show aged epidermal stem cells can retain function when placed in young environments, while niche aging impairs renewal. Human skin aging associates with thinning, barrier decline and delayed healing. Exercise and retinoids affect skin structure, but targeted niche rejuvenation for aging remains experimental. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Chronically sun-exposed human skin contains many mutations, so stimulating renewal may expand premalignant clones. Barrier function depends on lipids, microbiome, circulation and behavior, not stem cells alone. Mouse hair-cycle biology differs from human skin, limiting translation. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Basal stem-cell renewal normalizes",
+      "Barrier recovery improves",
+      "Mutant clone expansion does not accelerate"
+    ],
+    "experiment": "Compare aged human skin explants and mouse models treated with niche-modulating interventions versus vehicle and standard care. Use lineage tracing, barrier measurements, wound assays, single-cell profiling, mutation tracking and long-term tumor surveillance, controlling ultraviolet exposure and anatomical site. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Epidermal renewal and barrier",
+      "Wound repair",
+      "Mutant clone and tumor incidence"
+    ],
+    "falsification": "If renewal increases but barrier, repair or clonal safety worsen, niche rejuvenation is not beneficial.",
+    "risks": "Skin cancer, irritation, pigment change and infection are risks. Cosmetic claims must not outpace evidence, and people with precancerous lesions need dermatologic evaluation rather than regenerative experimentation. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Rando TA and Chang HY, 2012, Cell Stem Cell, Aging, rejuvenation, and epigenetic reprogramming: resetting the aging clock",
+      "Goodell MA and Rando TA, 2015, Cell Stem Cell, Stem cells and healthy aging",
+      "Martincorena I et al., 2015, Science, High burden and pervasive positive selection of somatic mutations in normal human skin"
+    ]
+  },
+  {
+    "id": 71,
+    "slug": "mtdna-mutations-aging",
+    "title": "Mitochondrial DNA mutation accumulation contributes to tissue aging",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Reducing mitochondrial DNA mutation load or its respiratory consequences will improve function in high-energy aged tissues.",
+    "mechanism": "Mitochondrial DNA encodes essential oxidative-phosphorylation subunits and RNAs, lacks protective histones and replicates independently of cell division. Mutations can clonally expand within cells, producing mosaic respiratory deficiency, altered metabolites, calcium handling and reactive oxygen species. Threshold effects mean dysfunction appears when mutant proportion exceeds tissue-specific capacity. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Mutator mice with defective mitochondrial DNA polymerase develop premature aging phenotypes and respiratory dysfunction. Human aged tissues accumulate mtDNA deletions and point mutations, especially in brain, muscle and blood. Mitochondrial diseases prove causal importance, but whether normal aging mutation loads are sufficient drivers remains debated. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Mutator mice have mutation burdens far above normal aging and may model mitochondrial disease rather than physiological aging. Some studies find low heteroplasmy insufficient to impair respiration. Nuclear genome, mitophagy, mitochondrial dynamics and metabolic compensation can mask or amplify mtDNA effects. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Mutation load predicts respiratory mosaicism",
+      "Lowering load improves tissue function",
+      "High-energy tissues benefit most"
+    ],
+    "experiment": "Use inducible mtDNA mutator and rescue models with graded mutation loads, randomized and blinded, measuring single-cell heteroplasmy, respiration, metabolites, tissue function, cancer and lifespan. Compare interventions that reduce mutations versus bypass respiratory defects to separate cause from compensation. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "mtDNA mutation burden",
+      "Respiratory chain function",
+      "Tissue performance and lifespan"
+    ],
+    "falsification": "If physiological mutation loads do not impair respiration or reducing them does not improve function, mtDNA accumulation is not a primary driver.",
+    "risks": "Editing or depleting mtDNA can cause energy failure, especially in brain, heart and muscle. Germline and off-target risks require strict containment, and mitochondrial disease treatment cannot be extrapolated to healthy aging. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Trifunovic A et al., 2004, Nature, Premature ageing in mice expressing defective mitochondrial DNA polymerase",
+      "Kujoth GC et al., 2005, Science, Mitochondrial DNA mutations, oxidative stress, and apoptosis in mammalian aging",
+      "Wallace DC, 2005, Annual Review of Genetics, A mitochondrial paradigm of metabolic and degenerative diseases, aging, and cancer"
+    ]
+  },
+  {
+    "id": 72,
+    "slug": "mitophagy-pink1-parkin",
+    "title": "Enhancing mitophagy preserves mitochondrial quality in aging",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Increasing selective mitophagy will remove damaged mitochondria, restore respiratory efficiency and improve aged tissue function.",
+    "mechanism": "Damaged mitochondria lose membrane potential, stabilizing PINK1 on the outer membrane and recruiting Parkin, which ubiquitinates proteins to engage autophagy receptors and lysosomes. BNIP3, NIX and FUNDC1 provide additional pathways. Aging can impair autophagic flux, lysosomal acidification and mitochondrial dynamics, allowing dysfunctional organelles to accumulate and generate inflammatory signals. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Parkin and PINK1 mutations cause Parkinson disease, proving importance in neurons. Animal and cell studies show mitophagy defects increase damaged mitochondria and inflammation, while enhancing autophagy can improve some aging phenotypes. Human evidence that pharmacologic mitophagy enhancement improves aging outcomes is limited. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Mitophagy markers are difficult to interpret because flux, not static abundance, matters. Excessive mitochondrial removal can cause energy failure. Parkinson-linked mechanisms may not generalize to all tissues, and many putative enhancers also affect general autophagy, metabolism or inflammation. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Mitophagic flux increases",
+      "Damaged mitochondria decline",
+      "Respiration and function improve"
+    ],
+    "experiment": "Use aged mice expressing mitophagy flux reporters randomized to pathway-specific enhancement, general autophagy comparator and vehicle. Measure flux with lysosomal blockade controls, mitochondrial respiration, tissue function, neuronal survival and adverse energy failure, with genetic rescue to prove pathway dependence. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Mitophagic flux",
+      "Mitochondrial respiration",
+      "Tissue function and safety"
+    ],
+    "falsification": "If flux increases but damaged mitochondria, respiration or function do not improve, mitophagy enhancement is insufficient.",
+    "risks": "Autophagy manipulation can affect immunity, cancer, muscle mass and neuronal survival. Drugs that alter lysosomes may cause retinal, cardiac or neuromuscular toxicity with chronic use. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Youle RJ and Narendra DP, 2011, Nature Reviews Molecular Cell Biology, Mechanisms of mitophagy",
+      "Pickles S et al., 2018, Current Biology, Mitophagy and quality control mechanisms in mitochondrial maintenance",
+      "Sliter DA et al., 2018, Nature, Parkin and PINK1 mitigate STING-induced inflammation"
+    ]
+  },
+  {
+    "id": 73,
+    "slug": "nad-decline-precursors",
+    "title": "Restoring NAD+ availability improves mitochondrial and sirtuin function",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Raising NAD+ in aged tissues will restore sirtuin and PARP function, mitochondrial respiration and metabolic resilience.",
+    "mechanism": "NAD+ is a redox cofactor and substrate for sirtuins, PARPs and CD38. Aging, inflammation and DNA damage increase consumption and reduce synthesis through NAMPT decline, lowering NAD+ in some tissues. Precursors such as nicotinamide riboside and nicotinamide mononucleotide can raise NAD+ metabolites, potentially improving mitochondrial gene expression and repair. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Mouse studies show NAD+ precursor treatment improved mitochondrial function, muscle performance and some aging phenotypes. Human trials demonstrate increased blood NAD+ metabolites and safety over short periods, with mixed or modest functional outcomes. Tissue NAD+ measurement and dose-response in older adults remain incompletely characterized. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Blood NAD+ may not reflect brain or muscle pools. Benefits in mice often involve disease models, high doses or specific genetic backgrounds. NAD+ supports cancer-cell metabolism and immune activation in some contexts, and long-term human safety, interactions and clinically meaningful efficacy are not established. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Tissue NAD+ rises dose-dependently",
+      "Sirtuin targets deacetylate",
+      "Mitochondrial function improves"
+    ],
+    "experiment": "Conduct randomized, placebo-controlled trials in older adults with muscle biopsies or validated tissue biomarkers, prespecified functional endpoints and pharmacokinetic sampling. Stratify by baseline NAD+ metabolism, inflammation and activity, monitor cancer and metabolic safety, and test durability after discontinuation. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Tissue NAD+ and metabolites",
+      "Muscle mitochondrial respiration",
+      "Physical and cognitive function"
+    ],
+    "falsification": "If NAD+ rises in target tissue without sirtuin, mitochondrial or functional improvement, precursor supplementation is not rejuvenating.",
+    "risks": "Gastrointestinal effects, flushing-like symptoms, interactions and unknown long-term cancer or immune effects require monitoring. Supplement purity varies, and NAD+ claims should not replace treatment for metabolic or neurological disease. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Gomes AP et al., 2013, Cell, Declining NAD+ induces a pseudohypoxic state disrupting nuclear-mitochondrial communication during aging",
+      "Mouchiroud L et al., 2013, Cell, The NAD+/sirtuin pathway modulates longevity through activation of mitochondrial UPR and FOXO signaling",
+      "Martens CR et al., 2018, Nature Communications, Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults"
+    ]
+  },
+  {
+    "id": 74,
+    "slug": "mitochondrial-transplantation",
+    "title": "Mitochondrial transplantation can rescue energy-deficient cells",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Transferring functional mitochondria into injured or aged cells will restore respiration and tissue function if organelles persist and integrate.",
+    "mechanism": "Cells can exchange mitochondria through tunneling nanotubes, extracellular vesicles and uptake of isolated organelles. Transplanted mitochondria may fuse with endogenous networks, supply mtDNA and proteins, buffer calcium and reduce reactive oxygen species. Barriers include delivery, immune recognition, degradation, heteroplasmy and maintaining respiratory control in recipient cells. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Cell and animal studies report improved survival and function after mitochondrial transfer in ischemia, lung injury and metabolic models. Early human experience exists in pediatric cardiac ischemia with autologous mitochondria, but controlled efficacy evidence is very limited. Aging-specific benefit is speculative. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Isolated mitochondria may be damaged during preparation, rapidly cleared or act through signaling rather than durable engraftment. Apparent rescue can reflect selection, inflammation or transfer of proteins and RNA. Scaling, sterility, donor matching and long-term mtDNA consequences are unresolved. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Donor mtDNA persists in recipients",
+      "Respiration recovers proportionally",
+      "Function improves beyond vehicle"
+    ],
+    "experiment": "Use labeled donor mitochondria in aged or injured animal tissues randomized against vehicle, inactivated mitochondria and vesicle controls. Track biodistribution, heteroplasmy, fusion, respiration, immune response and function, with dose escalation and long-term tumor, arrhythmia and metabolic monitoring. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Donor mitochondria persistence",
+      "Recipient respiration",
+      "Tissue function and immune events"
+    ],
+    "falsification": "If donor organelles do not persist or respiration does not recover, transplantation is not a durable rescue mechanism.",
+    "risks": "Infection, embolism, immune reaction, arrhythmia and unintended mtDNA transmission are risks. Unregulated mitochondrial injections are unsafe and should remain within controlled clinical research. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "McCully JD et al., 2017, Nature Communications, Injection of isolated mitochondria during early reperfusion for cardioprotection",
+      "Emani SM et al., 2017, The Journal of Thoracic and Cardiovascular Surgery, Autologous mitochondrial transplantation for dysfunction after ischemia-reperfusion injury",
+      "Spees JL et al., 2006, Proceedings of the National Academy of Sciences, Mitochondrial transfer between cells can rescue aerobic respiration"
+    ]
+  },
+  {
+    "id": 75,
+    "slug": "metformin-ampk-aging",
+    "title": "Metformin slows aging biology through AMPK and metabolic stress pathways",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Metformin will improve age-related functional outcomes in non-diabetic older adults by modulating AMPK, mTOR, inflammation and gut metabolism.",
+    "mechanism": "Metformin inhibits mitochondrial complex I mildly, alters hepatic glucose production and activates AMPK through energetic stress, with downstream effects on mTOR, autophagy, lipid metabolism and inflammation. Gut microbiome and bile-acid changes may contribute. Effects differ by dose, diabetes status, kidney function, exercise and tissue exposure. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Diabetic cohorts using metformin show lower mortality in some observational analyses, and mouse studies report healthspan benefits in certain strains and doses. Human randomized data show metabolic and inflammatory changes but no completed trial proving delayed aging, dementia, frailty or mortality in non-diabetic older adults. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Observational studies suffer confounding by indication, immortal-time bias and healthier-user effects. Metformin can blunt exercise adaptations and lower vitamin B12. Mouse lifespan results vary by sex, strain, dose and timing, and complex I inhibition could impair mitochondrial function in susceptible tissues. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "AMPK and metabolic markers change",
+      "Multimorbidity onset delays",
+      "Benefit exceeds B12 and exercise harms"
+    ],
+    "experiment": "Randomize non-diabetic older adults at elevated risk to metformin or placebo with long follow-up for multimorbidity, frailty, cognition, cardiovascular events and mortality. Monitor B12, lactate, kidney function, exercise interaction and microbiome, using blinded adjudication and prespecified subgroup analyses. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Time to multimorbidity",
+      "Frailty and cognition",
+      "B12, lactate and adverse events"
+    ],
+    "falsification": "If metformin does not delay prespecified age-related outcomes despite target engagement, geroprotective efficacy is falsified.",
+    "risks": "Lactic acidosis is rare but serious, especially with kidney impairment or acute illness. Gastrointestinal effects, B12 deficiency and drug interactions matter, and preventive use requires medical supervision. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Barzilai N et al., 2016, Cell Metabolism, Metformin as a tool to target aging",
+      "Martin-Montalvo A et al., 2013, Nature Communications, Metformin improves healthspan and lifespan in mice",
+      "Konopka AR et al., 2019, Aging Cell, Metformin inhibits mitochondrial adaptations to aerobic exercise training in older adults"
+    ]
+  },
+  {
+    "id": 76,
+    "slug": "caloric-restriction-mimetics",
+    "title": "Caloric restriction mimetics reproduce metabolic benefits without malnutrition",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Interventions that activate nutrient-sensing pathways of caloric restriction will improve metabolic health and function without requiring sustained energy deficit.",
+    "mechanism": "Caloric restriction alters insulin, IGF-1, mTOR, AMPK, sirtuins, autophagy and mitochondrial efficiency, shifting cells from growth to maintenance. Mimetics may target these pathways pharmacologically or through fasting-mimicking diets. Tissue-specific responses, circadian timing, protein intake and baseline adiposity determine whether benefits exceed loss of lean mass or immune suppression. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Caloric restriction extends lifespan in many model organisms and improves cardiometabolic markers in human trials such as CALERIE, though adherence and lean-mass loss are concerns. Rapamycin and other mimetics improve outcomes in mice. No mimetic has proven human lifespan or broad healthspan benefit. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Lifespan effects vary by species, strain, sex, diet composition and age of onset. Human restriction can cause bone loss, menstrual disturbance, cold intolerance and disordered eating. Pathway biomarkers do not guarantee clinical benefit, and mTOR inhibition has immune and metabolic adverse effects. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Nutrient-sensing markers shift",
+      "Metabolic function improves",
+      "Lean mass and immunity are preserved"
+    ],
+    "experiment": "Randomize older adults to mimetic, structured dietary intervention, combination and control arms with dietitian supervision. Measure body composition, strength, glucose regulation, immune response, bone density, cognition and quality of life, stratifying by frailty and baseline metabolic risk. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Metabolic health composite",
+      "Lean mass and strength",
+      "Bone and immune safety"
+    ],
+    "falsification": "If pathway engagement does not improve function or causes lean-mass, bone or immune harm, mimetic benefit is not established.",
+    "risks": "Malnutrition, sarcopenia, hypoglycemia, infection and eating-disorder relapse are risks in vulnerable people. Fasting or drug mimetics require screening and monitoring, especially with diabetes medicines. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Fontana L et al., 2010, Science, Extending healthy life span from yeast to humans",
+      "Ravussin E et al., 2015, Journals of Gerontology, A 2-year randomized controlled trial of human caloric restriction: feasibility and effects on predictors of health span and longevity",
+      "Harrison DE et al., 2009, Nature, Rapamycin fed late in life extends lifespan in genetically heterogeneous mice"
+    ]
+  },
+  {
+    "id": 77,
+    "slug": "urolithin-a-mitophagy",
+    "title": "Urolithin A enhances mitophagy and muscle mitochondrial function",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Urolithin A will increase mitophagic flux and improve muscle endurance in older adults with mitochondrial dysfunction.",
+    "mechanism": "Urolithin A is a gut-microbiome metabolite of ellagitannins that can activate mitophagy and mitochondrial biogenesis pathways, including PINK1-Parkin-related quality control and AMPK signaling. By clearing damaged mitochondria and stimulating renewal, it may improve respiratory capacity in muscle. Endogenous production varies greatly with microbiome composition. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "In worms and mice, urolithin A improved mitochondrial function, muscle performance and lifespan measures. Human randomized trials show safety, plasma exposure, mitochondrial gene-expression changes and modest endurance or strength signals in some older or overweight adults. Larger trials with hard functional endpoints are needed. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Human effects are modest and may depend on baseline fitness, diet and microbiome. Gene-expression signatures do not prove increased mitophagic flux in muscle. Supplement studies are often industry funded, short and powered for biomarkers rather than disability, falls or mortality. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Muscle mitophagy markers increase",
+      "Endurance improves dose-dependently",
+      "Non-producers benefit from supplementation"
+    ],
+    "experiment": "Randomize older adults stratified by endogenous urolithin production to urolithin A or placebo, with muscle biopsies in a substudy, standardized exercise testing, strength, fatigue and patient-reported outcomes. Control diet and activity, measure exposure and monitor liver, kidney and interaction safety. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Muscle endurance and strength",
+      "Mitochondrial respiration",
+      "Exposure and adverse events"
+    ],
+    "falsification": "If exposure does not improve muscle mitochondrial function or performance versus placebo, clinical mitophagy benefit is falsified.",
+    "risks": "Long-term safety, pregnancy effects and drug interactions are incompletely known. Supplement quality and dose standardization matter, and benefits should not be overstated for sarcopenia or mitochondrial disease. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Ryu D et al., 2016, Nature Medicine, Urolithin A induces mitophagy and prolongs lifespan in C. elegans and increases muscle function in rodents",
+      "Andreux PA et al., 2019, Nature Metabolism, The mitophagy activator urolithin A is safe and induces a molecular signature of improved mitochondrial and cellular health in humans",
+      "Singh A et al., 2022, Cell Reports Medicine, Urolithin A improves muscle strength, exercise performance, and biomarkers of mitochondrial health in a randomized trial in middle-aged adults"
+    ]
+  },
+  {
+    "id": 78,
+    "slug": "mitochondrial-ros-hormesis",
+    "title": "Mitochondrial reactive oxygen species act through hormesis rather than simple damage",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Transient mitochondrial ROS signals will activate protective stress responses, whereas chronic excess will damage macromolecules and impair function.",
+    "mechanism": "Mitochondria generate superoxide and hydrogen peroxide during respiration, with rates influenced by substrate, membrane potential and antioxidant systems. Low-level ROS act as signals through NRF2, AMPK, HIF and mitophagy pathways, inducing defenses and mitochondrial renewal. Sustained high ROS oxidize lipids, proteins and DNA and trigger inflammation or cell death. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Model-organism studies show some mitochondrial ROS increases extend lifespan through stress responses, while antioxidant overexpression often fails to extend lifespan. Human antioxidant supplement trials have not produced broad anti-aging benefit and some show harm. Exercise-induced ROS appear necessary for some metabolic adaptations. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "ROS measurement is artifact-prone and compartment-specific. Damage markers correlate with disease but may be consequences. Hormesis thresholds vary by tissue, age, disease and antioxidant status, making deliberate ROS manipulation risky and difficult to dose in humans. Alternative explanations include confounding, reverse causation, and model-specific artifacts. Negative results may reflect timing, dose, or insensitive endpoints rather than absence of biology.",
+    "predictions": [
+      "Transient ROS activates NRF2 defenses",
+      "Blocking exercise ROS blunts adaptation",
+      "Chronic ROS predicts damage"
+    ],
+    "experiment": "Use tissue-specific, inducible ROS modulation in aged mice with real-time redox sensors, randomized dose and timing, and antioxidant rescue controls. Measure signaling, oxidative damage, mitochondrial function, exercise adaptation, tissue performance and tumors to map beneficial versus harmful ranges. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Redox signaling and damage markers",
+      "Mitochondrial function",
+      "Exercise adaptation and tumors"
+    ],
+    "falsification": "If ROS changes do not produce dose-dependent signaling and functional effects, hormesis is not a useful causal framework here.",
+    "risks": "Pro-oxidant interventions can injure DNA, vessels and neurons and promote cancer. High-dose antioxidants can interfere with exercise, cancer therapy and immune defense, so unsupervised manipulation is unsafe. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Hekimi S et al., 2016, Trends in Cell Biology, Taking a good look at free radicals in the aging process",
+      "Ristow M et al., 2009, Proceedings of the National Academy of Sciences, Antioxidants prevent health-promoting effects of physical exercise in humans",
+      "Lopez-Otin C et al., 2023, Cell, Hallmarks of aging: an expanding universe"
+    ]
+  },
+  {
+    "id": 79,
+    "slug": "brown-fat-thermogenesis",
+    "title": "Activating brown adipose thermogenesis improves metabolic aging",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Increasing brown or beige adipose thermogenesis will improve glucose and lipid metabolism in older adults without unacceptable cardiovascular strain.",
+    "mechanism": "Brown adipocytes express UCP1, which uncouples mitochondrial respiration from ATP production to generate heat. Cold, beta-adrenergic signaling and irisin-related pathways recruit beige fat, increase glucose and lipid clearance and release signaling lipids. Aging, obesity and warm environments reduce detectable brown fat activity in many adults. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways. Context determines whether the same signal is protective, neutral, or harmful.",
+    "evidence": "Human PET imaging shows cold-activated brown fat associated with lower glucose and healthier metabolic profiles observationally. Rodent activation improves obesity and insulin sensitivity. Small human studies of cold exposure or beta-3 agonists increase energy expenditure or brown-fat activity, but durable clinical benefit is unproven. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies. Independent replication in diverse cohorts and models is still required.",
+    "counterevidence": "Brown-fat mass in adult humans is small and variable, and PET associations are confounded by leanness and age. Beta-adrenergic drugs can raise heart rate and blood pressure. Increased energy expenditure may be compensated by appetite, and rodent housing temperature exaggerates thermogenic effects. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Energy expenditure rises safely",
+      "Glucose disposal improves",
+      "Benefit persists without appetite compensation"
+    ],
+    "experiment": "Randomize older adults to controlled cold exposure, beta-3 agonist where approved for research, combination or sham conditions with metabolic chamber measurements. Assess brown-fat imaging, glucose clamp or tolerance, lipids, appetite, blood pressure, arrhythmia and body composition over months. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Energy expenditure",
+      "Glucose and lipid metabolism",
+      "Cardiovascular safety"
+    ],
+    "falsification": "If thermogenesis increases without metabolic improvement or causes cardiovascular harm, brown-fat activation is not a viable aging intervention.",
+    "risks": "Cold exposure risks hypothermia, cardiovascular events and falls in frail people. Adrenergic drugs can cause hypertension, tremor and arrhythmia, requiring screening and monitoring. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Cypess AM et al., 2009, New England Journal of Medicine, Identification and importance of brown adipose tissue in adult humans",
+      "van Marken Lichtenbelt WD et al., 2009, New England Journal of Medicine, Cold-activated brown adipose tissue in healthy men",
+      "Cypess AM et al., 2015, Cell Metabolism, Activation of human brown adipose tissue by a beta3-adrenergic receptor agonist"
+    ]
+  },
+  {
+    "id": 80,
+    "slug": "metabolic-flexibility-ketones",
+    "title": "Restoring metabolic flexibility improves aging brain and muscle energetics",
+    "domain": "Mitochondria and metabolism",
+    "hypothesis": "Improving the ability to switch between glucose and fatty-acid or ketone oxidation will preserve cognition and physical function during aging.",
+    "mechanism": "Healthy mitochondria adjust substrate use to feeding, fasting and exercise through insulin signaling, PDK, CPT1, AMPK and transcriptional programs. Aging, insulin resistance and inactivity produce metabolic inflexibility, lipid accumulation and inefficient ATP production. Ketones provide an alternative fuel and signaling molecules that may affect inflammation, histone deacetylation and mitochondrial efficiency. Effects should vary by tissue, dose, timing, and compensatory homeostatic pathways.",
+    "evidence": "Human studies show reduced metabolic flexibility in obesity, diabetes and aging, and exercise improves substrate switching. Ketogenic diets and ketone esters alter brain and muscle metabolism in small trials, with mixed cognitive and performance outcomes. Long-term effects on frailty, lipids and kidney health in older adults are uncertain. Human causal evidence remains limited, so extrapolation requires caution and replication. Effect sizes, durability, and tissue specificity remain incompletely quantified across studies.",
+    "counterevidence": "Ketone benefits may reflect weight loss, glucose lowering or placebo effects. High-fat diets can raise LDL cholesterol and burden liver, kidney and gut. Brain glucose hypometabolism in dementia may be consequence rather than cause, and substrate switching does not repair synapses or vasculature. Alternative explanations include confounding, reverse causation, and model-specific artifacts.",
+    "predictions": [
+      "Substrate switching normalizes",
+      "Brain or muscle energetics improve",
+      "Function benefits beyond weight loss"
+    ],
+    "experiment": "Randomize older adults to exercise, ketone-based intervention, combined and control arms with isocaloric dietary monitoring. Measure metabolic flexibility by indirect calorimetry and tracers, brain or muscle energetics by spectroscopy, cognition, strength, lipids, kidney function and adverse events. Pre-register primary endpoints, analysis plans, stopping rules, and exclusion criteria before unblinding. Include both sexes, relevant age strata, and independent replication where feasible. Monitor adverse events, off-target effects, and durability after treatment cessation.",
+    "endpoints": [
+      "Metabolic flexibility index",
+      "Cognition and physical function",
+      "Lipid and kidney safety"
+    ],
+    "falsification": "If substrate switching improves without energetic or functional benefit, metabolic flexibility is a biomarker rather than causal target.",
+    "risks": "Ketogenic approaches can cause nutrient deficiency, constipation, kidney stones, dyslipidemia and hypoglycemia with diabetes medicines. Medical screening and dietitian supervision are needed for older or multimorbid adults. Long-term safety, interactions, and effects in frail or multimorbid populations remain unknown. Clinical translation requires regulated trials, not unsupervised use or dose extrapolation.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Kelley DE and Mandarino LJ, 2000, Diabetes, Fuel selection in human skeletal muscle in insulin resistance: a reexamination",
+      "Newman JC and Verdin E, 2014, Cell Metabolism, Ketone bodies as signaling metabolites",
+      "Cunnane SC et al., 2016, Neurobiology of Aging, Brain energy rescue: an emerging therapeutic concept for neurodegenerative disorders of ageing"
+    ]
+  }
+]

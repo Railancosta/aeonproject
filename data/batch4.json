@@ -1,0 +1,1162 @@
+[
+ {
+  "id": 121,
+  "slug": "microglial-senescence-cognitive-decline",
+  "title": "Microglial senescence drives age-related cognitive decline",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Selectively removing or reprogramming senescent microglia will improve hippocampal synaptic plasticity and memory in aged mammals without impairing immune surveillance.",
+  "mechanism": "Aging microglia accumulate lipid droplets, lysosomal dysfunction, DNA damage and a senescence-associated secretory phenotype. They clear synapses and debris less efficiently while releasing cytokines and complement that can damage neurons. If this state is causal rather than merely reactive, resetting microglial age should restore synaptic maintenance, reduce neuroinflammation and improve circuit function, provided replacement cells retain appropriate regional identity and surveillance capacity.",
+  "evidence": "Human post-mortem studies associate dystrophic, ferritin-rich microglia with aging and neurodegeneration, but cannot prove causality. In mice, lipid-droplet-accumulating microglia show impaired phagocytosis and heightened inflammatory responses. Genetic or pharmacologic clearance of senescent cells in some tauopathy and aging mouse models reduces pathology or improves cognition, although the responsible cell types are not always isolated to microglia. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Microglia also protect synapses, remove amyloid and respond to injury; broad depletion can worsen outcomes. Senescence markers overlap with activation states, so p16 or SA-beta-gal alone may misclassify useful cells. Human evidence remains observational, and mouse microglia differ from human cells in gene regulation, lifespan exposure and disease context. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Senescent-microglia burden will predict memory decline after adjustment for amyloid, tau and vascular injury.",
+   "Targeted reset will increase synaptic density and long-term potentiation before any change in neuronal number.",
+   "Benefit will disappear if repopulating microglia are forced into a pro-inflammatory state."
+  ],
+  "experiment": "Use aged male and female mice with microglia-specific inducible senescent-cell ablation, comparing vehicle, non-targeted senolytic and microglial depletion-repopulation controls. Randomize, blind behavior scoring, and prespecify hippocampal memory as the primary outcome. Measure single-cell states, synaptic proteins, electrophysiology, infection response and brain pathology. Replicate in a second strain and in human induced microglia-neuron co-cultures before translational claims. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Hippocampal-dependent memory performance",
+   "Synaptic density and long-term potentiation",
+   "Microglial phagocytosis and inflammatory profile"
+  ],
+  "falsification": "The hypothesis is falsified if verified removal or reset of senescent microglia produces no improvement in synaptic function or memory in two adequately powered aged-animal cohorts.",
+  "risks": "Depleting microglia could impair pathogen defense, debris clearance and synaptic remodeling. Senolytics may injure platelets, endothelium or other p16-expressing cells. Human translation would require cell-specific delivery, long safety follow-up and evidence that benefits exceed those of treating vascular and metabolic drivers. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Marschallinger et al., 2020, Nature Neuroscience, Lipid-droplet-accumulating microglia represent a dysfunctional and proinflammatory state in the aging brain",
+   "Bussian et al., 2018, Nature, Clearance of senescent glial cells prevents tau-dependent pathology and cognitive decline",
+   "Safaiyan et al., 2021, Nature Neuroscience, White matter aging drives microglial diversity"
+  ]
+ },
+ {
+  "id": 122,
+  "slug": "blood-brain-barrier-pericyte-loss",
+  "title": "Pericyte loss and blood-brain barrier leakage accelerate brain aging",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Preserving brain pericyte coverage and blood-brain barrier integrity will slow cognitive decline by reducing entry of plasma proteins and inflammatory mediators into neural tissue.",
+  "mechanism": "Pericytes regulate capillary tone, endothelial junctions, basement membrane composition and clearance of toxic proteins. Aging, APOE4 signaling and vascular risk reduce pericyte survival and PDGFR-beta signaling, increasing barrier permeability. Fibrinogen, thrombin and peripheral immune signals then activate microglia, injure axons and impair neurovascular coupling, creating a vascular route to neuronal dysfunction even before large strokes occur. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human imaging and cerebrospinal-fluid studies link blood-brain barrier leakage, including soluble PDGFR-beta as a pericyte injury marker, with cognitive impairment. APOE4 carriers show earlier barrier breakdown. In mice, pericyte deficiency causes vascular leakage, reduced cerebral blood flow, white-matter injury and cognitive deficits; restoring cyclophilin A-MMP9 pathway control protects vessels in model systems. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Barrier leakage may be a consequence of neurodegeneration or small-vessel disease rather than the initiating cause. Soluble PDGFR-beta is not perfectly specific, imaging measures vary, and most human data are cross-sectional. Strengthening the barrier could also impede needed immune trafficking or drug delivery if applied indiscriminately. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Barrier leakage will precede accelerated decline in processing speed and executive function.",
+   "Pericyte-protective treatment will reduce fibrinogen extravasation and microglial activation.",
+   "Cognitive benefit will correlate more strongly with restored neurovascular coupling than with amyloid change."
+  ],
+  "experiment": "Conduct a longitudinal human cohort study with dynamic contrast MRI, cerebrospinal-fluid markers, retinal vascular imaging and repeated cognition, stratified by APOE genotype and vascular risk. In parallel, test pericyte-specific rescue in aged mice against endothelial-only and vehicle controls, with blinded imaging and behavior. Require concordant vascular, inflammatory and cognitive effects before proposing a regulated human trial. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Blood-brain barrier permeability by imaging",
+   "Cerebral blood flow and neurovascular coupling",
+   "Executive function and processing-speed change"
+  ],
+  "falsification": "The hypothesis is falsified if barrier leakage does not predict subsequent decline prospectively and pericyte rescue normalizes leakage without improving cognition in aged animals.",
+  "risks": "Manipulating PDGFR-beta, MMP9 or cyclophilin pathways could affect wound healing, angiogenesis and systemic vessels. Barrier enhancement may trap metabolites or block therapeutics. Interventions must avoid hypotension and distinguish capillary pericytes from smooth-muscle cells in larger vessels. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Montagne et al., 2020, Nature, APOE4 leads to blood-brain barrier dysfunction predicting cognitive decline",
+   "Nation et al., 2019, Nature Medicine, Blood-brain barrier breakdown is an early biomarker of human cognitive dysfunction",
+   "Bell et al., 2010, Nature, Apolipoprotein E controls cerebrovascular integrity via cyclophilin A"
+  ]
+ },
+ {
+  "id": 123,
+  "slug": "neuronal-autophagy-tau-proteostasis",
+  "title": "Restoring neuronal autophagy can clear pathological tau and preserve synapses",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Enhancing selective neuronal autophagy will reduce pathological tau species and preserve synaptic function in aging brain, provided lysosomal acidification remains intact.",
+  "mechanism": "Neurons are long-lived post-mitotic cells that depend on autophagy and lysosomes to remove damaged mitochondria, protein aggregates and worn synaptic components. Aging reduces TFEB signaling, autophagosome-lysosome fusion and lysosomal acidity, allowing tau seeds and dysfunctional organelles to persist. Increasing cargo capture without restoring lysosomal digestion could worsen congestion, so flux, not autophagosome count, is the decisive variable. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human genetic and post-mortem studies implicate endolysosomal pathways in Alzheimer and Parkinson diseases. In cell and mouse tauopathy models, enhancing autophagy through TFEB, mTOR modulation or related pathways can reduce tau burden and improve phenotypes. Conversely, neuronal autophagy-gene deletion in mice causes aggregate accumulation and neurodegeneration, supporting necessity. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Many interventions are pleiotropic and may act through inflammation or metabolism rather than tau clearance. Autophagy activation can degrade needed synaptic proteins or support tumor survival. Human trials have not shown that increasing neuronal autophagic flux slows dementia, and biomarkers of brain flux remain indirect. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Increased autophagic flux will lower seeding-competent tau before total tau falls.",
+   "Synaptic preservation will require both cargo delivery and lysosomal acidification.",
+   "Benefit will be greatest in neurons with measurable lysosomal stress but viable cell bodies."
+  ],
+  "experiment": "Use human induced neurons and aged tauopathy mice with neuron-specific, inducible autophagy enhancement, including lysosomal-acidification rescue and autophagy-deficient controls. Measure flux with tandem reporters, tau seeding, synaptic electrophysiology and survival under blinded conditions. Randomize animals by sex and baseline pathology, prespecify cognition, and test whether effects persist after treatment withdrawal. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Autophagic flux and lysosomal pH",
+   "Seeding-competent pathological tau",
+   "Synaptic transmission and memory"
+  ],
+  "falsification": "The hypothesis is falsified if confirmed increases in neuronal autophagic flux do not reduce tau seeding or preserve synapses across human-cell and aged-animal models.",
+  "risks": "Systemic mTOR or lysosomal manipulation can suppress immunity, alter metabolism and affect cancer risk. Excessive autophagy may cause neuronal self-digestion. Delivery must avoid liver and immune-cell toxicity, and long-term monitoring for infection and malignancy would be essential. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Komatsu et al., 2006, Nature, Loss of autophagy in the central nervous system causes neurodegeneration in mice deficient in Atg7",
+   "Polito et al., 2014, EMBO Molecular Medicine, Selective clearance of aberrant tau proteins by autophagy",
+   "Nixon, 2020, Nature Medicine, The role of autophagy in neurodegenerative disease"
+  ]
+ },
+ {
+  "id": 124,
+  "slug": "nlrp3-inflammasome-brain-aging",
+  "title": "NLRP3 inflammasome activity is a causal amplifier of brain aging",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Inhibiting NLRP3 inflammasome activation in aging brain will reduce interleukin-1beta-driven synaptic dysfunction and slow cognitive decline.",
+  "mechanism": "Damage-associated signals, amyloid, tau, mitochondrial DNA and lysosomal rupture can prime and activate NLRP3 in microglia and other cells. Caspase-1 then matures interleukin-1beta and interleukin-18 and triggers pyroptotic signaling. Chronic low-grade activation may impair long-term potentiation, promote tau phosphorylation and recruit peripheral inflammation, converting local protein pathology into broader network dysfunction. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human studies associate inflammasome-related proteins and cytokines with Alzheimer disease and cognitive impairment, though causality is unresolved. In mouse models, NLRP3 or ASC deletion reduces amyloid-related inflammation, improves memory and can lessen tau pathology. Pharmacologic NLRP3 inhibition in rodents also improves several aging and neurodegeneration phenotypes. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Inflammasomes defend against infection and may help clear aggregates at some stages. Mouse models often overexpress mutant proteins and do not reproduce sporadic human disease. Peripheral cytokine changes may not reflect brain target engagement, and broad anti-inflammatory trials in dementia have largely disappointed. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Brain inflammasome activity will predict decline independently of amyloid burden.",
+   "NLRP3 inhibition will restore long-term potentiation before plaque burden changes.",
+   "Participants or animals with high baseline interleukin-18 will show larger treatment effects."
+  ],
+  "experiment": "Test a brain-penetrant NLRP3 inhibitor in aged wild-type and tauopathy mice using vehicle, inactive analogue and microglia-specific knockout controls. Prespecify memory, synaptic physiology and target-engagement assays, with infection-challenge safety substudies. In humans, first validate cerebrospinal-fluid and imaging biomarkers longitudinally; only then design a randomized trial enriched for inflammasome activity. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Caspase-1 and interleukin-18 target engagement",
+   "Hippocampal long-term potentiation",
+   "Memory and executive-function trajectory"
+  ],
+  "falsification": "The hypothesis is falsified if strong, verified brain NLRP3 suppression fails to improve synaptic function or cognition in aged animals and biomarker-enriched human studies.",
+  "risks": "NLRP3 blockade could increase infection risk, impair wound healing and alter responses to vaccines or tumors. Liver toxicity has limited some inflammasome drugs. Timing matters: suppressing acute protective inflammation after stroke or infection could be harmful. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Heneka et al., 2013, Nature, NLRP3 is activated in Alzheimer's disease and contributes to pathology in APP/PS1 mice",
+   "Ising et al., 2019, Nature, NLRP3 inflammasome activation drives tau pathology",
+   "Youm et al., 2013, Nature Medicine, Canonical Nlrp3 inflammasome links systemic low-grade inflammation to functional decline in aging"
+  ]
+ },
+ {
+  "id": 125,
+  "slug": "adult-hippocampal-neurogenesis-memory",
+  "title": "Restoring adult hippocampal neurogenesis improves pattern separation in aging",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Increasing survival and integration of adult-born hippocampal neurons will improve pattern separation and memory flexibility in older mammals.",
+  "mechanism": "Dentate gyrus neural progenitors generate granule cells that help distinguish similar experiences, a computation called pattern separation. Aging reduces progenitor proliferation, vascular and trophic support, and neuronal survival, while inflammation and glucocorticoids suppress the niche. If newborn neurons remain functionally important in adult humans, restoring their production and synaptic integration could improve specific memory operations rather than global cognition. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Rodent studies causally link adult neurogenesis to pattern separation, stress responses and some memory tasks; exercise increases neurogenesis and hippocampal function in animals and improves fitness-associated cognition in humans. Human post-mortem and carbon-dating studies suggest hippocampal neuron turnover persists into adulthood, although magnitude and decline remain debated. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Some human tissue studies find very low or absent adult neurogenesis, and markers can be confounded by cell state and tissue quality. Exercise benefits cognition through vascular, metabolic and synaptic mechanisms independent of new neurons. Forcing progenitor proliferation could deplete stem cells or create aberrant circuits. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Newborn-neuron survival will correlate specifically with pattern-separation performance.",
+   "Blocking integration of adult-born neurons will abolish the memory benefit of niche restoration.",
+   "Benefits will be larger for similar-context discrimination than for recognition memory."
+  ],
+  "experiment": "In aged mice, manipulate progenitor survival with inducible genetic tools, comparing exercise, niche-factor treatment, neurogenesis-ablated and sham controls. Use birth-dating, circuit tracing, electrophysiology and blinded pattern-separation tasks. In humans, combine high-resolution hippocampal imaging, exercise randomization and computational memory tasks, while acknowledging that neurogenesis cannot yet be measured directly in living brain. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Adult-born neuron survival and integration",
+   "Pattern-separation accuracy",
+   "Dentate gyrus circuit activity"
+  ],
+  "falsification": "The hypothesis is falsified if increasing integrated adult-born neurons does not improve pattern separation, or if benefits persist unchanged when their integration is selectively blocked.",
+  "risks": "Growth-factor or Wnt-pathway stimulation could promote tumors, seizures or maladaptive plasticity. Stem-cell pool exhaustion is possible. Human claims must remain cautious until a validated in-vivo biomarker distinguishes neurogenesis from vascular and synaptic remodeling. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Spalding et al., 2013, Cell, Dynamics of hippocampal neurogenesis in adult humans",
+   "Boldrini et al., 2018, Cell Stem Cell, Human hippocampal neurogenesis persists throughout aging",
+   "Sorrells et al., 2018, Nature, Human hippocampal neurogenesis drops sharply in children to undetectable levels in adults"
+  ]
+ },
+ {
+  "id": 126,
+  "slug": "cerebral-small-vessel-disease-cognition",
+  "title": "Cerebral small-vessel repair can prevent vascular cognitive impairment",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Repairing cerebral small-vessel endothelial and smooth-muscle function will reduce white-matter injury and slow vascular cognitive impairment in aging.",
+  "mechanism": "Aging arterioles develop endothelial dysfunction, wall thickening, lipohyalinosis, impaired autoregulation and blood-brain barrier leakage. The resulting hypoperfusion and microbleeds injure white-matter tracts, disconnect frontal-subcortical networks and lower the threshold for dementia from Alzheimer pathology. Restoring nitric-oxide signaling, perivascular clearance and vessel-wall resilience should protect network connectivity if intervention occurs before irreversible infarction and axonal loss. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human MRI studies show white-matter hyperintensities, lacunes and microbleeds strongly predict cognitive decline and dementia. Intensive blood-pressure control in the SPRINT MIND trial reduced mild cognitive impairment risk, supporting vascular causality. Animal models of chronic hypoperfusion and small-vessel gene mutations reproduce white-matter injury and cognitive deficits. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "White-matter hyperintensities are heterogeneous and may reflect inflammation or degeneration as well as ischemia. Blood-pressure lowering helps prevention but does not prove vessel repair reverses established injury. Excessive lowering can cause falls, kidney injury or cerebral hypoperfusion in frail older adults. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Improved cerebrovascular reactivity will precede slower white-matter lesion growth.",
+   "Treatment benefit will be greatest before extensive lacunes and brain atrophy develop.",
+   "Network connectivity will mediate the relationship between vessel repair and executive function."
+  ],
+  "experiment": "Randomize older adults with MRI small-vessel disease to a regulated vascular-repair strategy versus guideline risk-factor care, stratified by baseline lesion burden and frailty. Use blinded MRI, diffusion imaging, cerebral blood-flow measures and executive-function testing over several years. Parallel aged-animal studies should isolate endothelial rescue from blood-pressure change with telemetry-matched controls. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "White-matter hyperintensity progression",
+   "Cerebrovascular reactivity and cerebral blood flow",
+   "Executive function and gait speed"
+  ],
+  "falsification": "The hypothesis is falsified if improved small-vessel function does not slow white-matter injury or cognitive decline compared with equally controlled blood pressure and vascular risk.",
+  "risks": "Vasodilator or angiogenic therapies may cause hemorrhage, edema or steal phenomena. Antithrombotic approaches raise bleeding risk, especially with cerebral amyloid angiopathy. Trials must monitor falls, kidney function, microbleeds and interactions with antihypertensive treatment. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "A — human causal",
+  "references": [
+   "SPRINT MIND Investigators, 2019, JAMA, Effect of intensive vs standard blood pressure control on probable dementia",
+   "Wardlaw et al., 2019, Lancet Neurology, Mechanisms of sporadic cerebral small vessel disease",
+   "Debette et al., 2019, Lancet Neurology, Clinical significance of magnetic resonance imaging markers in cerebral small vessel disease"
+  ]
+ },
+ {
+  "id": 127,
+  "slug": "sleep-glymphatic-clearance-brain-aging",
+  "title": "Enhancing sleep-dependent glymphatic clearance slows brain protein accumulation",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Improving slow-wave sleep and perivascular clearance will reduce accumulation of amyloid, tau and metabolic waste and preserve cognition in aging.",
+  "mechanism": "During sleep, noradrenergic tone falls, interstitial space and cerebrospinal-fluid movement change, and perivascular pathways may clear solutes more efficiently. Aging fragments sleep, reduces slow-wave activity and alters aquaporin-4 polarization at astrocytic endfeet. Impaired clearance could raise exposure to amyloid and tau seeds, while sleep loss also impairs synaptic homeostasis, glucose regulation and inflammation through independent routes. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "In mice, sleep and anesthesia increase interstitial space and clearance of injected tracers and amyloid-beta. Human studies associate poor sleep and sleep apnea with amyloid burden and cognitive decline; one night of sleep deprivation can increase cerebrospinal-fluid amyloid measures. Treating sleep apnea improves some cognitive outcomes, though dementia prevention is unproven. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "The magnitude and direction of human glymphatic flow remain debated, and tracer studies may not reflect endogenous protein clearance. Sleep-cognition associations are confounded by depression, vascular disease and reverse causation from neurodegeneration. Sedative-induced sleep may not reproduce physiological slow-wave clearance. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Increased slow-wave activity will predict faster overnight solute clearance.",
+   "Clearance improvement will mediate reductions in amyloid or tau accumulation.",
+   "Benefits will be absent when sleep duration rises without slow-wave enhancement."
+  ],
+  "experiment": "Use aged mice with aquaporin-4 polarization manipulation, sleep fragmentation and slow-wave enhancement, including wake-matched and anesthesia controls. Measure tracer clearance, endogenous proteins, synaptic physiology and memory blindly. In humans, randomize acoustic slow-wave enhancement or sleep-apnea treatment with polysomnography, MRI clearance proxies, fluid biomarkers and cognition over at least one year. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Slow-wave sleep activity",
+   "Perivascular clearance or validated proxy",
+   "Amyloid/tau biomarkers and memory"
+  ],
+  "falsification": "The hypothesis is falsified if verified slow-wave and clearance enhancement does not change brain protein accumulation or cognition in animal and human studies.",
+  "risks": "Sleep devices or drugs can fragment sleep, cause dependence or mask sleep apnea. Excessive fluid movement could theoretically spread pathogens or protein seeds. Interventions should not replace diagnosis and treatment of apnea, depression or circadian disorders. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Xie et al., 2013, Science, Sleep drives metabolite clearance from the adult brain",
+   "Mestre et al., 2018, Nature Communications, Flow of cerebrospinal fluid is driven by arterial pulsations and is reduced in hypertension",
+   "Shokri-Kojori et al., 2018, PNAS, Beta-amyloid accumulation in the human brain after one night of sleep deprivation"
+  ]
+ },
+ {
+  "id": 128,
+  "slug": "apoe-astrocyte-lipidation-resilience",
+  "title": "Improving APOE lipidation in astrocytes increases brain resilience",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Enhancing astrocytic ABCA1-mediated APOE lipidation will improve lipid delivery, amyloid clearance and cognitive resilience, especially in APOE4 carriers.",
+  "mechanism": "Astrocytes produce APOE-containing lipoproteins that transport cholesterol and phospholipids to neurons for membrane repair and synapse maintenance. APOE4 particles are often less lipidated and may promote vascular injury, lipid-droplet accumulation and inefficient amyloid clearance. Increasing ABCA1 activity or mimicking protective APOE variants could normalize particle size and receptor signaling, but effects may differ by cell type, sex, ancestry and disease stage.",
+  "evidence": "Human genetics establishes APOE as the strongest common risk locus for late-onset Alzheimer disease, with APOE2 protective and APOE4 increasing risk. Cell and mouse studies show ABCA1 regulates APOE lipidation and amyloid deposition; astrocytic lipid metabolism alters microglial and neuronal function. Rare protective APOE variants support the pathway as biologically consequential. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "APOE affects immunity, vasculature, metabolism and tau independently of lipidation, so particle size may not capture the causal mechanism. Mouse APOE models incompletely reproduce human lipoprotein biology. Raising APOE expression could worsen tau-mediated neurodegeneration in some contexts, and no lipidation therapy has proven clinical benefit. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Better APOE lipidation will improve neuronal cholesterol delivery and synaptic repair.",
+   "Effects will be larger in APOE4 astrocyte-neuron systems than APOE3 systems.",
+   "Vascular and microglial lipid stress will fall alongside amyloid clearance."
+  ],
+  "experiment": "Compare isogenic human astrocyte-neuron-microglia cultures across APOE genotypes with ABCA1 activation, inhibition and rescue controls. Measure particle lipidation, cholesterol flux, amyloid uptake, synaptic function and inflammatory states. Validate in humanized APOE aged mice with astrocyte-specific manipulation, blinded pathology and cognition, and prespecify sex-specific analyses. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "APOE particle size and lipidation",
+   "Neuronal lipid delivery and synaptic function",
+   "Amyloid clearance and microglial lipid burden"
+  ],
+  "falsification": "The hypothesis is falsified if normalizing APOE lipidation fails to improve lipid delivery, clearance or synaptic outcomes across isogenic human-cell and humanized-animal models.",
+  "risks": "ABCA1 or LXR manipulation can alter liver lipids, immunity and steroid metabolism. Increasing APOE abundance may have opposing effects on amyloid and tau. Genotype-specific treatment raises privacy, equity and counseling issues requiring careful governance. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Belloy et al., 2019, Neuron, APOE genotype and Alzheimer disease risk across age, sex, and population ancestry",
+   "Wahrle et al., 2008, Journal of Clinical Investigation, ABCA1 is required for normal central nervous system ApoE levels and for lipidation of astrocyte-secreted apoE",
+   "Blanchard et al., 2022, Nature, APOE4 impairs myelination via cholesterol dysregulation in oligodendrocytes"
+  ]
+ },
+ {
+  "id": 129,
+  "slug": "neuronal-mitochondrial-quality-control",
+  "title": "Neuronal mitochondrial quality control preserves cognition during aging",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Restoring neuronal mitophagy and mitochondrial dynamics will preserve axonal energy supply, synaptic function and memory in the aging brain.",
+  "mechanism": "Synapses and long axons require local ATP, calcium buffering and redox control. Aging mitochondria accumulate DNA mutations, cristae damage and impaired fission-fusion balance, while PINK1-Parkin and receptor-mediated mitophagy may fail to remove defective organelles. Energy failure and reactive oxygen species then impair vesicle cycling, axonal transport and plasticity. Selective quality control should help only if healthy mitochondrial biogenesis replaces removed organelles.",
+  "evidence": "Human genetic disorders of mitochondrial maintenance cause neurodegeneration, and aged or Alzheimer brains show mitochondrial dysfunction. In flies and mice, enhancing mitophagy or mitochondrial dynamics can improve neuronal survival, synaptic function or memory in several models. Exercise and metabolic interventions improve mitochondrial markers alongside cognition, although mechanisms are pleiotropic. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Mitochondrial changes may be downstream of synaptic loss, inflammation or reduced activity. Excess mitophagy can deplete mitochondria, and antioxidants have repeatedly failed to produce robust dementia benefits. Blood mitochondrial biomarkers do not reliably report neuronal mitochondrial quality in living humans. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Mitophagy flux will predict synaptic ATP and memory better than mitochondrial mass.",
+   "Benefit will require coupled mitochondrial biogenesis, not clearance alone.",
+   "Axons with high energy demand will show the earliest rescue."
+  ],
+  "experiment": "Use aged mice with neuron-specific inducible mitophagy enhancement, mitophagy blockade and biogenesis-only controls. Measure mitophagy flux with reporters, axonal ATP, mitochondrial DNA damage, electrophysiology and blinded memory tests. Replicate in human induced neurons under aging-like stress and require dose-response plus rescue experiments to establish mechanism. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Neuronal mitophagy flux",
+   "Axonal ATP and calcium handling",
+   "Synaptic plasticity and memory"
+  ],
+  "falsification": "The hypothesis is falsified if verified restoration of mitophagy and mitochondrial function does not preserve axonal energy, synapses or memory in aged models.",
+  "risks": "Manipulating mitochondrial fission, fusion or mitophagy can injure heart, muscle and peripheral nerves. Removing mitochondria without replacement may worsen energy failure. Gene-therapy delivery to widespread neurons remains difficult and potentially irreversible. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Pickrell and Youle, 2015, Neuron, The roles of PINK1, parkin, and mitochondrial fidelity in Parkinson's disease",
+   "Fang et al., 2019, Nature Neuroscience, Mitophagy inhibits amyloid-beta and tau pathology and reverses cognitive deficits in models of Alzheimer's disease",
+   "Swerdlow, 2018, Biochimica et Biophysica Acta Molecular Basis of Disease, Mitochondria and mitochondrial cascades in Alzheimer's disease"
+  ]
+ },
+ {
+  "id": 130,
+  "slug": "cognitive-reserve-network-compensation",
+  "title": "Cognitive reserve is trainable network compensation, not merely education history",
+  "domain": "Brain, cognition & neurodegeneration",
+  "hypothesis": "Targeted training that strengthens flexible brain-network compensation will delay functional impairment for a given burden of age-related brain pathology.",
+  "mechanism": "People with similar amyloid, vascular or atrophy burden differ greatly in symptoms. Cognitive reserve may reflect efficient neural networks, alternative strategy recruitment, synaptic density and lifelong vascular-metabolic health. If reserve is partly trainable in later life, interventions combining cognitive challenge, exercise, sleep and vascular control could improve network flexibility and compensation, even without removing underlying pathology. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human cohorts link education, occupational complexity and cognitively stimulating activity with lower dementia risk or delayed symptoms. The FINGER multidomain trial improved or maintained cognition in at-risk older adults, and exercise trials show modest cognitive benefits. Imaging studies associate reserve proxies with network efficiency and compensatory activation. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Education and activity are confounded by childhood cognition, income, health access and reverse causation. Brain-training studies often improve trained tasks with limited transfer to daily function. Reserve may delay diagnosis while pathology advances, making later decline appear faster once compensation fails. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Training will improve untrained executive and memory tasks, not only practiced exercises.",
+   "Network flexibility will mediate functional benefit after adjustment for pathology burden.",
+   "Combined vascular, exercise and cognitive intervention will outperform cognitive training alone."
+  ],
+  "experiment": "Randomize older adults with biomarker-characterized risk to multidomain intervention, cognitive training alone, exercise alone and active control, with blinded outcome assessment. Measure amyloid or vascular burden, MRI network flexibility, everyday function and cognition for at least two years. Prespecify transfer tasks and test mediation rather than relying on self-reported activity. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Everyday functional performance",
+   "Untrained cognitive transfer tasks",
+   "Brain-network flexibility on imaging"
+  ],
+  "falsification": "The hypothesis is falsified if interventions improve only trained tasks and do not change network flexibility, everyday function or symptom onset for a given pathology burden.",
+  "risks": "Commercial brain-training claims can exploit fear and divert resources from proven vascular care. Intensive programs may burden people with disability or low income. Trials must avoid implying that dementia reflects insufficient personal effort. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "A — human causal",
+  "references": [
+   "Ngandu et al., 2015, Lancet, A 2 year multidomain intervention of diet, exercise, cognitive training, and vascular risk monitoring versus control to prevent cognitive decline in at-risk elderly people (FINGER)",
+   "Stern et al., 2020, Alzheimer's & Dementia, Whitepaper: Defining and investigating cognitive reserve, brain reserve, and brain maintenance",
+   "Livingston et al., 2024, Lancet, Dementia prevention, intervention, and care: 2024 report of the Lancet standing Commission"
+  ]
+ },
+ {
+  "id": 131,
+  "slug": "arterial-stiffness-elastin-fragmentation",
+  "title": "Arterial stiffness from elastin fragmentation is a reversible driver of organ aging",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Preventing elastin fragmentation and maladaptive collagen crosslinking will reduce arterial stiffness, pulsatile organ damage and cardiovascular events in aging.",
+  "mechanism": "Elastic arteries buffer each heartbeat through elastin lamellae. Aging, hypertension, inflammation and matrix metalloproteinases fragment elastin, while collagen deposition, calcification and advanced glycation crosslinks stiffen the wall. Pulse waves then return earlier, raising systolic load on heart, brain and kidney microcirculation. Restoring matrix balance could reduce pulsatile stress beyond blood-pressure lowering alone if structural remodeling remains reversible. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human cohort studies show carotid-femoral pulse-wave velocity predicts cardiovascular events and mortality independently of conventional risk factors. Animal models with elastin or matrix defects develop arterial stiffening and organ injury. Blood-pressure treatment, exercise and some metabolic therapies improve stiffness measures, although separating pressure-dependent from structural change is difficult. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Pulse-wave velocity rises acutely with blood pressure, so apparent destiffening may not reflect matrix repair. Adult elastin synthesis is limited, and established calcification may be irreversible. No therapy has yet shown that selectively reversing arterial stiffness reduces hard events beyond standard risk control. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Structural destiffening will lower central pulse pressure at matched mean arterial pressure.",
+   "Reduced pulsatility will slow brain white-matter and kidney injury.",
+   "Matrix biomarkers will predict who retains reversible stiffness."
+  ],
+  "experiment": "In aged animals, compare matrix-targeted treatment with blood-pressure-matched vasodilator controls using telemetry, ex-vivo vessel mechanics, elastin imaging and organ histology. In humans, conduct a randomized mechanistic trial measuring pulse-wave velocity at standardized pressure, central hemodynamics, MRI brain and kidney markers, and safety before any outcomes trial. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Carotid-femoral pulse-wave velocity at matched pressure",
+   "Central pulse pressure",
+   "Brain and kidney microvascular injury markers"
+  ],
+  "falsification": "The hypothesis is falsified if verified matrix repair does not reduce stiffness at matched pressure or if destiffening fails to lessen pulsatile organ injury.",
+  "risks": "Matrix metalloproteinase inhibition can impair wound healing and cause musculoskeletal toxicity. Breaking crosslinks could weaken vessels or valves. Calcification therapies may disturb bone and mineral metabolism, requiring long-term vascular imaging and fracture monitoring. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Vlachopoulos et al., 2010, Journal of the American College of Cardiology, Prediction of cardiovascular events and all-cause mortality with arterial stiffness",
+   "Mitchell et al., 2010, Circulation, Arterial stiffness and cardiovascular events: the Framingham Heart Study",
+   "Lacolley et al., 2017, Cardiovascular Research, Vascular smooth muscle cells and arterial stiffening: relevance in development, aging, and disease"
+  ]
+ },
+ {
+  "id": 132,
+  "slug": "endothelial-senescence-nitric-oxide",
+  "title": "Endothelial senescence causes nitric-oxide failure in vascular aging",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Removing or reprogramming senescent endothelial cells will restore nitric-oxide signaling, vascular dilation and tissue perfusion in aging.",
+  "mechanism": "Endothelial cells regulate vascular tone, barrier function, coagulation and inflammation. Senescent endothelial cells reduce endothelial nitric-oxide synthase activity, increase oxidative stress and adhesion molecules, and secrete inflammatory factors. The result is impaired flow-mediated dilation, capillary dysfunction and prothrombotic signaling. Resetting this cell state could restore microvascular function, but only if replacement endothelium integrates without denuding vessels. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human aging is associated with impaired endothelium-dependent dilation and increased senescence markers in vascular tissue. In mice, clearing p16-positive cells or targeting senescence pathways improves vascular function and reduces arterial stiffness in some models. Exercise improves endothelial function in older humans, supporting plasticity of the pathway. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Endothelial dysfunction also reflects lipids, diabetes, smoking, hypertension and reduced shear stress; senescence may be a marker of injury. Senolytic drugs are not endothelial-specific and may impair angiogenesis or wound repair. Flow-mediated dilation is a surrogate, not proof of fewer myocardial infarctions or strokes. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Senescent endothelial burden will predict impaired dilation after adjustment for risk factors.",
+   "Targeted reset will increase nitric-oxide bioavailability and capillary recruitment.",
+   "Benefit will be lost if endothelial nitric-oxide synthase is blocked."
+  ],
+  "experiment": "Use aged mice with endothelial-specific senescent-cell ablation or reprogramming, comparing systemic senolytic, vehicle and nitric-oxide synthase inhibition controls. Measure vessel reactivity, capillary perfusion, thrombosis, wound healing and blood pressure blindly. In humans, first validate circulating or biopsy markers against vascular function longitudinally before regulated intervention trials. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Endothelium-dependent vasodilation",
+   "Nitric-oxide bioavailability",
+   "Capillary perfusion and tissue oxygenation"
+  ],
+  "falsification": "The hypothesis is falsified if selective endothelial senescence reset does not improve nitric-oxide-dependent dilation or perfusion in aged animals.",
+  "risks": "Endothelial removal could cause thrombosis, leakage or impaired angiogenesis. Senolytics may affect platelets, immune cells and stem cells. Human translation requires vascular-bed-specific delivery and monitoring for bleeding, edema and delayed healing. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Roos et al., 2016, Aging Cell, Chronic senolytic treatment alleviates established vasomotor dysfunction in aged or atherosclerotic mice",
+   "Childs et al., 2018, Nature Medicine, Senescent intimal foam cells are deleterious at all stages of atherosclerosis",
+   "Seals et al., 2011, Journal of Physiology, Habitual exercise and vascular ageing"
+  ]
+ },
+ {
+  "id": 133,
+  "slug": "clonal-hematopoiesis-cardiovascular-aging",
+  "title": "Clonal hematopoiesis accelerates cardiovascular aging through inflammatory blood cells",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Suppressing inflammatory signaling from clonal hematopoiesis mutations will reduce atherosclerosis and heart-failure progression in older adults.",
+  "mechanism": "Age-related somatic mutations in blood stem cells, commonly in DNMT3A, TET2, ASXL1 or JAK2, produce expanded leukocyte clones. Mutant macrophages can show heightened inflammasome and cytokine activity, enlarging atherosclerotic plaques and worsening myocardial remodeling. The clone is therefore not only a leukemia precursor but a potential causal inflammatory exposure whose effect depends on gene, variant allele fraction and coexisting risk factors.",
+  "evidence": "Human sequencing cohorts associate clonal hematopoiesis with coronary disease, stroke, heart failure and mortality. TET2-deficient macrophages in mice accelerate atherosclerosis through interleukin-1beta signaling, and inflammasome inhibition reduces plaque in models. Human anti-inflammatory cardiovascular trials support inflammation as a modifiable pathway, though not specifically in mutation carriers. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Clonal hematopoiesis correlates with age, smoking and prior cytotoxic therapy, and many carriers never develop cardiovascular events. Different mutations have different risks. Suppressing inflammation may not remove the clone, and benefits observed with general anti-inflammatory therapy cannot be assumed to be mutation-specific. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Cardiovascular risk will rise with clone size and inflammatory biomarker level.",
+   "TET2 carriers will benefit more from interleukin-1 pathway inhibition than non-carriers.",
+   "Clone expansion rate will predict events beyond a single baseline measurement."
+  ],
+  "experiment": "Enrich a randomized trial for older adults with clonal hematopoiesis and elevated inflammatory markers, stratifying by gene and variant allele fraction. Compare targeted anti-inflammatory therapy with placebo on top of guideline care, measuring imaging plaque activity, heart-failure markers, infections and clone evolution. Include non-carrier controls to test treatment-by-genotype interaction. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Major adverse cardiovascular events",
+   "Plaque inflammation or progression on imaging",
+   "Clone size and inflammatory biomarkers"
+  ],
+  "falsification": "The hypothesis is falsified if mutation carriers show no excess inflammatory risk after rigorous adjustment and targeted suppression provides no greater benefit than in non-carriers.",
+  "risks": "Anti-inflammatory therapy increases infection risk and may affect cancer surveillance. Genetic screening can cause anxiety, insurance concerns and incidental leukemia-risk findings. Clone-directed cytotoxic treatment would be disproportionate without proof of cardiovascular benefit. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Jaiswal et al., 2014, New England Journal of Medicine, Age-related clonal hematopoiesis associated with adverse outcomes",
+   "Jaiswal et al., 2017, New England Journal of Medicine, Clonal hematopoiesis and risk of atherosclerotic cardiovascular disease",
+   "Fuster et al., 2017, Science, Clonal hematopoiesis associated with TET2 deficiency accelerates atherosclerosis development in mice"
+  ]
+ },
+ {
+  "id": 134,
+  "slug": "myocardial-fibrosis-fibroblast-senescence",
+  "title": "Senescent cardiac fibroblasts drive myocardial fibrosis and diastolic dysfunction",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Modulating senescent cardiac fibroblasts will reduce pathological myocardial fibrosis and improve diastolic function without impairing scar formation after injury.",
+  "mechanism": "Cardiac fibroblasts maintain extracellular matrix and repair injury. With aging, hypertension and metabolic stress, some become senescent or persistently activated, secreting collagen, inflammatory mediators and matrix-remodeling enzymes. Excess interstitial fibrosis stiffens the ventricle, impairs relaxation and disrupts conduction. The therapeutic challenge is timing: fibroblast activity is essential after infarction, but chronic diffuse fibrosis in aging heart failure may be maladaptive.",
+  "evidence": "Human imaging and biopsy studies link diffuse myocardial fibrosis with diastolic dysfunction, heart failure with preserved ejection fraction and adverse outcomes. Aged and hypertensive animals show fibroblast activation and collagen accumulation; senolytic or antifibrotic manipulations improve cardiac function in several mouse models. Mineralocorticoid and related pathways provide human proof that fibrosis-related signaling is clinically relevant. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Fibrosis can be compensatory, preserving wall integrity under pressure overload. Imaging extracellular volume is not specific to fibroblast senescence. Mouse heart-failure models poorly reproduce human multimorbidity, and antifibrotic drugs have shown mixed results across organs and cardiac phenotypes. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Senescent fibroblast burden will predict diastolic stiffness independently of blood pressure.",
+   "Treatment will reduce extracellular volume and improve exercise capacity.",
+   "Early post-infarction treatment will worsen scar integrity, defining a safety window."
+  ],
+  "experiment": "Use aged hypertensive mice with fibroblast-specific senescence manipulation, comparing early post-injury, late remodeling and vehicle controls. Measure pressure-volume loops, matrix composition, conduction and scar strength blindly. In humans, run a biomarker- and MRI-enriched randomized mechanistic trial in diastolic dysfunction with exercise capacity and safety endpoints. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Myocardial extracellular volume by MRI",
+   "Diastolic function and filling pressures",
+   "Exercise capacity and heart-failure symptoms"
+  ],
+  "falsification": "The hypothesis is falsified if reducing senescent fibroblast activity does not improve myocardial stiffness or diastolic function, or if benefit requires unacceptable scar weakening.",
+  "risks": "Antifibrotic or senolytic treatment could impair wound healing, valve maintenance and post-infarction repair. Off-target effects may include bleeding, liver injury or immune suppression. Patient selection by fibrosis phenotype is essential to avoid treating adaptive remodeling. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "López et al., 2021, Nature Reviews Cardiology, Myocardial fibrosis in heart failure: from molecular mechanisms to therapeutic approaches",
+   "Lewis et al., 2017, Circulation, Senescent cells in cardiovascular disease",
+   "Travers et al., 2016, Circulation Research, Cardiac fibrosis: the fibroblast awakens"
+  ]
+ },
+ {
+  "id": 135,
+  "slug": "cardiomyocyte-renewal-hippo-pathway",
+  "title": "Controlled cardiomyocyte renewal can rejuvenate the aging heart",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Transiently releasing Hippo-pathway restraint in cardiomyocytes will generate new functional heart-muscle cells and improve aging or injured-heart performance.",
+  "mechanism": "Adult mammalian cardiomyocytes largely exit the cell cycle, limiting replacement after injury and during aging. Hippo signaling through MST, LATS and YAP suppresses proliferation and promotes maturation. Brief, cardiomyocyte-restricted YAP activation or related pathway modulation might induce division of existing myocytes, but new cells must couple electrically, align sarcomeres and receive blood supply to contribute rather than create arrhythmia. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human carbon-dating studies indicate low cardiomyocyte turnover across life. In mice, Hippo-pathway inhibition, YAP activation, ERBB2 signaling or metabolic manipulation can promote cardiomyocyte proliferation and improve repair after myocardial infarction. Neonatal mammals and zebrafish demonstrate that vertebrate heart regeneration is biologically possible under specific conditions. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Many apparent proliferation markers reflect DNA synthesis without cytokinesis or polyploidization. Mouse hearts differ from adult human hearts in size, metabolism and regenerative capacity. Forcing cell-cycle entry can cause dedifferentiation, arrhythmia, heart failure or tumor-like growth if control is incomplete. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "True cytokinesis, not only DNA synthesis, will increase cardiomyocyte number.",
+   "New myocytes will show mature sarcomeres and electrical coupling.",
+   "Functional benefit will require vascular support and controlled treatment duration."
+  ],
+  "experiment": "Use lineage-traced aged and infarcted mice with transient cardiomyocyte-specific Hippo modulation, comparing continuous activation, vehicle and proliferation-blocked controls. Quantify cytokinesis by clonal analysis, single-nucleus profiling, telemetry, pressure-volume function and scar size blindly. Validate in human engineered heart tissue before any consideration of regulated clinical research. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "New cardiomyocyte number by lineage tracing",
+   "Left-ventricular ejection fraction and strain",
+   "Arrhythmia burden on telemetry"
+  ],
+  "falsification": "The hypothesis is falsified if pathway release produces DNA synthesis without durable new coupled cardiomyocytes or functional improvement in aged hearts.",
+  "risks": "YAP and growth pathways carry oncogenic and arrhythmia risk. Gene or RNA delivery may affect liver and other organs. Regenerated tissue could be electrically heterogeneous, so long rhythm monitoring and reversible control systems are prerequisites. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Bergmann et al., 2009, Science, Evidence for cardiomyocyte renewal in humans",
+   "Heallen et al., 2013, Science, Hippo pathway inactivation reverts adult mammalian cardiomyocytes to a dedifferentiated state",
+   "Morikawa et al., 2017, Nature, Actin cytoskeletal remodeling with protrusion formation is essential for heart regeneration in Hippo-deficient mice"
+  ]
+ },
+ {
+  "id": 136,
+  "slug": "valvular-calcification-osteogenic-transition",
+  "title": "Valve interstitial-cell osteogenic transition causes calcific aortic stenosis of aging",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Blocking osteogenic transition of valve interstitial cells will slow calcific aortic valve stenosis and delay valve replacement in older adults.",
+  "mechanism": "Aortic valve leaflets experience mechanical stress, lipid deposition and inflammation. Valve interstitial cells can become activated myofibroblasts or osteoblast-like cells expressing RUNX2, alkaline phosphatase and bone matrix proteins, producing calcific nodules that stiffen leaflets. Lipoprotein(a), phosphate metabolism and NOTCH signaling modify risk. Early cellular transition may be reversible, whereas dense macrocalcification likely requires mechanical replacement. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human genetics links lipoprotein(a) and NOTCH1 variation to aortic stenosis. Imaging cohorts show valve calcium predicts progression and events. Cell and animal studies demonstrate osteogenic differentiation of valve interstitial cells under inflammatory, lipid and mechanical stimuli; pathway inhibition reduces calcification in model systems. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Statin trials did not slow established aortic stenosis despite lipid lowering, suggesting stage and mechanism matter. Animal valves do not reproduce decades of human mechanical load. Calcium burden may mark irreversible disease, and blocking bone pathways could harm skeletal health. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Early osteogenic biomarkers will predict faster valve calcium progression.",
+   "Treatment will slow calcium accumulation before severe stenosis develops.",
+   "Benefit will be greater in high lipoprotein(a) or inflammatory phenotypes."
+  ],
+  "experiment": "Randomize adults with mild-to-moderate aortic stenosis to a regulated pathway-targeted therapy or placebo, stratified by lipoprotein(a), calcium burden and kidney function. Use blinded CT calcium scoring, echocardiographic gradients, exercise capacity and bone-safety measures over several years. Parallel human valve-cell and animal studies should prove target engagement and stage dependence. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Aortic valve calcium progression",
+   "Mean transvalvular gradient",
+   "Time to valve replacement or cardiovascular death"
+  ],
+  "falsification": "The hypothesis is falsified if verified suppression of osteogenic transition does not slow valve calcification or hemodynamic progression in early disease.",
+  "risks": "Bone-pathway inhibition may cause osteoporosis, fractures or abnormal mineral metabolism. Anti-inflammatory treatment can increase infection risk. Delaying indicated valve replacement would be dangerous, so trials need strict rescue criteria and independent monitoring. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Thanassoulis et al., 2013, New England Journal of Medicine, Genetic associations with valvular calcification and aortic stenosis",
+   "Otto et al., 2021, Nature Reviews Disease Primers, Calcific aortic valve stenosis",
+   "Garg et al., 2005, Nature, Mutations in NOTCH1 cause aortic valve disease"
+  ]
+ },
+ {
+  "id": 137,
+  "slug": "salt-sensitive-hypertension-vascular-aging",
+  "title": "Age-related salt sensitivity is a causal, treatable mechanism of vascular aging",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Reducing sodium exposure and restoring renal-vascular sodium handling in salt-sensitive older adults will lower arterial stiffness and cardiovascular events beyond average blood-pressure effects.",
+  "mechanism": "Aging kidneys excrete sodium less efficiently, while endothelial dysfunction, sympathetic activation, aldosterone signaling and arterial stiffness amplify pressor responses to salt. Repeated sodium loads increase extracellular volume, vascular wall stress, albuminuria and left-ventricular load. Identifying salt-sensitive phenotypes could allow targeted dietary and pharmacologic prevention rather than uniform advice with variable adherence and response. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Randomized trials and meta-analyses show sodium reduction lowers blood pressure, especially in hypertension and older age. The SSaSS trial found salt substitution reduced stroke and major cardiovascular events in high-risk participants. Animal and human physiology studies link renal sodium handling, vascular stiffness and salt sensitivity. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Measuring salt sensitivity is cumbersome and responses vary with potassium intake, medications, kidney function and baseline diet. Observational sodium-outcome associations are confounded by illness and measurement error. Potassium-based salt substitutes can cause hyperkalemia in kidney disease or with certain drugs. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Salt-sensitive participants will show larger stiffness and albuminuria reductions from sodium lowering.",
+   "Benefit will track achieved urinary sodium reduction, not assigned advice alone.",
+   "Combined potassium optimization will outperform sodium reduction alone in eligible participants."
+  ],
+  "experiment": "Conduct a randomized crossover feeding study to phenotype salt sensitivity, then a long-term trial of sodium reduction or salt substitution versus usual care in older adults, stratified by phenotype and kidney function. Measure 24-hour urinary sodium, ambulatory blood pressure, pulse-wave velocity, albuminuria, electrolytes and clinical events with blinded adjudication. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Ambulatory systolic blood pressure",
+   "Arterial stiffness and albuminuria",
+   "Stroke and major cardiovascular events"
+  ],
+  "falsification": "The hypothesis is falsified if salt-sensitive older adults gain no greater vascular or clinical benefit from verified sodium reduction than salt-resistant participants.",
+  "risks": "Excessive sodium restriction can cause hyponatremia, falls or poor nutrition in frail adults. Potassium salt substitutes risk hyperkalemia. Interventions require medication review, kidney monitoring and culturally realistic food strategies rather than individual blame. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "A — human causal",
+  "references": [
+   "Neal et al., 2021, New England Journal of Medicine, Effect of salt substitution on cardiovascular events and death",
+   "Mozaffarian et al., 2014, New England Journal of Medicine, Global sodium consumption and death from cardiovascular causes",
+   "He et al., 2013, BMJ, Effect of longer term modest salt reduction on blood pressure"
+  ]
+ },
+ {
+  "id": 138,
+  "slug": "plaque-efferocytosis-senescence-atherosclerosis",
+  "title": "Restoring efferocytosis prevents necrotic-core expansion in aging atherosclerosis",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Enhancing macrophage efferocytosis and resolving plaque senescence will stabilize aging atherosclerotic plaques and reduce myocardial infarction and stroke.",
+  "mechanism": "Atherosclerotic plaques contain apoptotic macrophages and smooth-muscle cells that must be cleared by efferocytosis. Aging, CD47 upregulation, MerTK cleavage and lipid overload impair this process, expanding the necrotic core and thinning the fibrous cap. Senescent foam cells add inflammatory signaling. Restoring eat-me recognition and lysosomal digestion should convert plaques toward resolution rather than rupture-prone inflammation. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human plaques with defective efferocytosis show larger necrotic cores and features of vulnerability. In mice, enhancing efferocytosis through CD47 blockade, MerTK protection or related pathways reduces plaque necrosis and improves stability. Senescent-cell clearance also lessens atherosclerosis in mouse models, supporting interacting mechanisms. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Mouse plaques rarely rupture like human coronary lesions, and imaging surrogates imperfectly predict events. CD47 is widely expressed on red blood cells and healthy tissues, creating anemia and immune risks. Lipid lowering and anti-inflammatory therapy already modify plaque biology, so added benefit must be demonstrated. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Improved efferocytosis will shrink necrotic core without requiring further LDL reduction.",
+   "Plaque cap thickness and collagen organization will increase.",
+   "Benefit will be greatest in plaques with high apoptotic-cell burden."
+  ],
+  "experiment": "Test plaque-targeted efferocytosis enhancement in aged atherosclerotic mice against lipid-matched, senolytic and vehicle controls, measuring apoptotic-cell clearance, necrotic core, cap structure and systemic blood counts blindly. In humans, begin with imaging-based randomized mechanistic trials on top of guideline lipid lowering, then outcomes trials only if safety and plaque effects are convincing. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Necrotic-core volume on plaque imaging",
+   "Fibrous-cap thickness",
+   "Myocardial infarction, stroke and cardiovascular death"
+  ],
+  "falsification": "The hypothesis is falsified if verified efferocytosis enhancement does not reduce necrotic core or improve plaque stability in aged models and human imaging studies.",
+  "risks": "CD47 or macrophage-checkpoint blockade can cause anemia, thrombocytopenia, autoimmunity and impaired host defense. Mobilizing plaque contents could theoretically embolize. Delivery should be plaque-targeted, with hematologic and infection monitoring. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Kojima et al., 2016, Nature, CD47-blocking antibodies restore phagocytosis and prevent atherosclerosis",
+   "Cai et al., 2017, Nature Medicine, MerTK cleavage promotes plaque necrosis and defective resolution in atherosclerosis",
+   "Childs et al., 2016, Science, Senescent cells suppress innate immunity and promote atherosclerosis"
+  ]
+ },
+ {
+  "id": 139,
+  "slug": "capillary-rarefaction-angiogenesis-aging",
+  "title": "Capillary rarefaction limits tissue resilience in cardiovascular aging",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Restoring regulated capillary density and perfusion in aging heart and skeletal muscle will improve exercise capacity and organ resilience.",
+  "mechanism": "Aging reduces endothelial progenitor function, VEGF signaling responsiveness, pericyte support and nitric-oxide bioavailability, leading to capillary rarefaction. Lower microvascular density increases diffusion distance, impairs oxygen delivery during stress and promotes fibrosis, sarcopenia and diastolic dysfunction. Controlled angiogenesis could help if new vessels mature, connect to flow and do not leak, rather than merely increasing endothelial marker expression. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human studies associate microvascular dysfunction and capillary rarefaction with hypertension, diabetes, heart failure and reduced exercise capacity. Exercise training improves capillary density and perfusion in older muscle. In animals, VEGF-pathway or endothelial rescue improves tissue perfusion and function in several ischemia and aging models. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Capillary loss may follow reduced metabolic demand or muscle atrophy rather than cause it. VEGF therapy trials in cardiovascular disease have produced inconsistent clinical benefits. Immature vessels can leak, worsen edema, support tumors or aggravate diabetic retinopathy. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Capillary recruitment during exercise will predict functional improvement better than resting density.",
+   "Mature perfused vessels, not endothelial sprouts alone, will mediate benefit.",
+   "Combined exercise and angiogenic signaling will outperform either alone."
+  ],
+  "experiment": "Use aged mice with endothelial-specific, time-limited angiogenesis activation, comparing exercise, vehicle and vessel-maturation blockade controls. Measure perfused capillary density, tissue oxygenation, cardiac and muscle function blindly. In humans, randomize exercise-based or regulated pharmacologic strategies with MRI perfusion, muscle biopsy where justified, exercise testing and retinal and cancer safety surveillance. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Perfused capillary density",
+   "Myocardial and skeletal-muscle perfusion reserve",
+   "Peak exercise capacity"
+  ],
+  "falsification": "The hypothesis is falsified if increasing mature perfused capillaries does not improve tissue oxygen delivery, exercise capacity or organ resilience in aging models.",
+  "risks": "Angiogenic therapy may promote cancer growth, retinopathy, plaque neovascularization, edema or hypotension. Gene delivery can be durable and hard to reverse. Treatment should be local or time-limited with long-term malignancy and eye monitoring. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Tirziu et al., 2012, Circulation Research, Myocardial hypertrophy in the absence of external stimuli is induced by angiogenesis in mice",
+   "Walsh et al., 2018, Nature Reviews Cardiology, Microvascular dysfunction in cardiovascular disease",
+   "Prior et al., 2015, Journal of Physiology, Capillary rarefaction and aging"
+  ]
+ },
+ {
+  "id": 140,
+  "slug": "transthyretin-amyloid-cardiac-aging",
+  "title": "Transthyretin amyloid deposition is an under-recognized driver of cardiac aging",
+  "domain": "Cardiovascular aging",
+  "hypothesis": "Stabilizing transthyretin or clearing cardiac amyloid early will slow wall thickening, heart failure and mortality in older adults with transthyretin amyloidosis.",
+  "mechanism": "Transthyretin transports retinol and thyroxine as a tetramer. Aging and destabilizing variants promote tetramer dissociation, monomer misfolding and amyloid fibril deposition in myocardium, conduction tissue and nerves. Amyloid stiffens ventricles, causes conduction disease and may exert direct proteotoxicity. Stabilizing the tetramer, reducing hepatic production or enhancing amyloid clearance should help most before extensive replacement fibrosis occurs. The key unresolved issue is whether this process initiates decline or mainly amplifies damage begun elsewhere.",
+  "evidence": "Human imaging and autopsy studies show transthyretin amyloid is common in older hearts and heart failure with preserved ejection fraction. The ATTR-ACT trial found tafamidis reduced mortality and cardiovascular hospitalization in transthyretin amyloid cardiomyopathy. Genetic and biomarker studies support earlier detection in selected phenotypes. Together, these findings support biological plausibility and measurable targets, but do not establish that modifying the pathway extends healthy human lifespan; stage dependence, sex differences and translation require prospective validation.",
+  "counterevidence": "Amyloid deposition can be an incidental age-related finding, and not all deposits cause equivalent dysfunction. Trials enrolled diagnosed cardiomyopathy rather than asymptomatic aging populations. Expensive therapies, diagnostic access and competing causes of wall thickening complicate population screening. Publication bias, surrogate endpoints and incomplete replication also limit confidence; independent confirmation across populations and models is essential.",
+  "predictions": [
+   "Earlier treatment will preserve strain and exercise capacity better than late treatment.",
+   "Amyloid burden reduction will correlate with improved diastolic function.",
+   "Screening enriched by carpal tunnel syndrome and conduction disease will yield higher treatable prevalence."
+  ],
+  "experiment": "Conduct prospective screening in older adults with compatible cardiac phenotypes using bone scintigraphy, monoclonal-protein exclusion, MRI and genetics where appropriate. Randomize early-stage confirmed cases to regulated transthyretin-targeted therapy versus standard care, measuring strain, biomarkers, hospitalization, mortality, quality of life and cost-effectiveness with blinded adjudication. Prespecify the primary analysis, statistical power, stopping rules and adverse-event monitoring; report absolute effects, harms, subgroup consistency and null results, and require independent replication in a second cohort before translational claims.",
+  "endpoints": [
+   "Cardiac amyloid burden and myocardial strain",
+   "Cardiovascular hospitalization",
+   "All-cause mortality and quality of life"
+  ],
+  "falsification": "The hypothesis is falsified if early transthyretin stabilization or amyloid clearance does not slow cardiac dysfunction or clinical events in confirmed early disease.",
+  "risks": "Gene-silencing therapies can affect liver function, platelets, vitamin A transport and eyes. Misdiagnosis may delay treatment of light-chain amyloidosis, which is urgent and distinct. Screening can generate anxiety and inequitable access to costly drugs. Long-term surveillance, equitable access, informed consent and predefined stopping rules should be established before any human exposure.",
+  "evidence_grade": "A — human causal",
+  "references": [
+   "Maurer et al., 2018, New England Journal of Medicine, Tafamidis treatment for patients with transthyretin amyloid cardiomyopathy",
+   "González-López et al., 2015, European Heart Journal, Wild-type transthyretin amyloidosis as a cause of heart failure with preserved ejection fraction",
+   "Kittleson et al., 2023, Circulation, Cardiac amyloidosis: evolving diagnosis and management"
+  ]
+ },
+ {
+  "id": 141,
+  "slug": "resistance-training-reverses-sarcopenia-signalling",
+  "title": "Progressive Resistance Training Restores Anabolic Signalling in Ageing Muscle",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "In older adults with sarcopenia, progressive resistance training will increase muscle protein synthesis, fibre cross-sectional area, and strength more than matched low-load activity, and part of the effect will be mediated by restored mTORC1 and satellite-cell responses.",
+  "mechanism": "Ageing muscle shows anabolic resistance: amino acids and loading activate mTORC1, ribosomal translation, and satellite cells less strongly than in youth. Mechanical tension through integrins, phosphatidic acid, and focal adhesion signalling can still stimulate muscle protein synthesis, while repeated loading expands myonuclear domain capacity and improves neuromuscular recruitment. If signalling remains plastic, training should partly reverse functional ageing rather than merely teaching compensation.",
+  "evidence": "Human trials provide causal evidence. Fiatarone and colleagues showed high-intensity resistance training increased strength and muscle size in frail older adults, and later meta-analyses found consistent gains in lean mass and strength across older populations. Acute human studies show loading stimulates muscle protein synthesis even in old age, although responses may be blunted. Animal work links satellite-cell activation and mTORC1 to hypertrophy, but human hypertrophy can occur with limited satellite-cell contribution.",
+  "counterevidence": "Strength gains often exceed hypertrophy, reflecting neural adaptation, so function alone does not prove rejuvenation. Responses vary with sex, baseline frailty, inflammation, protein intake, and adherence; very old or ill adults may gain little mass. Trials rarely measure lifespan, falls, or long-term disability as primary outcomes, and detraining reverses gains. Training therefore supports healthspan plausibly, but it has not been shown to reset molecular age.",
+  "predictions": [
+   "Loaded muscle will show greater post-exercise muscle protein synthesis than the contralateral control leg.",
+   "Increases in type II fibre area will correlate with satellite-cell and mTORC1 activation markers.",
+   "Strength and gait-speed gains will persist longer when maintenance training continues after the intensive phase."
+  ],
+  "experiment": "Randomise sarcopenic adults aged 70 years or older to 24 weeks of supervised progressive resistance training or attention-matched flexibility exercise, stratifying by sex and frailty. Standardise protein intake, measure adherence and adverse events, and blind assessors. Use stable-isotope muscle protein synthesis, MRI thigh volume, biopsy fibre area and signalling, dynamometry, gait speed, and falls follow-up. Analyse by intention to treat with prespecified mediation analysis. Preregister hypotheses, primary outcomes, subgroup analyses, stopping rules, and data-sharing plans; report all adverse events, protocol deviations, missing data, and negative results without selective emphasis.",
+  "endpoints": [
+   "Change in appendicular lean mass and thigh muscle volume",
+   "Change in leg-press strength, gait speed, and chair-rise time",
+   "Post-exercise muscle protein synthesis and mTORC1 signalling"
+  ],
+  "falsification": "The hypothesis is falsified if, despite verified loading and adequate protein, training produces no greater hypertrophy, protein synthesis, or strength than control, or if gains show no relation to the proposed signalling mediators.",
+  "risks": "Musculoskeletal injury, cardiovascular events in unscreened participants, and falls during training require screening and supervision. Excessive emphasis on mass could neglect balance, endurance, and bone health. Results must not be marketed as age reversal; they concern function and tissue adaptation in a defined population under monitored conditions.",
+  "evidence_grade": "A — human causal",
+  "references": [
+   "Fiatarone MA et al., 1994, New England Journal of Medicine, High-intensity strength training in nonagenarians",
+   "Peterson MD et al., 2010, Medicine & Science in Sports & Exercise, Resistance exercise for muscular strength in older adults: a meta-analysis",
+   "Morton RW et al., 2018, British Journal of Sports Medicine, A systematic review, meta-analysis and meta-regression of protein supplementation on resistance training-induced gains"
+  ]
+ },
+ {
+  "id": 142,
+  "slug": "leucine-threshold-anabolic-resistance",
+  "title": "A Higher Leucine Threshold Overcomes Anabolic Resistance",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "Older muscle requires a higher per-meal leucine and essential amino acid dose than young muscle to maximally stimulate muscle protein synthesis, and meeting that threshold will improve lean mass during resistance training.",
+  "mechanism": "Leucine activates mTORC1 through Sestrin2 and Rag GTPases, while other essential amino acids supply substrate for new protein. Ageing, inactivity, insulin resistance, and inflammation blunt amino-acid delivery and intracellular signalling, raising the dose needed for a full synthetic response. Total daily protein may therefore be less informative than distribution: several meals crossing the leucine threshold should repeatedly trigger synthesis and limit net muscle loss.",
+  "evidence": "Human tracer studies show older adults often need more essential amino acids or protein per meal to stimulate muscle protein synthesis comparably with younger adults, and leucine-enriched mixtures can enhance the response. Meta-analyses of resistance-training trials find protein supplementation modestly increases lean mass, with larger effects when baseline intake is low. Animal and cell studies establish leucine-mTORC1 causality, but long-term human trials of meal distribution remain limited. Absolute benefit, replication, endpoint validity, and the distance between model systems and patients determine how much weight this evidence can bear.",
+  "counterevidence": "Acute muscle protein synthesis is a surrogate; higher synthesis after one meal does not guarantee greater muscle mass over years. Some studies find total daily protein matters more than distribution, and leucine alone without other essential amino acids cannot sustain synthesis. Kidney disease, energy balance, illness, and training status modify responses. Observational protein-mortality associations are confounded and cannot justify universal high intake.",
+  "predictions": [
+   "A leucine-enriched meal will stimulate muscle protein synthesis more than an isonitrogenous low-leucine meal in older adults.",
+   "Even protein distribution across meals will produce greater 24-hour net protein balance than skewed distribution at equal daily intake.",
+   "Benefits will be largest in participants with low habitual protein intake or clear anabolic resistance."
+  ],
+  "experiment": "Conduct a two-stage study: first, a crossover tracer trial comparing leucine-enriched and control meals in older adults; second, a 12-month randomised trial of even versus skewed protein distribution during identical resistance training. Match calories and total protein, monitor renal function and adherence with dietary records and biomarkers, and blind outcome assessors. Measure lean mass, strength, physical performance, and adverse events. Prespecify the analysis plan, multiplicity control, interim stopping rules, and replication cohort; publish protocols, adverse events, missing-data handling, and negative findings in full.",
+  "endpoints": [
+   "Postprandial and 24-hour muscle protein synthesis",
+   "Change in lean mass and muscle cross-sectional area",
+   "Change in strength and physical performance"
+  ],
+  "falsification": "The hypothesis fails if leucine enrichment does not increase synthesis in controlled tracer studies, or if even distribution gives no advantage in mass or function despite equal total protein, calories, training, and adherence.",
+  "risks": "High protein prescriptions may be inappropriate in some kidney or metabolic conditions and require clinical screening. Supplement marketing often exaggerates acute tracer findings. Environmental and cost burdens matter if recommendations scale. This page is research context only and does not recommend a personal protein or leucine dose.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Katsanos CS et al., 2005, American Journal of Clinical Nutrition, Aging is associated with diminished accretion of muscle proteins after ingestion of a small bolus of essential amino acids",
+   "Cuthbertson D et al., 2005, FASEB Journal, Anabolic signaling deficits underlie amino acid resistance of wasting, aging muscle",
+   "Moore DR et al., 2015, American Journal of Clinical Nutrition, Protein ingestion to stimulate myofibrillar protein synthesis requires greater relative protein intakes in healthy older versus younger men"
+  ]
+ },
+ {
+  "id": 143,
+  "slug": "myostatin-activin-blockade-muscle-ageing",
+  "title": "Myostatin–Activin Blockade Can Rebuild Ageing Muscle Without Unacceptable Trade-offs",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "Selective inhibition of myostatin and activin signalling will increase muscle mass and strength in older adults, but functional benefit will depend on combining pathway blockade with mechanical loading and preserving tendon, metabolic, and cardiovascular safety.",
+  "mechanism": "Myostatin and activins signal through activin type II receptors and SMAD2/3 to restrain muscle growth, satellite-cell activity, and protein synthesis. Genetic loss produces marked muscularity in animals and rare humans. Ageing may shift the balance toward growth restraint, especially during inactivity and disease. Blocking the pathway could enlarge fibres, yet larger muscle without neural, tendon, mitochondrial, and vascular adaptation may not yield proportional function.",
+  "evidence": "Animal knockout and pharmacologic studies causally show increased muscle mass after myostatin or activin-receptor blockade. In humans, activin-receptor antibodies such as bimagrumab increased lean mass in type 2 diabetes and some muscle-wasting settings, although strength and mobility results have been inconsistent. Human genetics confirms pathway potency but also warns that lifelong absence differs from late-life drug exposure in already aged tissues. These findings require replication, absolute effect estimates, and hard functional endpoints before they can support clinical or longevity claims.",
+  "counterevidence": "Lean mass measured by DXA can rise without equivalent contractile quality, endurance, or fall reduction. Trials in sarcopenia and inclusion-body myositis have not established robust functional benefit. Activin signalling also affects reproduction, bone, adipose tissue, vasculature, and wound repair, so selectivity and duration matter. Animal hypertrophy may overstate human benefit because loading, fibre type, and lifespan exposure differ substantially.",
+  "predictions": [
+   "Pathway blockade will increase MRI muscle volume and fibre area more than placebo.",
+   "Adding resistance training will convert mass gains into larger strength and mobility gains than drug alone.",
+   "Markers of SMAD2/3 activity will predict response, while tendon stiffness will lag behind muscle growth."
+  ],
+  "experiment": "Randomise older adults with sarcopenia in a factorial trial of selective myostatin-activin blockade versus placebo and progressive resistance training versus flexibility control for 12 months. Prespecify strength and mobility as primary outcomes, not lean mass alone. Measure MRI muscle quality, biopsy signalling, tendon mechanics, glucose metabolism, reproductive hormones, cardiovascular events, falls, and patient-reported function with independent safety monitoring. Use blinded outcome assessment, independent data monitoring, prespecified subgroup analyses, and public reporting of protocol deviations, harms, missing data, and null results.",
+  "endpoints": [
+   "Change in leg strength and Short Physical Performance Battery score",
+   "Change in MRI muscle volume, fat infiltration, and fibre area",
+   "Incidence of tendon, metabolic, reproductive, and cardiovascular adverse events"
+  ],
+  "falsification": "The hypothesis is falsified if blockade increases lean mass without improving strength or mobility beyond placebo and training, or if adverse effects offset functional gains at doses required for hypertrophy.",
+  "risks": "Potential harms include tendon injury from force mismatch, metabolic or reproductive disturbance, vascular effects, and unknown long-term consequences of growth-pathway manipulation. Enhancement misuse is foreseeable. Any translation requires regulated trials, long follow-up, and functional endpoints rather than cosmetic or mass-only claims.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Lee SJ, 2004, Annual Review of Cell and Developmental Biology, Regulation of muscle mass by myostatin",
+   "Latres E et al., 2015, Science Translational Medicine, Activin A more prominently regulates muscle mass in primates than does GDF8",
+   "Rooks D et al., 2017, Lancet Diabetes & Endocrinology, Treatment of sarcopenia with bimagrumab: results from a phase II randomised trial"
+  ]
+ },
+ {
+  "id": 144,
+  "slug": "senescent-cell-clearance-muscle-regeneration",
+  "title": "Clearing Senescent Cells Restores Muscle Regeneration",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "Senescent cells accumulating in aged muscle and its satellite-cell niche impair regeneration through SASP signalling; selective clearance will improve repair after injury and preserve strength, provided transient senescence needed for healing is not abolished.",
+  "mechanism": "DNA damage, telomere dysfunction, and metabolic stress can drive muscle-resident cells into senescence. Their secretory phenotype releases proteases, cytokines, and growth factors that alter satellite cells, fibro-adipogenic progenitors, macrophages, and extracellular matrix. Acute senescence may coordinate repair, but chronic accumulation could promote fibrosis, fat infiltration, and failed regeneration. Timing and cell-type specificity therefore determine whether clearance helps or harms. This mechanism predicts measurable tissue-level changes before clinical outcomes begin to diverge.",
+  "evidence": "In mice, genetic clearance of p16-positive senescent cells delayed several ageing phenotypes, and pharmacologic senolysis improved physical function in old animals. Local clearance after joint injury reduced osteoarthritis-like damage in mice, supporting a causal role for senescent cells in musculoskeletal degeneration. Human evidence is mainly associative: senescence markers rise in aged or diseased muscle, but selective clearance has not proven functional benefit. Effect sizes, replication status, endpoint validity, and species context must be weighed carefully before any translational inference is drawn from these findings.",
+  "counterevidence": "p16 and other markers are not perfectly specific, and senescent cells can aid wound closure, tumour suppression, and tissue remodelling. Senolytic drugs have off-target toxicities and may kill needed cells. Mouse injury models compress ageing into short lifespans and may not predict human sarcopenia. Human muscle ageing also involves denervation, mitochondria, vasculature, and inactivity, limiting single-pathway effects.",
+  "predictions": [
+   "Senescent-cell burden in biopsy tissue will predict slower strength recovery after standardised muscle injury.",
+   "Clearance after the early repair phase will improve regeneration more than clearance immediately after injury.",
+   "Reduced SASP markers will mediate improvements in satellite-cell activation and fibrosis."
+  ],
+  "experiment": "First validate senescence signatures in longitudinal human muscle biopsies linked to recovery after controlled exercise-induced damage. In parallel, test timed, cell-targeted clearance in aged mice with lineage tracing, sham injury, and blinded histology. Only if safety and target engagement are convincing should a regulated early human trial enrol a narrow indication, using function and biopsy endpoints rather than ageing claims. Preregister hypotheses, primary outcomes, subgroup analyses, stopping rules, and data-sharing plans; report all adverse events, protocol deviations, missing data, and negative results without selective emphasis.",
+  "endpoints": [
+   "Time to recovery of maximal voluntary strength after injury",
+   "Satellite-cell activation, fibre regeneration, fibrosis, and fat infiltration",
+   "Senescence and SASP marker burden with adverse-event rates"
+  ],
+  "falsification": "The hypothesis fails if senescent-cell burden does not predict impaired repair, or if verified clearance does not improve regeneration and strength, or consistently worsens healing across timing windows.",
+  "risks": "Senolysis could impair wound healing, immune surveillance, or tumour suppression and cause drug-specific organ toxicity. Biomarker misclassification may expose people without target cells to harm. No self-experimentation is justified; translation requires selective agents, target-engagement assays, and regulated safety trials. Independent oversight and transparent reporting are therefore essential.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Baker DJ et al., 2011, Nature, Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders",
+   "Jeon OH et al., 2017, Nature Medicine, Local clearance of senescent cells attenuates the development of post-traumatic osteoarthritis and creates a pro-regenerative environment",
+   "Xu M et al., 2018, Nature Medicine, Senolytics improve physical function and increase lifespan in old age"
+  ]
+ },
+ {
+  "id": 145,
+  "slug": "nad-mitochondrial-muscle-resilience",
+  "title": "Restoring NAD+–Mitochondrial Function Improves Muscle Resilience",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "Age-related decline in NAD+ availability and mitochondrial quality control contributes to muscle fatigability; restoring NAD+ metabolism will improve mitochondrial respiration, endurance, and recovery only in people with demonstrable mitochondrial impairment.",
+  "mechanism": "NAD+ supports redox reactions, sirtuin signalling, DNA repair, and mitochondrial biogenesis through pathways including SIRT1 and PGC-1 alpha. Ageing, inflammation, and inactivity can reduce NAD+ synthesis and mitophagy, leaving inefficient mitochondria that produce less ATP and more reactive oxygen species. Raising precursor supply might restore flux, but benefit should depend on baseline deficiency, tissue uptake, exercise state, and removal of damaged organelles.",
+  "evidence": "Mouse studies show NAD+ precursor treatment can improve mitochondrial function and some ageing phenotypes, and human trials confirm oral nicotinamide riboside can raise NAD+ metabolites. Small human studies report vascular or metabolic signals, yet muscle strength, endurance, and mass benefits remain inconsistent. Exercise robustly improves mitochondrial capacity in humans, providing a benchmark any pharmacologic approach must match or augment. Absolute benefit, replication, endpoint validity, and the distance between model systems and patients determine how much weight this evidence can bear.",
+  "counterevidence": "Blood NAD+ metabolites do not prove muscle target engagement or improved ATP production. Many trials are short, small, industry-funded, and enriched for healthy volunteers with little room to improve. NAD+ also fuels PARPs, CD38, and potentially tumour metabolism, so more is not automatically better. Mitochondrial ageing may be consequence rather than primary driver in many sarcopenia cases.",
+  "predictions": [
+   "Participants with low baseline muscle NAD+ or respiration will respond more than those with preserved function.",
+   "Improved respiration will correlate with endurance and recovery, not merely blood metabolite levels.",
+   "Combining NAD+ restoration with exercise will outperform either intervention alone if mitophagy is intact."
+  ],
+  "experiment": "Randomise older adults stratified by biopsy-measured mitochondrial respiration to NAD+ precursor or placebo, with and without standardised aerobic-resistance training, for six months. Measure muscle NAD+ metabolites, high-resolution respirometry, phosphocreatine recovery by magnetic resonance spectroscopy, endurance, strength, fatigue, and adverse events. Prespecify responder criteria and require tissue target engagement before claiming mechanism. Prespecify the analysis plan, multiplicity control, interim stopping rules, and replication cohort; publish protocols, adverse events, missing-data handling, and negative findings in full.",
+  "endpoints": [
+   "Change in muscle mitochondrial respiration and phosphocreatine recovery",
+   "Change in walking endurance, fatigability, and strength",
+   "Muscle NAD+ metabolite change and safety laboratory measures"
+  ],
+  "falsification": "The hypothesis is falsified if verified muscle NAD+ restoration does not improve respiration or function in the impaired subgroup, or if blood markers rise while tissue energetics and performance remain unchanged.",
+  "risks": "Long-term safety, cancer-metabolism interactions, methylation burden, and drug interactions are incompletely characterised. Supplement quality varies, and surrogate metabolite changes are easily oversold. Trials need independent funding, tissue endpoints, and stopping rules; this page does not recommend NAD+ supplements. Independent monitoring and complete harm reporting are essential.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Gomes AP et al., 2013, Cell, Declining NAD+ induces a pseudohypoxic state disrupting nuclear-mitochondrial communication during aging",
+   "Yoshino J et al., 2018, Cell Metabolism, Nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults",
+   "Martens CR et al., 2018, Nature Communications, Chronic nicotinamide riboside supplementation is well-tolerated and elevates NAD+ in healthy middle-aged and older adults"
+  ]
+ },
+ {
+  "id": 146,
+  "slug": "neuromuscular-junction-denervation-sarcopenia",
+  "title": "Neuromuscular Junction Instability Drives Sarcopenia Before Fibre Loss",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "Age-related motor neuron loss and neuromuscular junction fragmentation cause cycles of denervation and incomplete reinnervation that precede fibre atrophy; stabilising the junction will preserve motor units, strength, and coordination.",
+  "mechanism": "Motor neurons maintain muscle through acetylcholine release, trophic signals, and activity-dependent gene expression. With ageing, axonal transport, Schwann-cell support, agrin-MuSK signalling, and mitochondrial function deteriorate, fragmenting endplates. Denervated fibres atrophy or are reinnervated by surviving axons, enlarging motor units but reducing fine control. If junction instability is upstream, protecting synapses should prevent fibre loss more effectively than stimulating muscle alone.",
+  "evidence": "Human electrophysiology and biopsy studies show motor-unit loss, fibre-type grouping, and denervation markers increase with age and associate with weakness. Animal models demonstrate endplate fragmentation, Schwann-cell changes, and impaired reinnervation in old muscle. Exercise and electrical stimulation can improve neuromuscular function in humans, although direct proof that junction stabilisation prevents sarcopenia or extends healthspan is lacking. These findings require replication, absolute effect estimates, and hard functional endpoints before they can support clinical or longevity claims.",
+  "counterevidence": "Motor-unit estimates are technically variable, and denervation may follow muscle or vascular pathology rather than initiate it. Some older adults maintain strength despite substantial motor-unit remodelling, showing compensation. Animal endplate morphology differs from humans, and interventions targeting agrin or MuSK could disturb synaptic transmission. Strength also depends on tendon, joint pain, cognition, and motivation, confounding causal attribution.",
+  "predictions": [
+   "Neuromuscular junction fragmentation markers will predict future strength loss independently of baseline muscle mass.",
+   "Interventions preserving endplate integrity will maintain motor-unit number and reduce fibre-type grouping.",
+   "Benefits will be greatest in fast-twitch muscles most vulnerable to denervation."
+  ],
+  "experiment": "Follow older adults longitudinally with motor-unit number estimation, electromyography, MRI muscle quality, strength testing, and biopsy endplate imaging where ethically justified. In aged animals, randomise junction-stabilising interventions against vehicle and exercise, using blinded synaptic morphology, axon counts, fibre area, and force. Advance to human trials only with a measurable target-engagement biomarker and safety margin. Use blinded outcome assessment, independent data monitoring, prespecified subgroup analyses, and public reporting of protocol deviations, harms, missing data, and null results.",
+  "endpoints": [
+   "Rate of motor-unit loss and change in compound muscle action potential",
+   "Neuromuscular junction fragmentation and denervated fibre proportion",
+   "Change in strength, power, balance, and fall incidence"
+  ],
+  "falsification": "The hypothesis fails if junction instability does not precede or predict fibre atrophy and weakness, or if preserving endplate structure does not preserve motor units and function in controlled models.",
+  "risks": "Manipulating synaptic signalling could cause weakness, cramps, autonomic effects, or maladaptive sprouting. Invasive biopsies and electrical testing burden participants. Biomarkers must be validated before exposing healthy older adults to preventive drugs aimed at a mechanism that may be compensatory. Transparent governance and long-term follow-up are therefore required.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Jang YC and Van Remmen H, 2011, Experimental Gerontology, Age-associated alterations of the neuromuscular junction",
+   "Tintignac LA et al., 2015, Pharmacological Reviews, Mechanisms regulating neuromuscular junction development and function and causes of muscle wasting",
+   "Hepple RT and Rice CL, 2016, Journal of Physiology, Innervation and neuromuscular control in ageing skeletal muscle"
+  ]
+ },
+ {
+  "id": 147,
+  "slug": "osteocyte-senescence-bone-loss",
+  "title": "Senescent Osteocytes Drive Age-Related Bone Loss",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "Senescent osteocytes and bone-marrow cells increase RANKL, inflammatory signalling, and osteoclast activity while impairing osteoblast formation; selectively reducing this burden will preserve bone microarchitecture and strength in ageing.",
+  "mechanism": "Osteocytes embedded in mineralised matrix sense mechanical load and coordinate remodelling through sclerostin, RANKL, and osteoprotegerin. DNA damage and metabolic stress can push osteocytes and marrow progenitors toward senescence, producing SASP factors that recruit osteoclasts, suppress formation, and alter marrow fat. Because osteocytes are long-lived and difficult to replace, their dysfunction could lock aged bone into net resorption. This mechanism predicts measurable tissue-level changes before clinical outcomes begin to diverge.",
+  "evidence": "In aged mice, senescent-cell clearance or senolytic treatment prevented bone loss and improved microarchitecture, with changes in osteoclast and osteoblast measures. Human bone and marrow studies show senescence markers increase with age and associate with osteoporosis-related phenotypes. Established human therapies targeting RANKL prove resorption pathways are causal for fracture risk, but they do not prove senescence is the initiating driver. Effect sizes, replication status, endpoint validity, and species context must be weighed carefully before any translational inference is drawn from these findings.",
+  "counterevidence": "Senescence markers in human bone are difficult to measure and may reflect damage rather than cause loss. Osteocytes are essential mechanosensors; killing them could weaken bone quality even if density rises. Mouse cortical and trabecular remodelling differs from humans, and senolytics have systemic toxicities. Oestrogen loss, kidney disease, glucocorticoids, inactivity, and nutrition may dominate many clinical cases.",
+  "predictions": [
+   "Senescent osteocyte burden will correlate with RANKL expression, cortical porosity, and fracture risk.",
+   "Clearance will improve bone formation and microarchitecture, not density alone.",
+   "Benefit will be larger in aged bone with high SASP burden than in low-burden bone."
+  ],
+  "experiment": "Use aged mice with osteocyte-specific senescence reporters and inducible clearance, comparing timed senolysis, RANKL blockade, exercise loading, and combinations. Measure micro-CT architecture, dynamic histomorphometry, mechanical strength, marrow composition, and off-target tissue injury. In humans, first validate biopsy or circulating signatures against imaging and incident fractures before any interventional trial. Preregister hypotheses, primary outcomes, subgroup analyses, stopping rules, and data-sharing plans; report all adverse events, protocol deviations, missing data, and negative results without selective emphasis.",
+  "endpoints": [
+   "Trabecular and cortical microarchitecture by high-resolution imaging",
+   "Bone formation and resorption rates by histomorphometry and biomarkers",
+   "Mechanical strength in animals and incident fracture in human cohorts"
+  ],
+  "falsification": "The hypothesis is falsified if senescent osteocyte burden does not predict remodelling imbalance, or if verified clearance fails to improve architecture and strength or worsens bone quality despite lower SASP.",
+  "risks": "Removing osteocytes may impair mechanosensation and targeted repair, while systemic senolytics can injure marrow, liver, kidney, or healing tissues. Density gains without quality improvement could mislead. Translation needs cell-selective delivery, fracture endpoints, and long-term surveillance for cancer and impaired healing.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Farr JN et al., 2017, Nature Medicine, Targeting cellular senescence prevents age-related bone loss in mice",
+   "Almeida M, 2017, Endocrine Reviews, Aging mechanisms in bone",
+   "Khosla S et al., 2020, Journal of Bone and Mineral Research, Cellular senescence and senolytics: can they be used to treat skeletal aging?"
+  ]
+ },
+ {
+  "id": 148,
+  "slug": "sclerostin-wnt-bone-formation-tradeoff",
+  "title": "Sclerostin Inhibition Rebuilds Bone but Tests Cardiovascular Limits",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "Inhibiting sclerostin will activate Wnt signalling, increase bone formation, and reduce fractures in high-risk older adults, but net benefit will depend on cardiovascular risk, treatment duration, and sequential antiresorptive therapy.",
+  "mechanism": "Osteocytes secrete sclerostin, which binds LRP5/6 and restrains canonical Wnt signalling in osteoblast lineage cells. Ageing, unloading, and oestrogen deficiency can shift remodelling toward resorption. Antibody-mediated sclerostin inhibition releases bone formation and secondarily reduces resorption, rapidly increasing density and trabecular connectivity. Wnt pathways also operate in vasculature and other tissues, creating a plausible benefit-risk trade-off requiring surveillance. That sequence makes early biomarker change a necessary, though not sufficient, sign of benefit.",
+  "evidence": "Human randomised trials provide causal evidence: romosozumab increased bone mineral density and reduced vertebral and clinical fractures compared with placebo or alendronate in postmenopausal women at high risk. Genetic sclerostin deficiency causes high bone mass, confirming pathway potency. However, one active-comparator trial observed more serious cardiovascular events with romosozumab than alendronate, leading to caution and restricted use in some settings. Absolute benefit, replication, endpoint validity, and the distance between model systems and patients determine how much weight this evidence can bear.",
+  "counterevidence": "Fracture trials enrolled selected high-risk women, so benefits may not generalise to healthy ageing or men. Density gains plateau and reverse after discontinuation unless followed by antiresorptive therapy. Cardiovascular signal causality remains debated because comparator effects and baseline risk may contribute. Long-term Wnt activation raises theoretical concerns about osteoarthritis, vascular calcification, and malignancy that short trials cannot exclude.",
+  "predictions": [
+   "Early formation-marker rises will predict density and microarchitecture gains.",
+   "Sequential antiresorptive therapy will preserve fracture benefit after sclerostin inhibition stops.",
+   "Absolute net benefit will be greatest at high fracture risk and lowest cardiovascular risk."
+  ],
+  "experiment": "Analyse pooled trial data by baseline fracture and cardiovascular risk, then conduct a pragmatic randomised study of sclerostin inhibition followed by antiresorptive therapy versus standard care in carefully stratified high-risk patients. Prespecify fractures, major cardiovascular events, mortality, function, and quality of life. Include imaging substudies and long-term registry follow-up for rare harms. Prespecify the analysis plan, multiplicity control, interim stopping rules, and replication cohort; publish protocols, adverse events, missing-data handling, and negative findings in full.",
+  "endpoints": [
+   "Incident vertebral, hip, and nonvertebral fractures",
+   "Major adverse cardiovascular events and all-cause mortality",
+   "Bone density, microarchitecture, mobility, and quality of life"
+  ],
+  "falsification": "The hypothesis fails if fracture reduction disappears in broader high-risk populations, if gains are not maintained sequentially, or if cardiovascular and other harms offset skeletal benefit in prespecified risk strata.",
+  "risks": "Potential cardiovascular events, hypocalcaemia, osteonecrosis of the jaw, atypical femoral fracture with follow-on therapy, and unknown long-term Wnt effects require screening and monitoring. This is prescription medicine research, not a longevity recommendation, and eligibility must follow current regulatory guidance. Independent monitoring and complete harm reporting are essential.",
+  "evidence_grade": "A — human causal",
+  "references": [
+   "Cosman F et al., 2016, New England Journal of Medicine, Romosozumab treatment in postmenopausal women with osteoporosis",
+   "Saag KG et al., 2017, New England Journal of Medicine, Romosozumab or alendronate for fracture prevention in women with osteoporosis",
+   "Baron R and Hesse E, 2012, Journal of Bone and Mineral Research, Update on bone anabolics in osteoporosis treatment: rationale, current status, and perspectives"
+  ]
+ },
+ {
+  "id": 149,
+  "slug": "cartilage-senescence-osteoarthritis",
+  "title": "Senescent Chondrocytes Convert Joint Ageing into Osteoarthritis",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "Senescent chondrocytes and synovial cells secrete matrix-degrading SASP factors that drive cartilage loss and pain in osteoarthritis; local clearance or SASP suppression will slow structural progression if delivered before irreversible joint destruction.",
+  "mechanism": "Articular cartilage has low cellularity, limited vascular supply, and slow matrix turnover. Mechanical injury, oxidative stress, and ageing can induce chondrocyte senescence, shifting cells from matrix maintenance to secretion of metalloproteinases, aggrecanases, cytokines, and pro-calcification signals. Neighbouring cells are recruited into dysfunction, subchondral bone remodels, and synovitis amplifies pain. Early local intervention could break this feed-forward loop. The proposed pathway should therefore leave detectable molecular traces before function changes.",
+  "evidence": "Human osteoarthritic cartilage contains more senescence markers than healthier cartilage, and conditioned media from senescent chondrocytes degrades matrix in experimental systems. In mice, local senescent-cell clearance after joint injury reduced osteoarthritis development and created a pro-regenerative environment. Early human senolytic studies have explored safety and symptoms, but structural disease modification and durable pain relief remain unproven. These findings require replication, absolute effect estimates, and hard functional endpoints before they can support clinical or longevity claims.",
+  "counterevidence": "Osteoarthritis is heterogeneous: alignment, obesity, injury, muscle weakness, bone shape, and central pain sensitisation can dominate. Senescence may be a response to damage rather than the main driver, and markers overlap with hypertrophic chondrocyte states. Mouse post-traumatic joints differ from slowly progressive human disease. Intra-articular drugs clear rapidly, and killing chondrocytes in tissue with few cells could impair repair.",
+  "predictions": [
+   "Senescence and SASP signatures will predict cartilage loss on MRI independently of baseline damage.",
+   "Local clearance will reduce matrix-degradation biomarkers before structural benefit appears.",
+   "Treatment will work better in early post-traumatic disease than end-stage osteoarthritis."
+  ],
+  "experiment": "Stratify patients with early knee osteoarthritis by synovial-fluid SASP signature and randomise to intra-articular senescence-targeted therapy or placebo, with standardised exercise and weight management. Use MRI cartilage thickness and composition, radiographic joint-space width, pain and function scores, biomarkers, arthroplasty incidence, and joint safety over at least two years. Blind imaging readers and prespecify subgroup analysis. Use blinded outcome assessment, independent data monitoring, prespecified subgroup analyses, and public reporting of protocol deviations, harms, missing data, and null results.",
+  "endpoints": [
+   "Change in MRI cartilage thickness and composition",
+   "Pain, function, and analgesic use",
+   "Matrix-degradation biomarkers and serious joint adverse events"
+  ],
+  "falsification": "The hypothesis is falsified if SASP signatures do not predict progression, or if verified local senescent-cell reduction does not slow cartilage loss or improve symptoms beyond placebo and standard care.",
+  "risks": "Intra-articular infection, inflammation, chondrocyte loss, impaired healing, and systemic exposure are concerns. Pain relief without structural benefit could encourage joint overloading. Trials must avoid delaying effective exercise, weight, analgesic, or surgical care and must report arthroplasty outcomes. Transparent governance and long-term follow-up are therefore required.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Jeon OH et al., 2017, Nature Medicine, Local clearance of senescent cells attenuates the development of post-traumatic osteoarthritis and creates a pro-regenerative environment",
+   "Loeser RF et al., 2016, Arthritis & Rheumatology, Aging and the pathogenesis of osteoarthritis",
+   "McCulloch K et al., 2017, Aging Cell, Cellular senescence in osteoarthritis"
+  ]
+ },
+ {
+  "id": 150,
+  "slug": "collagen-crosslinks-tendon-stiffness",
+  "title": "Advanced Glycation Crosslinks Stiffen Tendons and Impair Elastic Recoil",
+  "domain": "Musculoskeletal & Bone",
+  "hypothesis": "Non-enzymatic glycation crosslinks accumulate in long-lived tendon collagen, increasing stiffness and reducing fatigue resistance; preventing or breaking these crosslinks will restore tendon mechanics and lower injury risk without weakening tensile strength.",
+  "mechanism": "Tendon collagen turns over slowly, allowing glucose-derived advanced glycation end-products such as pentosidine and glucosepane to accumulate. These crosslinks restrict fibril sliding, alter hydration and cell-matrix signalling, and make tissue stiffer but potentially more brittle. Enzymatic crosslinks are necessary for strength, so therapy must distinguish pathological glycation from normal maturation. Mechanical loading may stimulate new collagen that dilutes damaged matrix.",
+  "evidence": "Human tendon and skin studies associate ageing and diabetes with glycation markers, altered stiffness, and impaired healing. Animal and ex vivo experiments show glycation changes collagen mechanics and cell behaviour, while crosslink breakers can modify tissue properties in some models. Exercise training improves tendon stiffness and function in older humans, but whether benefit comes from crosslink removal, new collagen, or neuromuscular adaptation is unresolved. Effect sizes, replication status, endpoint validity, and species context must be weighed carefully before any translational inference is drawn from these findings.",
+  "counterevidence": "Stiffness is not inherently harmful: tendons must transmit force and store elastic energy, and training-induced stiffness can improve performance. Glycation markers correlate with age, diabetes, kidney function, and inflammation, confounding causality. Some crosslink breakers failed clinically or lacked tissue specificity. Human tendon sampling is invasive, and imaging stiffness measures are sensitive to load, temperature, and measurement technique.",
+  "predictions": [
+   "Glucosepane burden will predict tendon fatigue damage independently of chronological age.",
+   "Selective crosslink reduction will restore fibril sliding while preserving ultimate tensile strength.",
+   "Loading programmes will improve mechanics most when new collagen synthesis is measurable."
+  ],
+  "experiment": "Combine human cohorts using ultrasound elastography, MRI, strength testing, diabetes status, and circulating or skin glycation markers with ex vivo tendon mechanics. In aged animals, randomise selective crosslink prevention or breaking, exercise loading, both, or control; measure collagen chemistry, fibril mechanics, fatigue life, healing, and whole-limb function blinded to treatment. Preregister hypotheses, primary outcomes, subgroup analyses, stopping rules, and data-sharing plans; report all adverse events, protocol deviations, missing data, and negative results without selective emphasis.",
+  "endpoints": [
+   "Tendon stiffness, hysteresis, and elastic energy return",
+   "Collagen glycation crosslink concentration and fibril sliding",
+   "Fatigue resistance, injury incidence, and healing strength"
+  ],
+  "falsification": "The hypothesis fails if glycation burden does not predict mechanical impairment after adjustment, or if reducing crosslinks does not improve fatigue resistance and function, or weakens tendon tensile strength.",
+  "risks": "Breaking structural crosslinks could weaken tendon, bone, skin, or blood vessels and increase rupture or aneurysm risk. Glycation inhibitors may affect normal protein chemistry. Translation requires tissue-targeted agents, mechanical safety margins, and injury outcomes rather than stiffness changes alone. Independent oversight and transparent reporting are therefore essential.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Avery NC and Bailey AJ, 2006, Mechanisms of Ageing and Development, The effects of the Maillard reaction on the physical properties and cell interactions of collagen",
+   "Gautieri A et al., 2017, Matrix Biology, Advanced glycation end-products: mechanics of aged collagen from molecule to tissue",
+   "Svensson RB et al., 2013, Journal of Biomechanics, Effect of maturation and advanced glycation endproducts on tensile properties of collagen fibrils from rat tail and Achilles tendons"
+  ]
+ },
+ {
+  "id": 151,
+  "slug": "senescence-cancer-suppression-sasp-promotion",
+  "title": "Senescence Suppresses Early Cancer but Its Secretions Can Promote Later Cancer",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Cellular senescence is initially tumour-suppressive by arresting damaged cells, but chronic SASP from persistent senescent cells promotes inflammation, angiogenesis, immune evasion, and growth of neighbouring premalignant cells; timing determines net cancer effect.",
+  "mechanism": "Oncogene activation, telomere shortening, and DNA damage trigger p53-p21 and p16-Rb pathways that halt proliferation. Immune surveillance should clear many senescent cells. If clearance fails, SASP cytokines, proteases, growth factors, and extracellular vesicles remodel tissue, stimulate epithelial proliferation, suppress anti-tumour immunity, and support invasion. The same programme can therefore protect in youth and become pathogenic when senescent cells persist. That sequence makes early biomarker change a necessary, though not sufficient, sign of benefit.",
+  "evidence": "Mouse models show senescence induction can cause tumour regression in liver cancer and immune-mediated clearance of premalignant hepatocytes. Conversely, senescent stromal cells promote tumour growth in several animal and cell systems through SASP factors. Human premalignant lesions often express senescence markers, while cancer incidence rises as senescent burden and immune dysfunction increase with age, supporting a context-dependent trade-off. Absolute benefit, replication, endpoint validity, and the distance between model systems and patients determine how much weight this evidence can bear.",
+  "counterevidence": "Human causal evidence for senolysis preventing cancer is absent. Senescence markers also appear in benign, arrested, or therapy-damaged cells, and some cancers exploit senescence-like dormancy to survive treatment. Removing senescent cells might release growth restraint or impair wound healing and immune recruitment. Effects vary by tissue, oncogene, immune state, and whether senescence is acute or chronic.",
+  "predictions": [
+   "Acute senescence with immune clearance will reduce premalignant clone expansion.",
+   "Persistent SASP-high senescent stroma will increase neighbouring tumour growth and invasion.",
+   "Senolysis will help only in tissues where senescent cells persist and SASP is high."
+  ],
+  "experiment": "Use genetically tractable mouse cancer models with inducible senescence, senescent-cell ablation at early and late stages, SASP blockade, and immune-cell depletion controls. Track clone fate by lineage tracing, tumour incidence, metastasis, immune infiltration, and tissue repair. Complement with human premalignant-lesion cohorts measuring senescence, SASP, immune clearance, and progression over time. Prespecify the analysis plan, multiplicity control, interim stopping rules, and replication cohort; publish protocols, adverse events, missing-data handling, and negative findings in full.",
+  "endpoints": [
+   "Premalignant clone expansion and tumour incidence",
+   "SASP burden, immune infiltration, and metastatic rate",
+   "Tissue repair and treatment-related toxicity"
+  ],
+  "falsification": "The hypothesis fails if timing and persistence do not change cancer outcomes, or if chronic SASP-high senescence consistently suppresses neighbouring tumour growth across tissues and immune contexts.",
+  "risks": "Senolytic or SASP-blocking strategies could impair tumour suppression, wound healing, or response to cancer therapy. Biomarker errors may treat benign senescence as dangerous. Any preventive use in healthy people would require exceptional safety evidence and cancer endpoints, not surrogate inflammation markers.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Campisi J, 2013, Annual Review of Physiology, Aging, cellular senescence, and cancer",
+   "Xue W et al., 2007, Nature, Senescence and tumour clearance is triggered by p53 restoration in murine liver carcinomas",
+   "Kang TW et al., 2011, Nature, Senescence surveillance of pre-malignant hepatocytes limits liver cancer development"
+  ]
+ },
+ {
+  "id": 152,
+  "slug": "clonal-haematopoiesis-inflammation-cancer",
+  "title": "Clonal Haematopoiesis Links Ageing Blood to Cancer and Cardiovascular Disease",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Age-related clonal haematopoiesis from mutations in genes such as DNMT3A, TET2, and ASXL1 expands inflammatory blood-cell clones that increase leukaemia and cardiovascular risk; suppressing clone-specific inflammation will reduce events without impairing normal haematopoiesis.",
+  "mechanism": "Haematopoietic stem cells accumulate mutations over decades. Some confer self-renewal or survival advantage, allowing one clone to supply a growing fraction of blood cells. Mutant macrophages may produce excess interleukin-1 beta, interleukin-6, and chemokines, accelerating atherosclerosis and tissue inflammation. Additional mutations can transform the clone toward myelodysplasia or acute leukaemia, linking stem-cell ageing, cancer, and vascular disease. The proposed pathway should therefore leave detectable molecular traces before function changes.",
+  "evidence": "Large human sequencing cohorts show clonal haematopoiesis becomes common with age and associates with haematologic cancer, coronary disease, stroke, and mortality. Mouse TET2-deficient haematopoietic cells causally accelerate atherosclerosis through inflammasome signalling, and interleukin-1 beta blockade reduces cardiovascular events in selected human trial populations. Clone size, mutation type, and co-mutations strongly modify absolute risk. These findings require replication, absolute effect estimates, and hard functional endpoints before they can support clinical or longevity claims.",
+  "counterevidence": "Most people with clonal haematopoiesis never develop leukaemia, and cardiovascular associations may partly reflect shared ageing, smoking, or prior cytotoxic therapy. Anti-inflammatory trial participants were not selected for clonal haematopoiesis, so clone-specific benefit is unproven. Suppressing mutant clones could damage normal blood production or select more dangerous subclones. Screening may cause anxiety without proven preventive action.",
+  "predictions": [
+   "Larger TET2 or ASXL1 clones will show higher inflammatory markers and cardiovascular event rates than small DNMT3A clones.",
+   "Inflammasome or interleukin-6 pathway blockade will benefit high-risk clone carriers more than non-carriers.",
+   "Clone growth rate will predict haematologic progression better than a single variant-allele fraction."
+  ],
+  "experiment": "Follow sequenced older adults longitudinally with repeat clone measurements, inflammatory biomarkers, imaging, and adjudicated cancer and cardiovascular outcomes. Then randomise high-risk carriers to targeted anti-inflammatory therapy or placebo, stratified by gene and clone size, while monitoring blood counts, infection, clone evolution, and events. Prespecify whether clone suppression or inflammation reduction is the intended mechanism. Use blinded outcome assessment, independent data monitoring, prespecified subgroup analyses, and public reporting of protocol deviations, harms, missing data, and null results.",
+  "endpoints": [
+   "Major cardiovascular events and haematologic malignancy incidence",
+   "Clone size, growth rate, and acquisition of additional mutations",
+   "Inflammatory biomarkers, blood counts, and serious infection"
+  ],
+  "falsification": "The hypothesis is falsified if clone-specific inflammation does not mediate excess risk, or if targeted blockade fails to reduce events in high-risk carriers despite biomarker suppression, or causes unacceptable haematologic harm.",
+  "risks": "Genetic screening can produce incidental findings, discrimination concerns, and overtreatment of low-risk clones. Anti-inflammatory drugs increase infection risk, and clone-directed therapy may injure normal stem cells. Translation requires absolute-risk thresholds, counselling, privacy protection, and proven preventive benefit. Transparent governance and long-term follow-up are therefore required.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Jaiswal S et al., 2014, New England Journal of Medicine, Age-related clonal hematopoiesis associated with adverse outcomes",
+   "Fuster JJ et al., 2017, Science, Clonal hematopoiesis associated with TET2 deficiency accelerates atherosclerosis development in mice",
+   "Bick AG et al., 2020, Nature, Inherited causes of clonal haematopoiesis in 97,691 whole genomes"
+  ]
+ },
+ {
+  "id": 153,
+  "slug": "telomere-length-cancer-longevity-tradeoff",
+  "title": "Telomere Length Creates a Longevity–Cancer Trade-off",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Short telomeres limit stem-cell renewal and increase degenerative disease, whereas genetically longer telomeres preserve proliferative capacity but raise risk of several cancers; optimal telomere maintenance is tissue- and context-specific, not maximal length.",
+  "mechanism": "Telomeres cap chromosome ends and shorten with cell division and oxidative damage. Critically short telomeres trigger senescence or apoptosis, protecting against cancer but exhausting stem-cell pools in blood, lung, skin, and gut. Telomerase reactivation can restore proliferative capacity, yet also permits immortalisation of premalignant cells. Inherited telomere length therefore shifts the balance between tissue failure and malignant growth. This mechanism predicts measurable tissue-level changes before clinical outcomes begin to diverge.",
+  "evidence": "Human telomere-biology disorders cause bone-marrow failure, pulmonary fibrosis, liver disease, and premature ageing features, proving causal importance. Mendelian-randomisation and cohort studies link genetically longer telomeres with higher risk of several cancers, while shorter telomeres associate with cardiovascular and degenerative outcomes. Cell and animal experiments show telomerase can restore tissue function but also cooperate with oncogenes. Effect sizes, replication status, endpoint validity, and species context must be weighed carefully before any translational inference is drawn from these findings.",
+  "counterevidence": "Leukocyte telomere length is an imperfect proxy for stem-cell telomeres in solid tissues and is affected by cell composition and assay error. Associations with mortality are modest and may reflect inflammation or smoking. Some cancers arise in telomere-shortening syndromes through genomic instability, complicating a simple trade-off. No human trial shows telomere lengthening extends healthy lifespan safely.",
+  "predictions": [
+   "Genetically longer telomeres will increase incidence of proliferative cancers but reduce some degenerative outcomes.",
+   "Tissue-specific shortest telomeres will predict organ dysfunction better than mean leukocyte length.",
+   "Transient telomerase activation will help only where telomere dysfunction is documented and cancer surveillance is intense."
+  ],
+  "experiment": "Combine human genetic analyses, tissue-specific telomere measurements, and longitudinal organ-function phenotyping to map benefit and harm by tissue. In animals, test transient, targeted telomerase activation in telomere-dysfunctional versus normal ageing, with cancer-prone and cancer-resistant backgrounds. Require lineage tracing, genomic-instability assays, tumour surveillance, and functional endpoints before considering human translation. Preregister hypotheses, primary outcomes, subgroup analyses, stopping rules, and data-sharing plans; report all adverse events, protocol deviations, missing data, and negative results without selective emphasis.",
+  "endpoints": [
+   "Incident cancer by type and tissue-specific degenerative disease",
+   "Shortest-telomere burden and telomere-dysfunction foci",
+   "Stem-cell function, organ performance, and genomic instability"
+  ],
+  "falsification": "The hypothesis fails if telomere length shows no opposing causal effects on degeneration and cancer across genetic and experimental systems, or if lengthening improves function without increasing malignant transformation in susceptible models.",
+  "risks": "Telomerase activation could immortalise premalignant clones and accelerate cancer, especially with long latency. Testing may misclassify risk and provoke unproven interventions. Any translation needs tissue targeting, transient exposure, cancer exclusion, and decades-long follow-up rather than short biomarker trials. Independent oversight and transparent reporting are therefore essential.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Blackburn EH et al., 2015, Nature, Human telomere biology: a contributory and interactive factor in aging, disease risks, and protection",
+   "Haycock PC et al., 2017, JAMA Oncology, Association between telomere length and risk of cancer and non-neoplastic diseases: a Mendelian randomization study",
+   "Armanios M and Blackburn EH, 2012, Nature Reviews Genetics, The telomere syndromes"
+  ]
+ },
+ {
+  "id": 154,
+  "slug": "enhanced-p53-dna-damage-response-tradeoff",
+  "title": "Enhancing p53 Protects Against Cancer but May Exhaust Stem Cells",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Moderately enhanced p53 activity will improve DNA-damage surveillance and reduce cancer, but excessive or chronic activation will deplete stem cells and accelerate tissue ageing; benefit requires damage-responsive, tissue-specific tuning.",
+  "mechanism": "p53 integrates DNA damage, oncogene stress, and metabolic signals to induce cell-cycle arrest, repair, senescence, apoptosis, and metabolic adaptation. Stronger surveillance removes dangerous clones early, preserving genome integrity. Yet stem and progenitor cells exposed to chronic p53 signalling may senesce or die, reducing regeneration in blood, gut, skin, and gonads. The optimal set point balances cancer prevention against tissue renewal.",
+  "evidence": "p53-deficient mice develop early tumours, proving tumour-suppressive necessity. Some engineered mice with extra regulated p53 copies show cancer resistance without obvious premature ageing, whereas constitutively active p53 mutants display early ageing phenotypes and stem-cell depletion. Human TP53 germline mutations cause Li-Fraumeni cancer predisposition, but no human intervention safely enhances p53 for longevity. Absolute benefit, replication, endpoint validity, and the distance between model systems and patients determine how much weight this evidence can bear.",
+  "counterevidence": "Mouse p53 regulation, lifespan, tumour spectrum, and stem-cell turnover differ from humans. Extra-copy models retain normal regulation, so they do not support chronic pharmacologic activation. p53 responses vary by tissue and damage type, and senescence induced by p53 can create SASP-mediated harm. Cancer prevention could be offset by infection, infertility, marrow failure, or impaired wound healing.",
+  "predictions": [
+   "Damage-inducible p53 enhancement will reduce tumours with less stem-cell loss than constitutive activation.",
+   "High-turnover tissues will show ageing costs earlier than low-turnover tissues.",
+   "Benefit will be greatest in high DNA-damage or cancer-risk contexts, not healthy low-risk ageing."
+  ],
+  "experiment": "Compare inducible, tissue-specific p53 enhancement at several doses in mice, including cancer-prone and normal backgrounds, with longitudinal stem-cell lineage tracing. Measure tumour incidence, DNA-damage foci, senescence, blood and gut regeneration, fertility, wound healing, frailty, and lifespan. Require a therapeutic window and reversible control before any translational discussion. Prespecify the analysis plan, multiplicity control, interim stopping rules, and replication cohort; publish protocols, adverse events, missing-data handling, and negative findings in full.",
+  "endpoints": [
+   "Tumour incidence, spectrum, and cancer-free survival",
+   "Stem-cell number, clonal diversity, and regenerative capacity",
+   "Frailty, tissue function, fertility, and overall lifespan"
+  ],
+  "falsification": "The hypothesis is falsified if enhanced p53 does not reduce cancer, or if every cancer-protective dose causes equivalent stem-cell depletion and tissue ageing, leaving no usable therapeutic window.",
+  "risks": "p53 activation can cause cytopenias, gastrointestinal injury, infertility, senescence, and impaired regeneration. Germline or irreversible enhancement would raise profound ethical and intergenerational concerns. Research should remain preclinical unless reversible, targeted control and long-term safety are demonstrated. Independent monitoring and complete harm reporting are essential.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Donehower LA et al., 1992, Nature, Mice deficient for p53 are developmentally normal but susceptible to spontaneous tumours",
+   "Tyner SD et al., 2002, Nature, p53 mutant mice that display early ageing-associated phenotypes",
+   "Garcia-Cao I et al., 2002, EMBO Journal, 'Super p53' mice exhibit enhanced DNA damage response, are tumor resistant and age normally"
+  ]
+ },
+ {
+  "id": 155,
+  "slug": "nephron-loss-kidney-senescence-fibrosis",
+  "title": "Nephron Loss and Tubular Senescence Drive Kidney Ageing",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Ageing kidneys lose nephrons and accumulate senescent tubular cells that promote fibrosis and inflammation; preserving nephron endowment and reducing maladaptive senescence will slow glomerular filtration decline and cardiovascular risk.",
+  "mechanism": "Humans are born with a finite nephron number that varies widely. Remaining glomeruli hyperfilter after nephron loss, increasing mechanical and metabolic stress. Injured tubular cells may enter senescence, secreting profibrotic and inflammatory factors that recruit macrophages, activate fibroblasts, and impair repair. Vascular rarefaction, mitochondrial dysfunction, and hypertension amplify the cycle, reducing filtration reserve and disturbing mineral, acid-base, and erythropoietin homeostasis.",
+  "evidence": "Human autopsy and biopsy studies show nephron number and glomerular filtration decline with age, with wide individual variation. Senescence markers increase in aged and diseased kidneys and associate with fibrosis and worse outcomes. Animal studies show senescent-cell clearance or pathway modulation can reduce kidney injury and fibrosis in some models, but human trials proving slower kidney ageing are lacking. These findings require replication, absolute effect estimates, and hard functional endpoints before they can support clinical or longevity claims.",
+  "counterevidence": "Estimated glomerular filtration rate equations confound muscle mass, diet, and creatinine generation, especially in sarcopenia. Senescence may limit proliferation of damaged tubular cells and aid repair after acute injury. Diabetes, hypertension, obesity, medications, and cardiovascular disease drive much kidney decline, so senescence may be secondary. Clearing cells in an organ with limited regeneration could worsen tubular loss.",
+  "predictions": [
+   "Lower nephron endowment will predict faster filtration decline after adjustment for blood pressure and diabetes.",
+   "Tubular senescence signatures will predict fibrosis progression and albuminuria.",
+   "Senescence-targeted treatment will help most after acute injury has resolved, not during early repair."
+  ],
+  "experiment": "Follow adults with measured glomerular filtration rate, cystatin C, albuminuria, imaging kidney volume, blood-pressure phenotyping, and urinary senescence biomarkers. In aged animals, test timed senescent-cell clearance after injury versus during repair, measuring nephron number, fibrosis, tubular regeneration, filtration, and survival. Human intervention requires a validated target-engagement biomarker and kidney-specific safety data. Use blinded outcome assessment, independent data monitoring, prespecified subgroup analyses, and public reporting of protocol deviations, harms, missing data, and null results.",
+  "endpoints": [
+   "Slope of measured glomerular filtration rate and albuminuria change",
+   "Interstitial fibrosis, tubular atrophy, and senescence burden",
+   "Cardiovascular events, kidney failure, and adverse drug effects"
+  ],
+  "falsification": "The hypothesis fails if nephron endowment and senescence signatures do not predict decline independently, or if verified senescence reduction does not preserve filtration and structure or worsens repair.",
+  "risks": "Senolytics may impair tubular regeneration, wound healing, or immune surveillance and accumulate in kidney impairment. Biomarker-led treatment could medicalise normal ageing. Trials must separate age-related decline from treatable kidney disease and monitor electrolytes, blood pressure, and drug interactions. Transparent governance and long-term follow-up are therefore required.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Denic A et al., 2017, Kidney International, The substantial loss of nephrons in healthy human kidneys with aging",
+   "Sturmlechner I et al., 2017, Nature Reviews Nephrology, Cellular senescence in renal ageing and disease",
+   "Melk A et al., 2004, Journal of the American Society of Nephrology, Telomere shortening in kidneys with age"
+  ]
+ },
+ {
+  "id": 156,
+  "slug": "liver-polyploidy-regeneration-ageing",
+  "title": "Hepatocyte Polyploidy Preserves Liver Function but Limits Regeneration",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Age-related hepatocyte polyploidy and senescence help maintain metabolic function and suppress cancer, yet reduce regenerative reserve after injury; restoring controlled proliferation will improve recovery without increasing hepatocellular carcinoma risk.",
+  "mechanism": "Mature hepatocytes often become polyploid through failed cytokinesis, increasing gene dosage and metabolic capacity while limiting division. Oxidative stress, viral injury, alcohol, and metabolic disease add DNA damage and senescence. After partial hepatectomy, remaining hepatocytes must re-enter the cell cycle under growth-factor and metabolic control. Excessive proliferative drive in a damaged, inflamed liver could expand premalignant clones. This mechanism predicts measurable tissue-level changes before clinical outcomes begin to diverge.",
+  "evidence": "Animal studies show liver regeneration depends on hepatocyte proliferation, cytokine priming, and growth factors, and ageing or chronic injury impairs the response. Human liver has remarkable regenerative capacity after resection, but older age, steatosis, fibrosis, and cirrhosis worsen outcomes. Senescence surveillance in mouse liver limits cancer, while persistent senescent cells contribute to fibrosis and impaired repair. Effect sizes, replication status, endpoint validity, and species context must be weighed carefully before any translational inference is drawn from these findings.",
+  "counterevidence": "Polyploidy can be adaptive and may protect against cancer by buffering tumour-suppressor loss; reducing it could be harmful. Human regenerative failure usually reflects fibrosis, portal hypertension, malnutrition, or ongoing injury rather than hepatocyte age alone. Mouse partial-hepatectomy models do not reproduce decades of metabolic and viral disease. Pro-regenerative signals may also promote dysplasia in cirrhotic tissue.",
+  "predictions": [
+   "Higher senescence and abnormal polyploidy signatures will predict slower liver-volume recovery after resection.",
+   "Transient proliferative support will improve regeneration only in livers without advanced fibrosis or dysplasia.",
+   "Persistent SASP will correlate with fibrosis progression and hepatocellular carcinoma risk."
+  ],
+  "experiment": "Study patients undergoing liver resection with preoperative imaging, liver-function tests, biopsy ploidy and senescence signatures, and serial volumetric recovery. In aged and fibrotic animal models, test transient regeneration pathways with lineage tracing and long-term tumour surveillance. Separate adaptive polyploidy from senescence and prespecify cancer, liver failure, and mortality endpoints. Preregister hypotheses, primary outcomes, subgroup analyses, stopping rules, and data-sharing plans; report all adverse events, protocol deviations, missing data, and negative results without selective emphasis.",
+  "endpoints": [
+   "Rate of liver-volume and functional recovery after resection",
+   "Hepatocyte proliferation, ploidy, senescence, and fibrosis measures",
+   "Postoperative liver failure, hepatocellular carcinoma, and survival"
+  ],
+  "falsification": "The hypothesis is falsified if ploidy and senescence signatures do not predict regeneration, or if enhancing proliferation fails to improve recovery or increases dysplasia and cancer in susceptible livers.",
+  "risks": "Pro-regenerative therapy could accelerate occult cancer, worsen portal hypertension, or disrupt metabolic homeostasis. Liver biopsy carries bleeding risk, especially in cirrhosis. Translation must exclude high-risk lesions, use transient targeted exposure, and include long-term cancer surveillance. Independent oversight and transparent reporting are therefore essential.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Michalopoulos GK and DeFrances MC, 1997, Science, Liver regeneration",
+   "Fausto N et al., 2006, Hepatology, Liver regeneration",
+   "Gentric G et al., 2015, Hepatology, Oxidative stress promotes pathologic polyploidization in nonalcoholic fatty liver disease"
+  ]
+ },
+ {
+  "id": 157,
+  "slug": "alveolar-stem-cell-ageing-lung-fibrosis",
+  "title": "Alveolar Stem-Cell Ageing Converts Lung Injury into Fibrosis",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Ageing alveolar type 2 cells lose self-renewal and differentiation capacity while acquiring senescence and profibrotic signalling; restoring their regenerative function will improve gas-exchange repair and slow pulmonary fibrosis.",
+  "mechanism": "Alveolar type 2 cells produce surfactant and regenerate alveolar type 1 cells after injury. Telomere shortening, mitochondrial dysfunction, endoplasmic-reticulum stress, and repeated inhaled exposures can drive senescence or aberrant transitional states. Dysfunctional epithelium signals to fibroblasts and macrophages, promoting extracellular-matrix deposition and honeycombing. Once architecture is destroyed, epithelial repair alone cannot restore normal alveoli. That sequence makes early biomarker change a necessary, though not sufficient, sign of benefit.",
+  "evidence": "Human idiopathic pulmonary fibrosis lungs show alveolar epithelial senescence, telomere dysfunction, and aberrant basaloid cells. Genetic telomere disorders predispose to pulmonary fibrosis, supporting causality. Mouse lineage-tracing studies prove alveolar type 2 cells regenerate alveoli, and senescent-cell clearance improves experimental fibrosis in some models. Human antifibrotic drugs slow decline but do not restore lung architecture. Absolute benefit, replication, endpoint validity, and the distance between model systems and patients determine how much weight this evidence can bear.",
+  "counterevidence": "Pulmonary fibrosis is heterogeneous, and epithelial senescence may follow injury rather than initiate every case. Mouse bleomycin injury often resolves and poorly models progressive human disease. Senolytics have not proven clinical benefit in pulmonary fibrosis and may impair epithelial repair or host defence. Smoking, reflux, occupational exposures, autoimmunity, and genetics confound observational associations.",
+  "predictions": [
+   "Alveolar senescence signatures will predict forced vital capacity decline independently of baseline fibrosis extent.",
+   "Restoring type 2 cell differentiation will improve alveolar repair markers before lung-function change.",
+   "Benefit will be greatest in early disease with preserved alveolar architecture."
+  ],
+  "experiment": "Phenotype patients with early pulmonary fibrosis using high-resolution imaging, pulmonary function, telomere genetics, bronchoalveolar biomarkers, and single-cell signatures where justified. In aged animals and human lung organoids, test senescence modulation and differentiation support with lineage tracing, infection challenge, and fibrosis endpoints. Human trials require target engagement and exacerbation monitoring. Prespecify the analysis plan, multiplicity control, interim stopping rules, and replication cohort; publish protocols, adverse events, missing-data handling, and negative findings in full.",
+  "endpoints": [
+   "Rate of forced vital capacity and diffusion-capacity decline",
+   "Alveolar epithelial regeneration and senescence signatures",
+   "Exacerbations, respiratory hospitalisation, transplant, and death"
+  ],
+  "falsification": "The hypothesis fails if epithelial senescence does not predict progression, or if restoring type 2 cell function in valid models does not improve alveolar repair, fibrosis, or gas exchange.",
+  "risks": "Manipulating epithelial senescence could impair infection defence, wound repair, or tumour suppression. Bronchoscopy and biopsy carry risk in fibrotic lungs. Cell or gene delivery to distal alveoli is difficult, and late-stage architectural destruction may make regenerative claims unrealistic. Independent monitoring and complete harm reporting are essential.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Hogan BLM et al., 2014, Cell Stem Cell, Repair and regeneration of the respiratory system: complexity, plasticity, and mechanisms of lung stem cell function",
+   "Schafer MJ et al., 2017, Nature Communications, Cellular senescence mediates fibrotic pulmonary disease",
+   "Rackley CR and Stripp BR, 2012, Annual Review of Physiology, Building and maintaining the epithelium of the lung"
+  ]
+ },
+ {
+  "id": 158,
+  "slug": "dermal-senescence-skin-wound-ageing",
+  "title": "Dermal Senescence Weakens Skin Barrier and Wound Repair",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Senescent dermal fibroblasts and epidermal stem-cell dysfunction reduce collagen organisation, barrier recovery, and wound closure with age; locally suppressing SASP or restoring fibroblast function will improve healing without increasing skin-cancer risk.",
+  "mechanism": "Skin ageing combines intrinsic stem-cell and fibroblast decline with ultraviolet-induced DNA damage. Senescent fibroblasts secrete metalloproteinases and inflammatory cytokines, degrade collagen, alter elastin, and impair keratinocyte migration and angiogenesis. Reduced sebaceous and sweat function, vascular changes, and immune ageing further weaken barrier defence. Acute senescence can aid wound closure, but chronic accumulation may sustain non-healing inflammation. The proposed pathway should therefore leave detectable molecular traces before function changes.",
+  "evidence": "Human skin shows increased senescence markers with age and photoexposure, and senescent fibroblasts impair matrix production in cell systems. Mouse studies show senescent cells appear transiently during wound healing and that their removal can delay closure, while chronic senescence contributes to aged tissue dysfunction. Clinical wound healing worsens with age, diabetes, vascular disease, and frailty, but senescence-specific human therapy remains unproven. These findings require replication, absolute effect estimates, and hard functional endpoints before they can support clinical or longevity claims.",
+  "counterevidence": "Skin appearance is a poor proxy for systemic ageing, and cosmetic endpoints can exaggerate biological significance. Senescence markers overlap with differentiation and stress responses. Diabetes, pressure, venous insufficiency, infection, nutrition, and medications often dominate chronic wounds. Removing senescent cells at the wrong time may delay closure or reduce tumour surveillance in ultraviolet-damaged skin.",
+  "predictions": [
+   "Wound-edge SASP burden will predict delayed closure independently of perfusion and diabetes control.",
+   "SASP suppression after initial closure signalling will improve granulation and collagen organisation.",
+   "Barrier recovery after standardised disruption will correlate with fibroblast senescence burden."
+  ],
+  "experiment": "Measure senescence signatures in human skin and wound-edge tissue linked to healing trajectories, perfusion, glycaemia, and infection. In aged animals, compare timed senolysis, SASP blockade, fibroblast support, and vehicle after standardised wounds, with blinded closure, tensile strength, angiogenesis, infection, and tumour surveillance. Human trials should target chronic wounds with objective closure endpoints. Use blinded outcome assessment, independent data monitoring, prespecified subgroup analyses, and public reporting of protocol deviations, harms, missing data, and null results.",
+  "endpoints": [
+   "Time to complete wound closure and recurrence",
+   "Collagen organisation, tensile strength, and barrier recovery",
+   "Infection, skin-cancer incidence, and local adverse events"
+  ],
+  "falsification": "The hypothesis is falsified if senescence burden does not predict healing after clinical adjustment, or if timed SASP suppression does not improve closure and tissue quality or increases infection and skin tumours.",
+  "risks": "Local or systemic senescence manipulation could impair wound healing, immune defence, or tumour suppression. Cosmetic marketing may exploit weak surrogate outcomes. Trials must prioritise chronic-wound healing, infection, recurrence, and cancer surveillance over appearance scores. Transparent governance and long-term follow-up are therefore required.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Waaijer MEC et al., 2012, Aging Cell, The number of p16INK4a positive cells in human skin reflects biological age",
+   "Ressler S et al., 2006, Aging Cell, p16INK4a is a robust in vivo biomarker of cellular aging in human skin",
+   "Birch J and Gil J, 2020, Genes & Development, Senescence and the SASP: many therapeutic avenues"
+  ]
+ },
+ {
+  "id": 159,
+  "slug": "retinal-pigment-epithelium-ageing-vision",
+  "title": "Retinal Pigment Epithelium Failure Drives Age-Related Vision Loss",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Ageing retinal pigment epithelial cells accumulate lipofuscin, mitochondrial damage, and impaired autophagy, causing photoreceptor degeneration; restoring lysosomal clearance and complement regulation will preserve retinal function in early macular degeneration.",
+  "mechanism": "Retinal pigment epithelial cells phagocytose photoreceptor outer segments daily, recycle visual pigments, maintain the blood-retinal barrier, and regulate complement. With age, incomplete lysosomal digestion produces lipofuscin, oxidative injury rises, Bruch membrane thickens, and drusen accumulate. Complement activation and choroidal vascular changes can then trigger atrophy or neovascularisation. Early rescue of epithelial proteostasis might prevent irreversible photoreceptor loss. This mechanism predicts measurable tissue-level changes before clinical outcomes begin to diverge.",
+  "evidence": "Human genetics strongly implicates complement pathways in age-related macular degeneration, and complement inhibition can slow geographic-atrophy growth in trials, proving part of the pathway causal. Post-mortem and imaging studies show lipofuscin, drusen, mitochondrial abnormalities, and epithelial loss with disease progression. Cell and animal models link impaired autophagy and lysosomal function to retinal degeneration, although functional vision benefit remains difficult. Effect sizes, replication status, endpoint validity, and species context must be weighed carefully before any translational inference is drawn from these findings.",
+  "counterevidence": "Slowing lesion growth does not necessarily preserve reading vision or quality of life, and complement inhibition increases risks such as neovascular conversion and intraocular inflammation. Macular degeneration also involves choroidal circulation, lipid transport, smoking, diet, and photoreceptor biology. Animal retinas lack a human macula, limiting translation. Lipofuscin may be a marker rather than the main toxic driver.",
+  "predictions": [
+   "Lysosomal and autophagy biomarkers will predict geographic-atrophy expansion independently of lesion size.",
+   "Restoring epithelial clearance will preserve photoreceptor structure before visual-acuity change.",
+   "Combined complement and proteostasis targeting will outperform either approach in biomarker-selected early disease."
+  ],
+  "experiment": "Stratify early macular-degeneration patients by imaging phenotype, complement genetics, smoking status, and retinal sensitivity. Randomise to targeted proteostasis or complement strategies versus sham or standard care, with masked optical-coherence tomography, fundus autofluorescence, microperimetry, reading speed, and patient-reported vision. Monitor endophthalmitis, neovascular conversion, and inflammation for several years. Preregister hypotheses, primary outcomes, subgroup analyses, stopping rules, and data-sharing plans; report all adverse events, protocol deviations, missing data, and negative results without selective emphasis.",
+  "endpoints": [
+   "Geographic-atrophy growth and photoreceptor-layer preservation",
+   "Microperimetry retinal sensitivity and reading speed",
+   "Neovascular conversion, intraocular inflammation, and serious ocular events"
+  ],
+  "falsification": "The hypothesis fails if epithelial proteostasis markers do not predict progression, or if restoring clearance does not preserve retinal structure and sensitivity, or if harms outweigh anatomical benefit.",
+  "risks": "Intravitreal therapy risks infection, inflammation, retinal detachment, and treatment burden. Anatomical endpoints can mislead if vision does not improve. Genetic and biomarker stratification must avoid denying standard care or overselling prevention to people at low absolute risk. Independent oversight and transparent reporting are therefore essential.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Bonilha VL, 2008, Progress in Retinal and Eye Research, Age and disease-related structural changes in the retinal pigment epithelium",
+   "Feher J et al., 2006, Investigative Ophthalmology & Visual Science, Mitochondrial alterations of retinal pigment epithelium in age-related macular degeneration",
+   "Kaarniranta K et al., 2020, Progress in Retinal and Eye Research, Autophagy and mammalian target of rapamycin signaling in age-related macular degeneration"
+  ]
+ },
+ {
+  "id": 160,
+  "slug": "beta-cell-ageing-diabetes-reserve",
+  "title": "Beta-Cell Ageing Reduces Metabolic Reserve and Raises Diabetes Risk",
+  "domain": "Cancer & Organ Systems",
+  "hypothesis": "Ageing pancreatic beta cells lose proliferative capacity and accumulate senescence, endoplasmic-reticulum stress, and dedifferentiation, reducing insulin-secretory reserve; restoring beta-cell identity and function will improve glucose control without causing hypoglycaemia or pancreatic growth.",
+  "mechanism": "Beta cells must sense glucose, fold large amounts of insulin, and expand or adapt during insulin resistance. Ageing, glucolipotoxicity, amyloid deposition, inflammation, and oxidative stress impair mitochondria, calcium signalling, and transcription factors such as PDX1 and MAFA. Senescent or dedifferentiated beta cells secrete less insulin and may release SASP factors that harm neighbouring islet cells, narrowing reserve before fasting glucose rises.",
+  "evidence": "Human donor-islet studies show age-related changes in beta-cell proliferation, senescence markers, and function, while type 2 diabetes involves reduced functional beta-cell mass and impaired insulin secretion. Animal models demonstrate beta-cell senescence, dedifferentiation, and recovery potential after metabolic stress. Weight loss and some diabetes therapies improve glycaemia in humans, but direct rejuvenation of aged beta cells remains unproven. Absolute benefit, replication, endpoint validity, and the distance between model systems and patients determine how much weight this evidence can bear.",
+  "counterevidence": "Insulin resistance in muscle, liver, and adipose tissue often precedes beta-cell failure, so beta-cell ageing is not the sole driver. Donor islets are affected by cause of death, obesity, medications, and isolation stress. Increasing proliferation could cause hypoglycaemia, islet hyperplasia, or tumour risk. Glucose lowering by existing drugs does not prove restored beta-cell youth or long-term disease modification.",
+  "predictions": [
+   "Senescence and dedifferentiation signatures in islets will predict impaired glucose-stimulated insulin secretion.",
+   "Reducing metabolic stress will restore beta-cell identity markers before measurable mass changes.",
+   "Interventions improving beta-cell function will raise disposition index without increasing hypoglycaemia."
+  ],
+  "experiment": "Combine human donor-islet single-cell profiling with longitudinal clinical studies using mixed-meal tests, clamp measures, imaging where feasible, and continuous glucose monitoring. In aged animals, test senescence modulation and identity-restoration pathways with lineage tracing, islet transplantation controls, hypoglycaemia monitoring, and pancreatic tumour surveillance. Human trials require durable glycaemic and safety endpoints. Prespecify the analysis plan, multiplicity control, interim stopping rules, and replication cohort; publish protocols, adverse events, missing-data handling, and negative findings in full.",
+  "endpoints": [
+   "Glucose-stimulated insulin secretion and disposition index",
+   "HbA1c, continuous-glucose time in range, and hypoglycaemia",
+   "Beta-cell identity, senescence signatures, and pancreatic adverse events"
+  ],
+  "falsification": "The hypothesis is falsified if beta-cell senescence signatures do not predict secretory failure, or if restoring identity markers does not improve insulin secretion and glucose control safely in controlled models and trials.",
+  "risks": "Stimulating beta-cell growth or insulin secretion can cause hypoglycaemia, weight gain, pancreatitis, or neoplasia. Biomarkers from blood may not reflect islet biology. Research must not replace proven diabetes prevention and treatment, and long-term pancreatic safety surveillance is essential. Independent monitoring and complete harm reporting are essential.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Maedler K et al., 2006, Diabetes, Glucose-induced beta cell production of IL-1beta contributes to glucotoxicity in human pancreatic islets",
+   "Rankin MM and Kushner JA, 2009, Cell Metabolism, Adaptive beta-cell proliferation is severely restricted with advanced age",
+   "Butler AE et al., 2003, Diabetes, Beta-cell deficit and increased beta-cell apoptosis in humans with type 2 diabetes"
+  ]
+ }
+]

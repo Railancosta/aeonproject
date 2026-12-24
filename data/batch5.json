@@ -1,0 +1,1132 @@
+[
+  {
+    "id": 161,
+    "slug": "metformin-tame-trial-aging",
+    "title": "Metformin and the TAME Trial Concept",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "In older adults without diabetes, metformin will delay a composite of age-related diseases versus placebo, independent of glucose lowering.",
+    "mechanism": "Metformin inhibits mitochondrial complex I, activates AMPK, alters hepatic glucose output and gut microbiome signaling, and may reduce chronic inflammation and senescence-associated secretory signaling in model systems. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Human observational studies in diabetes associate metformin with lower cancer and mortality, but confounding by indication is substantial. Animal and cell studies show lifespan or healthspan effects in some strains and contexts, inconsistently. The proposed TAME design tests time to new age-related disease in humans, which remains unproven. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized.",
+    "counterevidence": "Observational benefit may reflect healthier users, immortal-time bias, and comparator harms. Rodent effects vary by sex, strain, dose timing and diet, and vitamin B12 lowering and gastrointestinal effects complicate long trials. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear.",
+    "predictions": [
+      "Composite disease incidence falls versus placebo",
+      "Inflammatory markers decline without hypoglycemia signal",
+      "Benefit persists after adjustment for glycemia"
+    ],
+    "experiment": "Randomized, double-blind, placebo-controlled trial in older adults without diabetes, stratified by sex, frailty and baseline risk, with adjudicated composite endpoints, prespecified subgroup and safety analyses, and independent data monitoring. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Time to first age-related disease",
+      "All-cause mortality",
+      "Serious adverse events"
+    ],
+    "falsification": "No delay in adjudicated composite disease or functional decline despite adherence and target engagement would falsify a clinically meaningful geroprotective effect in that population.",
+    "risks": "Lactic acidosis is rare but relevant in renal impairment; B12 deficiency, gastrointestinal intolerance and drug interactions require monitoring. Framing a diabetes drug as anti-aging without trial proof risks off-label use and false reassurance in older adults. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Barzilai N et al., 2016, Cell Metabolism, Metformin as a Tool to Target Aging",
+      "Kennedy BK et al., 2014, Cell, Geroscience: linking aging to chronic disease"
+    ]
+  },
+  {
+    "id": 162,
+    "slug": "rapamycin-mtor-healthspan",
+    "title": "Rapamycin-Class mTOR Inhibition",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Intermittent mTORC1 inhibition in older humans will improve immune function and physical resilience without unacceptable metabolic or infectious harm.",
+    "mechanism": "Rapamycin inhibits mTORC1, reducing protein synthesis, enhancing autophagy, altering T-cell differentiation and senescence signaling. Intermittent schedules in animals aim to preserve benefit while limiting mTORC2-related metabolic effects. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "In mice, rapamycin repeatedly extends lifespan even when started late in life. In older humans, a rapalog improved influenza vaccine response and reduced infections in one trial program, while metabolic and mucosal adverse effects occurred. No human trial has shown lifespan or broad healthspan extension. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Animal lifespan gains may not translate because human aging heterogeneity, infection risk, dyslipidemia, glucose intolerance and impaired wound healing could offset immune gains. Vaccine response is a surrogate, not proof of delayed multimorbidity. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear.",
+    "predictions": [
+      "Vaccine antibody response improves versus placebo",
+      "Infection rate does not increase",
+      "Glucose and lipid safety remain acceptable"
+    ],
+    "experiment": "Double-blind randomized trial of intermittent versus continuous versus placebo schedules, with vaccine challenge, infection surveillance, metabolic monitoring, physical function testing and prespecified stopping rules for harm. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Influenza vaccine seroconversion",
+      "Laboratory-confirmed infections",
+      "HbA1c and lipid change"
+    ],
+    "falsification": "Failure to improve immune or functional endpoints, or excess infection/metabolic harm, would falsify net healthspan benefit for the tested schedule.",
+    "risks": "Immunosuppression, mouth ulcers, dyslipidemia, hyperglycemia, pneumonitis and impaired healing are material risks. Self-experimentation without monitoring is unsafe, and transplant experience cannot be directly extrapolated to healthy older adults. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Mannick JB et al., 2018, Science Translational Medicine, Targeting the biology of aging with mTOR inhibition",
+      "Blagosklonny MV, 2019, Aging, Rapamycin for longevity: opinion article"
+    ]
+  },
+  {
+    "id": 163,
+    "slug": "senolytic-trial-design",
+    "title": "Senolytic Trial Design in Humans",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Clearing senescent cells in a defined age-related disease will improve tissue function proportionally to reduction in senescent-cell burden.",
+    "mechanism": "Senescent cells resist apoptosis through BCL-2 family and other survival pathways and secrete inflammatory SASP factors. Senolytics transiently disable those pathways, aiming to remove senescent cells while sparing normal cells. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "In mice, genetic or pharmacologic senescent-cell clearance improves several age-related phenotypes. Small open-label human studies in diabetic kidney disease and pulmonary fibrosis reported reduced senescence markers or functional signals, but were tiny, uncontrolled and not definitive. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Marker reduction may not equal cell clearance, biopsies sample limited tissue, and benefits could be placebo, regression to the mean or off-target drug effects. Senescence also aids wound healing and tumor suppression. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear.",
+    "predictions": [
+      "Senescence markers fall in target tissue",
+      "Function improves versus placebo",
+      "SASP cytokines decline concordantly"
+    ],
+    "experiment": "Randomized placebo-controlled trial in one well-phenotyped condition, with paired tissue or validated fluid biomarkers, blinded functional assessment, washout follow-up and safety surveillance for bleeding, infection and impaired repair. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Change in senescent-cell burden",
+      "Disease-specific function",
+      "Serious adverse events"
+    ],
+    "falsification": "Marker clearance without functional benefit, or functional benefit without marker change, would falsify the simple clearance-to-function causal model.",
+    "risks": "Dasatinib-class agents carry cytopenia, bleeding and pulmonary risks; flavonoid combinations vary in bioavailability. Removing senescent cells could impair healing or release growth constraints in premalignant tissue. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Hickson LJ et al., 2019, EBioMedicine, Senolytics decrease senescent cells in humans: Preliminary report from a clinical trial of Dasatinib plus Quercetin in individuals with diabetic kidney disease",
+      "Justice JN et al., 2019, EBioMedicine, Senolytics in idiopathic pulmonary fibrosis: Results from a first-in-human, open-label, pilot study",
+      "Kirkland JL and Tchkonia T, 2017, Journal of Internal Medicine, Cellular senescence: a translational perspective"
+    ]
+  },
+  {
+    "id": 164,
+    "slug": "exercise-vs-exercise-mimetics",
+    "title": "Exercise Versus Exercise Mimetics",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "No single-pathway exercise mimetic will reproduce the multisystem benefits of structured exercise in older adults.",
+    "mechanism": "Exercise integrates skeletal muscle contraction, cardiovascular shear, metabolic flux, myokines, neurotrophic signaling, immune trafficking and mechanical loading. Mimetics typically activate one node such as AMPK or PPAR pathways, missing coordinated cross-organ adaptation. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Human randomized trials show structured activity prevents major mobility disability and improves fitness. Animal studies of candidate mimetics improve endurance or metabolism in sedentary rodents, but human evidence for broad healthspan benefit is absent and safety concerns halted some agents. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "A mimetic might still help people unable to exercise, and combined pathway drugs could approximate more signals. Exercise trials cannot be fully blinded and adherence effects complicate attribution. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Exercise outperforms mimetic on composite function",
+      "Mimetic improves only pathway-specific markers",
+      "Combination adds little beyond exercise alone"
+    ],
+    "experiment": "Three-arm randomized trial of structured exercise, candidate mimetic and placebo or attention control in sedentary older adults, with blinded outcome assessment, accelerometry, cardiopulmonary testing and multisystem biomarker panels. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Major mobility disability",
+      "VO2 peak",
+      "Patient-reported function"
+    ],
+    "falsification": "A mimetic matching exercise on mobility, cognition, metabolic and cardiovascular endpoints would falsify the claim that multisystem integration is irreplaceable.",
+    "risks": "Mimetics may cause cardiac, hepatic or cancer-related harm and could discourage activity. Exercise itself carries musculoskeletal and cardiovascular risk requiring screening, especially in frail participants. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "A — human causal",
+    "references": [
+      "Pahor M et al., 2014, JAMA, Effect of Structured Physical Activity on Prevention of Major Mobility Disability in Older Adults: The LIFE Study Randomized Clinical Trial",
+      "Kennedy BK et al., 2014, Cell, Geroscience: linking aging to chronic disease"
+    ]
+  },
+  {
+    "id": 165,
+    "slug": "resistance-training-sarcopenia",
+    "title": "Resistance Training and Sarcopenia",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Progressive resistance training will increase strength and mobility in sarcopenic older adults more than flexibility control, mediated by muscle mass and neural adaptation.",
+    "mechanism": "Mechanical loading activates mTOR signaling, satellite cells and motor-unit recruitment, increasing myofibrillar protein synthesis and tendon stiffness. Neural adaptations precede hypertrophy, while adequate protein and vitamin D status modify response in deficient individuals. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Randomized human trials, including in nonagenarians, show large strength gains and improved mobility with high-intensity training. Animal loading models confirm hypertrophy pathways. Effects on falls, fractures and mortality are less certain and depend on program duration and adherence. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Strength gains may not transfer to daily function if balance, pain, cognition or cardiopulmonary limits dominate. Trial volunteers are healthier than typical sarcopenic patients, inflating feasibility. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Leg strength rises versus control",
+      "Gait speed and chair-stand improve",
+      "Lean mass mediates part of benefit"
+    ],
+    "experiment": "Randomized trial stratified by frailty and protein intake, comparing progressive resistance, resistance plus balance, and attention control, with blinded assessors, dietary records, adverse-event tracking and twelve-month follow-up. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Knee extension strength",
+      "Short Physical Performance Battery",
+      "Falls and fractures"
+    ],
+    "falsification": "No strength or mobility advantage despite documented progression and adherence would falsify efficacy in the target sarcopenic population.",
+    "risks": "Musculoskeletal injury, blood-pressure excursions and falls during training require supervision and screening. Overemphasis on muscle mass could neglect balance, vision, medication and home hazards. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "A — human causal",
+    "references": [
+      "Fiatarone MA et al., 1994, New England Journal of Medicine, High-intensity strength training in nonagenarians. Effects on skeletal muscle",
+      "Deutz NEP et al., 2014, Clinical Nutrition, Protein intake and exercise for optimal muscle function with aging: Recommendations from the ESPEN Expert Group"
+    ]
+  },
+  {
+    "id": 166,
+    "slug": "cardiorespiratory-fitness-aging",
+    "title": "Cardiorespiratory Fitness as a Causal Target",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Improving cardiorespiratory fitness in midlife will causally reduce later multimorbidity beyond effects explained by weight loss alone.",
+    "mechanism": "Aerobic training increases cardiac output, mitochondrial density, capillary networks, insulin sensitivity and autonomic balance. Fitness integrates pulmonary, cardiovascular, hematologic and muscular reserve, plausibly buffering multiple age-related stressors simultaneously. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Large human cohorts show strong graded associations between treadmill fitness and mortality, including at older ages. Randomized training trials improve VO2 peak and risk factors, but no trial is powered to prove lifespan extension. Animal endurance models support mitochondrial mechanisms. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Fitness may mark genetic endowment, absence of subclinical disease and socioeconomic advantage rather than pure causation. Reverse causation is likely when illness lowers exercise capacity years before diagnosis. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "VO2 peak increase predicts fewer events",
+      "Benefit remains after weight adjustment",
+      "Dose-response appears across baseline fitness"
+    ],
+    "experiment": "Long-term randomized aerobic training trial with objective adherence, serial cardiopulmonary testing, adjudicated multimorbidity, mediation analysis for weight and risk factors, and intention-to-treat plus complier-average analyses. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Change in VO2 peak",
+      "Incident multimorbidity",
+      "All-cause mortality"
+    ],
+    "falsification": "Improved fitness without reduction in multimorbidity or mortality over adequate follow-up would weaken a strong causal claim.",
+    "risks": "Cardiac events during vigorous training, joint injury and inequitable access to safe exercise spaces are concerns. Fitness testing can also trigger anxiety or insurance discrimination if misused. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Mandsager K et al., 2018, JAMA Network Open, Association of Cardiorespiratory Fitness With Long-term Mortality Among Adults Undergoing Exercise Treadmill Testing",
+      "Pahor M et al., 2014, JAMA, Effect of Structured Physical Activity on Prevention of Major Mobility Disability in Older Adults: The LIFE Study Randomized Clinical Trial"
+    ]
+  },
+  {
+    "id": 167,
+    "slug": "protein-nutrition-older-adults",
+    "title": "Protein Nutrition in Older Adults",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Higher protein intake combined with resistance exercise will preserve muscle function in older adults better than either intervention alone.",
+    "mechanism": "Aging muscle shows anabolic resistance to amino acids, especially leucine, requiring stronger nutritional and mechanical signals for muscle protein synthesis. Distribution across meals, total energy, renal function and inflammation modify utilization. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Human feeding studies show blunted muscle protein synthesis in older adults, and expert reviews support higher protein targets than minimum requirements for many older people. Randomized trials of protein alone show modest or inconsistent mass and function effects; combined exercise trials are more promising. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Observational protein associations confound overall diet quality and health status. Excess protein may burden kidney disease, displace fiber-rich foods, and animal longevity studies sometimes favor lower protein in midlife. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Protein plus training beats training alone",
+      "Meal distribution improves synthesis markers",
+      "Benefit concentrates in low baseline intake"
+    ],
+    "experiment": "Factorial randomized trial of protein level and resistance training, stratified by baseline intake and kidney function, using dietary biomarkers, body composition, strength testing and long-term functional follow-up. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Appendicular lean mass",
+      "Grip and leg strength",
+      "Kidney function and adverse events"
+    ],
+    "falsification": "No additive benefit in low-intake older adults despite adherence would falsify the combined anabolic hypothesis.",
+    "risks": "Kidney disease, gout, cost and environmental impact require consideration. Supplement marketing may exaggerate benefits and displace balanced diets or medical evaluation of weight loss. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Deutz NEP et al., 2014, Clinical Nutrition, Protein intake and exercise for optimal muscle function with aging: Recommendations from the ESPEN Expert Group",
+      "Fiatarone MA et al., 1994, New England Journal of Medicine, High-intensity strength training in nonagenarians. Effects on skeletal muscle"
+    ]
+  },
+  {
+    "id": 168,
+    "slug": "caloric-restriction-fasting-timing",
+    "title": "Caloric Restriction and Fasting Timing",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Sustained modest caloric restriction or time-restricted eating will improve cardiometabolic risk in humans without loss of muscle or bone.",
+    "mechanism": "Energy restriction lowers insulin and mTOR signaling, increases autophagy and ketone signaling, and reduces adipose inflammation. Timing may align feeding with circadian insulin sensitivity, while protein and resistance exercise protect lean tissue. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "In rodents and some primate studies, caloric restriction extends lifespan or healthspan depending on diet and genetics. Human CALERIE achieved modest restriction for two years and improved several cardiometabolic predictors, but adherence was difficult and lifespan effects are unknown. Fasting trials show mixed weight and metabolic results. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized.",
+    "counterevidence": "Benefits may simply reflect weight loss, and restriction can cause sarcopenia, bone loss, gallstones, menstrual or mood effects. Longevity in genetically diverse mice sometimes decreases under restriction. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Cardiometabolic risk improves versus control",
+      "Lean mass and bone are preserved",
+      "Circadian timing adds independent benefit"
+    ],
+    "experiment": "Randomized trial comparing modest restriction, time-restricted eating and control with isocaloric protein targets, resistance exercise standardization, doubly labeled water substudies, DXA, continuous glucose monitoring and multi-year follow-up. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Insulin sensitivity",
+      "Lean mass and bone density",
+      "Incident diabetes or cardiovascular events"
+    ],
+    "falsification": "Metabolic improvement only with unacceptable lean or bone loss, or no benefit beyond weight change, would falsify a safe distinct geroprotective effect.",
+    "risks": "Eating-disorder risk, hypoglycemia with medication, frailty and nutrient deficiency are serious concerns. Fasting advice must not be generalized to older, pregnant or medically complex people without supervision. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Ravussin E et al., 2015, Journals of Gerontology Series A, A 2-Year Randomized Controlled Trial of Human Caloric Restriction: Feasibility and Effects on Predictors of Health Span and Longevity",
+      "Longo VD and Mattson MP, 2014, Cell Metabolism, Fasting: molecular mechanisms and clinical applications",
+      "de Cabo R et al., 2014, Cell, The search for antiaging interventions: from elixirs to fasting regimens"
+    ]
+  },
+  {
+    "id": 169,
+    "slug": "mediterranean-diet-pattern-aging",
+    "title": "Dietary Patterns and Healthy Aging",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "A Mediterranean-style dietary pattern will reduce cardiovascular events and frailty more than nutrient-matched advice emphasizing single components.",
+    "mechanism": "Whole dietary patterns combine unsaturated fats, fiber, polyphenols, fish, legumes and low processed-meat intake, affecting lipids, endothelial function, microbiome metabolites, inflammation and glycemic control through multiple interacting pathways. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "PREDIMED randomized high-risk adults to Mediterranean diet supplemented with olive oil or nuts and found fewer major cardiovascular events versus low-fat advice. Cohort studies link the pattern to lower frailty and cognitive decline. Animal and cell studies support anti-inflammatory mechanisms but cannot capture pattern complexity. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "PREDIMED had protocol and randomization issues requiring reanalysis, participants were high-risk Mediterranean populations, and supplements were provided free. Cultural, cost and adherence barriers limit global transfer. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Cardiovascular events fall versus control",
+      "Frailty incidence declines",
+      "Inflammatory markers mediate part of effect"
+    ],
+    "experiment": "Pragmatic randomized trial across diverse regions with food provision versus advice, objective dietary biomarkers, blinded event adjudication, frailty and cognition endpoints, and cost-effectiveness analysis by socioeconomic group. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Major cardiovascular events",
+      "Incident frailty",
+      "Cognitive decline"
+    ],
+    "falsification": "No event or frailty reduction despite verified dietary separation would falsify pattern superiority in that setting.",
+    "risks": "Food insecurity, allergies, cultural mismatch and supplement costs can widen inequities. Diet claims must avoid implying that individual choices overcome structural determinants of health. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "A — human causal",
+    "references": [
+      "Estruch R et al., 2018, New England Journal of Medicine, Primary Prevention of Cardiovascular Disease with a Mediterranean Diet Supplemented with Extra-Virgin Olive Oil or Nuts",
+      "Franceschi C et al., 2018, Nature Reviews Endocrinology, Inflammaging: a new immune-metabolic viewpoint for age-related diseases"
+    ]
+  },
+  {
+    "id": 170,
+    "slug": "sleep-regularity-healthspan",
+    "title": "Sleep Regularity and Healthspan",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Regular sleep timing, independent of duration, will improve metabolic and cognitive outcomes in older adults with irregular schedules.",
+    "mechanism": "Circadian alignment coordinates melatonin, cortisol, glucose tolerance, blood pressure dipping, glymphatic clearance and immune trafficking. Irregular sleep desynchronizes central and peripheral clocks, promoting insulin resistance and inflammation even when total sleep appears adequate. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Human cohorts associate short and long sleep with mortality, and experimental sleep restriction impairs glucose tolerance and cognition. Actigraphy studies link irregularity to cardiometabolic risk. Animal circadian disruption accelerates metabolic and neurodegenerative phenotypes, but causal human longevity evidence is lacking. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Illness, pain, caregiving, shift work and socioeconomic stress cause irregular sleep and independently worsen health. Long sleep may signal disease rather than cause it, complicating duration targets. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Regularity improves insulin sensitivity",
+      "Cognitive performance stabilizes",
+      "Inflammatory markers decline"
+    ],
+    "experiment": "Randomized behavioral trial stabilizing wake time and light exposure versus sleep-hygiene control, with actigraphy, polysomnography substudy, continuous glucose monitoring, cognitive testing and stratification by shift-work history. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Sleep regularity index",
+      "Insulin sensitivity",
+      "Cognitive composite"
+    ],
+    "falsification": "Verified regularity improvement without metabolic or cognitive benefit would falsify a meaningful independent causal effect over the trial horizon.",
+    "risks": "Rigid schedules can harm caregivers and shift workers and increase anxiety about sleep performance. Wearable scores may misclassify sleep and create unnecessary medicalization. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Cappuccio FP et al., 2010, Sleep, Sleep Duration and All-Cause Mortality: A Systematic Review and Meta-Analysis of Prospective Studies",
+      "Irwin MR, 2015, Nature Reviews Immunology, Why sleep is important for health: a psychoneuroimmunology perspective"
+    ]
+  },
+  {
+    "id": 171,
+    "slug": "sleep-apnea-treatment-cognition",
+    "title": "Sleep Apnea Treatment and Brain Aging",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Effective treatment of obstructive sleep apnea will slow cognitive decline in adherent older adults with moderate-to-severe disease.",
+    "mechanism": "Intermittent hypoxia and sleep fragmentation increase sympathetic activity, oxidative stress, endothelial dysfunction, amyloid dynamics and neuroinflammation. Positive airway pressure splints the airway, reducing hypoxic burden and arousals when used consistently. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Observational human studies link apnea to hypertension, stroke and dementia. Randomized CPAP trials improve sleepiness and blood pressure modestly, but a large trial did not prevent cardiovascular events, partly with limited adherence and exclusion of sleepy patients. Animal intermittent hypoxia harms cognition. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Cognitive associations may reflect vascular risk, obesity and reverse causation from neurodegeneration affecting breathing control. CPAP adherence is socially patterned and sham control is difficult long term. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Hypoxic burden reduction predicts cognition",
+      "Adherent users decline more slowly",
+      "Blood pressure and inflammation improve"
+    ],
+    "experiment": "Randomized trial enriched for high hypoxic burden and cognitive risk, with objective adherence support, sham or conservative control where ethical, MRI and fluid biomarkers, and prespecified adherence-adjusted analyses. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Cognitive decline slope",
+      "Hypoxic burden",
+      "Incident dementia or stroke"
+    ],
+    "falsification": "Substantial hypoxia correction without cognitive or vascular benefit would falsify disease-modifying claims for that population and duration.",
+    "risks": "Mask discomfort, cost, partner disturbance and driving-safety rules affect adherence. Treating a number without symptoms or risk context can overmedicalize mild apnea. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "McEvoy RD et al., 2016, New England Journal of Medicine, CPAP for Prevention of Cardiovascular Events in Obstructive Sleep Apnea",
+      "Irwin MR, 2015, Nature Reviews Immunology, Why sleep is important for health: a psychoneuroimmunology perspective"
+    ]
+  },
+  {
+    "id": 172,
+    "slug": "influenza-vaccination-inflammaging",
+    "title": "Vaccination and Inflammaging",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Annual influenza vaccination in older adults will reduce cardiovascular and functional decline beyond preventing laboratory-confirmed influenza.",
+    "mechanism": "Vaccination trains adaptive immunity, may reduce systemic inflammatory episodes triggered by infection, and could produce heterologous innate immune effects. Preventing influenza also avoids deconditioning, delirium, myocardial stress and secondary bacterial infection in frail hosts. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Randomized trials in working adults prove influenza prevention; older-adult evidence is largely observational for mortality and cardiovascular outcomes, with healthy-vaccinee bias. Animal infection models show accelerated vascular and cognitive aging after systemic inflammation. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Observational mortality benefits often exceed plausible influenza-attributable deaths, indicating confounding. Vaccine effectiveness varies by season, strain match and immunosenescence, and repeated vaccination effects remain debated. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Cardiovascular events fall in vaccine seasons",
+      "Functional decline after infection is reduced",
+      "Inflammatory episodes are fewer"
+    ],
+    "experiment": "Pragmatic cluster or individually randomized trial where ethical, or target-trial emulation with negative controls, linking laboratory infection, cardiovascular events, frailty trajectories and vaccine formulation comparisons. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Laboratory-confirmed influenza",
+      "Myocardial infarction and stroke",
+      "Loss of independence"
+    ],
+    "falsification": "No reduction in infection-mediated outcomes despite vaccine effectiveness against influenza would falsify broader healthspan claims.",
+    "risks": "Allergic reactions, Guillain-Barre syndrome rarely, and access inequities require monitoring. Exaggerated anti-aging claims could undermine trust in established vaccine benefits. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Nichol KL et al., 1994, New England Journal of Medicine, The efficacy of vaccination against influenza in healthy, working adults",
+      "Franceschi C et al., 2018, Nature Reviews Endocrinology, Inflammaging: a new immune-metabolic viewpoint for age-related diseases"
+    ]
+  },
+  {
+    "id": 173,
+    "slug": "rsv-zoster-vaccines-older-adults",
+    "title": "RSV and Zoster Vaccines in Older Adults",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Preventing RSV and herpes zoster in older adults will preserve function and cognition by averting inflammatory and neurologic complications.",
+    "mechanism": "RSV can cause pneumonia, exacerbate cardiopulmonary disease and trigger deconditioning. Varicella-zoster reactivation causes pain, vasculopathy and possibly cognitive sequelae. Adjuvanted or prefusion-F vaccines strengthen waning T-cell and antibody responses in immunosenescence. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Randomized trials show adjuvanted zoster vaccine strongly prevents shingles and postherpetic neuralgia, and RSV prefusion-F vaccine prevents lower respiratory disease in older adults. Evidence that either slows generalized aging, dementia or frailty remains observational and incomplete. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Disease-specific prevention does not prove geroprotection. Trial populations exclude some frail or immunocompromised groups, durability and optimal timing are uncertain, and rare adverse events need large surveillance. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Zoster and RSV disease fall versus control",
+      "Hospitalization and deconditioning decline",
+      "Cognitive outcomes improve only via prevented disease"
+    ],
+    "experiment": "Long-term randomized or registry-linked follow-up of vaccine trials with frailty, cognition, hospitalization and mortality endpoints, active safety surveillance and analyses by frailty and immune status. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Confirmed RSV or zoster disease",
+      "Hospitalization and functional loss",
+      "Serious adverse events"
+    ],
+    "falsification": "Disease prevention without functional or cognitive benefit would limit claims to infection prevention, falsifying broader healthspan extension.",
+    "risks": "Reactogenicity, rare neurologic events, cost and supply constraints matter. Prioritizing newer vaccines must not displace basic preventive care for underserved older adults. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "A — human causal",
+    "references": [
+      "Papi A et al., 2023, New England Journal of Medicine, Respiratory Syncytial Virus Prefusion F Protein Vaccine in Older Adults",
+      "Lal H et al., 2015, New England Journal of Medicine, Efficacy of an Adjuvanted Herpes Zoster Subunit Vaccine in Older Adults"
+    ]
+  },
+  {
+    "id": 174,
+    "slug": "plasma-factors-gdf11",
+    "title": "Circulating Plasma Factors and GDF11",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Specific circulating factors that change with age causally regulate tissue aging and can be modulated without systemic harm.",
+    "mechanism": "Heterochronic parabiosis suggests blood-borne signals influence stem-cell niches, vasculature, muscle and brain. Candidates such as GDF11, a TGF-beta family ligand, may affect Smad signaling, angiogenesis and satellite-cell function, while age-elevated factors may be inhibitory. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Mouse parabiosis and GDF11 administration studies reported reversal of cardiac hypertrophy and improved muscle or brain phenotypes. Later work disputed assays, direction of GDF11 change with age, and dose-dependent inhibition of muscle regeneration. Human causal evidence is absent. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Antibody cross-reactivity with myostatin, supraphysiologic dosing and strain differences may explain contradictory results. Single-factor narratives ignore plasma complexity and tissue-specific receptor context. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Validated assays show consistent age trajectories",
+      "Factor modulation changes tissue function dose-dependently",
+      "Effects replicate across laboratories and sexes"
+    ],
+    "experiment": "Blinded multi-laboratory animal replication with validated mass-spectrometry assays, dose-ranging, tissue-specific receptor manipulation, both sexes, and prespecified functional endpoints before any human exposure. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Tissue function in target organ",
+      "Validated factor concentration",
+      "Off-target fibrosis or muscle loss"
+    ],
+    "falsification": "Failure to replicate age trajectories or functional effects with validated assays would falsify the specific factor hypothesis.",
+    "risks": "TGF-beta family manipulation can cause fibrosis, cachexia, bleeding or tumor effects. Commercial plasma-factor claims ahead of replication risk exploiting patients. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Loffredo FS et al., 2013, Cell, Growth differentiation factor 11 is a circulating factor that reverses age-related cardiac hypertrophy",
+      "Wyss-Coray T, 2016, Nature, Ageing, neurodegeneration and brain rejuvenation"
+    ]
+  },
+  {
+    "id": 175,
+    "slug": "young-plasma-transfusion-trials",
+    "title": "Young Donor Plasma Transfusion",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Young donor plasma will improve cognition or function in older recipients beyond placebo and transfusion-related care effects.",
+    "mechanism": "Plasma contains proteins, lipids, extracellular vesicles, antibodies and metabolites that may alter inflammation, coagulation, endothelial function and neurotrophic signaling. Dilution of age-elevated inhibitory factors is an alternative mechanism to adding youthful factors. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Mouse parabiosis and plasma transfer improve some brain and muscle measures. A small randomized human trial in Alzheimer disease found young plasma feasible and generally tolerated but did not establish cognitive efficacy. No rigorous trial shows rejuvenation or healthspan benefit in healthy older adults. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Parabiosis shares organs, cells and continuous exchange, not equivalent to intermittent plasma units. Placebo effects, practice effects and unblinding from transfusion reactions can bias small trials. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Cognition improves versus control plasma",
+      "Biomarkers shift toward younger profiles",
+      "Benefit correlates with donor factor composition"
+    ],
+    "experiment": "Double-blind randomized trial comparing young plasma, age-matched plasma and albumin or saline control where ethical, with standardized donor characterization, cognitive and functional endpoints, and transfusion safety monitoring. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Cognitive composite",
+      "Functional independence",
+      "Transfusion adverse events"
+    ],
+    "falsification": "No difference from age-matched plasma or control despite adequate exposure would falsify a specific young-plasma benefit.",
+    "risks": "Transfusion risks include allergy, lung injury, circulatory overload, infection and alloimmunization. Paid young-donor markets raise exploitation and diversion from proven transfusion needs. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "Shaffer RC et al., 2019, Neurobiology of Aging, A randomized, double-blind, placebo-controlled trial of young donor plasma transfusion for Alzheimer disease",
+      "Wyss-Coray T, 2016, Nature, Ageing, neurodegeneration and brain rejuvenation"
+    ]
+  },
+  {
+    "id": 176,
+    "slug": "exosome-delivery-aging",
+    "title": "Exosomes as Delivery Vehicles",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Engineered exosomes will deliver RNA or protein cargo to aged tissues more safely and specifically than synthetic nanoparticles.",
+    "mechanism": "Exosomes are lipid vesicles bearing tetraspanins and surface proteins that influence biodistribution and cell uptake. Cargo loading, targeting ligands and producer-cell engineering could protect RNA from degradation and modulate immune signaling. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Cell and animal studies show exosomes transfer miRNAs and proteins and improve injury models. Human evidence is early, manufacturing is heterogeneous, and potency assays are immature. No exosome product is proven to slow human aging. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Observed effects may come from co-isolated proteins, lipoproteins or producer-cell contaminants. Rapid liver and spleen clearance, batch variability and tumor-derived vesicle risks challenge translation. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Target tissue cargo delivery exceeds nanoparticles",
+      "Functional benefit tracks cargo dose",
+      "Immune reactions remain low on repeat dosing"
+    ],
+    "experiment": "Head-to-head animal study of engineered exosomes, empty exosomes, synthetic nanoparticles and free cargo, with quantitative biodistribution, single-vesicle characterization, repeat-dose toxicology and blinded functional outcomes. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Target-tissue cargo concentration",
+      "Disease-specific function",
+      "Immunogenicity and organ toxicity"
+    ],
+    "falsification": "No delivery or functional advantage over simpler nanoparticles would falsify the claimed exosome-specific translational value.",
+    "risks": "Contamination, oncogenic cargo, thrombosis, immunogenicity and unregulated clinic products are major risks. Donor screening and manufacturing standards are essential before human aging claims. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Kalluri R and LeBleu VS, 2020, Science, The biology, function, and biomedical applications of exosomes",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing"
+    ]
+  },
+  {
+    "id": 177,
+    "slug": "aav-gene-therapy-aging-targets",
+    "title": "AAV Gene Therapy for Aging Targets",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "AAV delivery of a longevity-associated gene will produce durable tissue benefit in humans without insertional, hepatic or immune toxicity.",
+    "mechanism": "Adeno-associated virus vectors deliver episomal DNA to postmitotic cells, enabling long expression of factors affecting proteostasis, metabolism or regeneration. Capsid tropism, promoter specificity and dose determine benefit and toxicity. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "AAV therapies are approved for some monogenic diseases, proving human delivery feasibility. In animals, AAV expression of factors such as FGF21 or follistatin improves metabolic or muscle phenotypes. No AAV intervention is proven to extend human healthspan, and pre-existing immunity limits redosing. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Monogenic disease success does not establish aging efficacy, where targets are pleiotropic and endpoints diffuse. High-dose AAV can injure liver, dorsal root ganglia and complement pathways. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Durable expression in target tissue",
+      "Functional endpoint improves versus control vector",
+      "No dose-limiting hepatic or neurologic toxicity"
+    ],
+    "experiment": "Phased trial only after animal dose-ranging, using tissue-specific promoters, empty-capsid or delayed-treatment controls where ethical, long-term registry follow-up and stopping rules for liver and neurologic injury. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Transgene expression biomarker",
+      "Target-organ function",
+      "Serious adverse events over years"
+    ],
+    "falsification": "Expression without functional benefit, or toxicity at subtherapeutic exposure, would falsify clinical viability for that construct.",
+    "risks": "Irreversible expression, germline concerns, cancer surveillance, cost and unequal access are central. Enhancing healthy people raises stricter safety thresholds than treating fatal disease. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Mingozzi F and High KA, 2011, Blood, Therapeutic in vivo gene transfer for genetic disease using AAV: progress and challenges",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing"
+    ]
+  },
+  {
+    "id": 178,
+    "slug": "mrna-transient-reprogramming-delivery",
+    "title": "mRNA Delivery for Transient Reprogramming",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Transient mRNA expression of reprogramming factors will reset epigenetic age markers without erasing cell identity or causing tumors.",
+    "mechanism": "Modified mRNA in lipid nanoparticles produces short-lived transcription-factor pulses. Partial reprogramming aims to remodel chromatin and DNA methylation toward younger states while stopping before pluripotency, preserving lineage identity. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "In mice, cyclic partial reprogramming ameliorated some aging hallmarks and extended lifespan in a progeroid model. Cell studies show epigenetic rejuvenation with transient factors. Human delivery, dosing rhythm, tissue targeting and tumor safety are unproven. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Epigenetic clock reversal may not equal functional rejuvenation, and reprogramming can cause dysplasia, teratomas or loss of identity if prolonged. Progeroid mouse rescue may not generalize to normal aging. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Epigenetic age falls with identity retained",
+      "Tissue function improves after pulses",
+      "No dysplasia in long follow-up"
+    ],
+    "experiment": "Animal dose-schedule study with lineage tracing, single-cell identity mapping, tumor surveillance, biodistribution and functional endpoints, followed only if safe by tightly controlled first-in-human local delivery studies. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Epigenetic and transcriptomic age",
+      "Cell identity fidelity",
+      "Tumor or dysplasia incidence"
+    ],
+    "falsification": "Clock reversal with identity loss, dysfunction or tumors would falsify safe transient reprogramming as designed.",
+    "risks": "Cancer, immune reactions to nanoparticles, off-target expression and germline exposure require stringent control. Hype could drive unregulated self-experimentation with gene-delivery products. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Ocampo A et al., 2016, Cell, In Vivo Amelioration of Age-Associated Hallmarks by Partial Reprogramming",
+      "Sahin U et al., 2014, Nature Reviews Drug Discovery, mRNA-based therapeutics — developing a new class of drugs",
+      "Sen P et al., 2016, Molecular Cell, Epigenetic Mechanisms of Longevity and Aging"
+    ]
+  },
+  {
+    "id": 179,
+    "slug": "mesenchymal-cell-therapy-aging",
+    "title": "Mesenchymal Stromal Cell Therapy",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Mesenchymal stromal cells will improve frailty outcomes through paracrine immunomodulation rather than durable engraftment.",
+    "mechanism": "MSCs secrete cytokines, growth factors and extracellular vesicles that modulate macrophages, T cells, angiogenesis and tissue repair. Most intravenously infused cells lodge in lungs and disappear quickly, suggesting hit-and-run signaling. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Animal studies show benefit in injury and inflammation models. Small human frailty trials report safety and possible functional or inflammatory improvements, but samples are small, products vary and efficacy is not established. No cell therapy is proven to reverse human aging. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Product heterogeneity, donor age, culture expansion and potency assays differ across trials, making replication difficult. Placebo and rehabilitation co-interventions can explain subjective gains. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Inflammatory markers fall versus placebo",
+      "Walking speed or frailty score improves",
+      "Benefit tracks secretome potency assay"
+    ],
+    "experiment": "Randomized double-blind placebo-controlled trial with standardized, characterized cell product, potency release criteria, blinded functional assessment, cell-tracking substudy and long-term malignancy and embolism surveillance. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Frailty phenotype score",
+      "Gait speed and endurance",
+      "Serious adverse events"
+    ],
+    "falsification": "No functional benefit despite standardized potent product would falsify clinically meaningful anti-frailty efficacy.",
+    "risks": "Pulmonary embolism, infection, ectopic tissue, tumor promotion, donor variability and high cost are concerns. Unregulated stem-cell clinics already exploit aging and disease claims. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Caplan AI and Correa D, 2011, Stem Cells Translational Medicine, The MSC: an injury drugstore",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing"
+    ]
+  },
+  {
+    "id": 180,
+    "slug": "ipsc-cell-replacement-safety",
+    "title": "iPSC-Derived Cell Replacement Safety",
+    "domain": "Translational Interventions and Trial Design",
+    "hypothesis": "Autologous iPSC-derived cells can replace aged tissue cells without tumor formation or immune rejection over long follow-up.",
+    "mechanism": "Reprogramming somatic cells to pluripotency allows differentiation into retinal, dopaminergic, cardiac or pancreatic lineages. Autologous products reduce alloimmunity, while gene correction and purification aim to remove residual pluripotent or mutated cells. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Human iPSC-derived retinal and other cell trials are early and focused on specific diseases, with feasibility signals. Animal studies show functional integration in some tissues and tumor risk from residual undifferentiated cells. Aging reversal by wholesale cell replacement is unproven. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Reprogrammed cells may retain epigenetic memory or acquire mutations, and aged niches may corrupt young grafts. Manufacturing autologous products is slow, expensive and variable. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Graft survives and integrates functionally",
+      "No tumors or uncontrolled growth",
+      "Benefit exceeds standard care"
+    ],
+    "experiment": "Disease-specific phased trials with genomic screening, residual pluripotency assays, imaging or biopsy surveillance, immunosuppression minimization and decade-long registries before broader aging indications. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Graft function",
+      "Tumor or ectopic growth",
+      "Immune rejection and infection"
+    ],
+    "falsification": "Tumor formation, graft failure or niche-driven dysfunction would falsify safe durable replacement for that tissue.",
+    "risks": "Cancer, surgical delivery injury, immune suppression, cost and consent for genomic findings are major issues. Enhancing normal aging would demand higher safety than treating blindness or Parkinson disease. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Takahashi K and Yamanaka S, 2006, Cell, Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing"
+    ]
+  },
+  {
+    "id": 181,
+    "slug": "epigenetic-clocks-validation",
+    "title": "Epigenetic Clock Validation",
+    "domain": "Measurement and Regulatory Science",
+    "hypothesis": "Epigenetic age acceleration predicts future disease and mortality beyond chronological age and standard risk factors across diverse populations.",
+    "mechanism": "DNA methylation at selected CpG sites changes predictably with age and exposures, reflecting development, cell composition, inflammation and cumulative damage. Algorithms combine sites into age estimates or pace-of-aging measures. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Horvath and later clocks predict mortality and disease in human cohorts, and DunedinPACE associates with functional decline. Cell and animal interventions can move clocks, but whether clock change mediates clinical benefit in humans remains unproven. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Clocks may capture smoking, cell proportions or disease already present rather than aging rate. Performance varies by ancestry, tissue, platform and batch, and commercial tests often lack clinical validation. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Clock acceleration predicts events prospectively",
+      "Intervention-induced change predicts clinical benefit",
+      "Performance is calibrated across ancestries"
+    ],
+    "experiment": "Prospective multi-ancestry cohort and embedded trial validation with standardized assays, cell-composition adjustment, blinded outcome adjudication, calibration analysis and comparison against inexpensive clinical predictors. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Incident disease and mortality",
+      "Calibration and discrimination",
+      "Change in clock versus clinical outcome"
+    ],
+    "falsification": "No incremental prediction, or clock improvement without clinical benefit in trials, would falsify surrogate and clinical utility claims.",
+    "risks": "Genetic and epigenetic data privacy, insurance discrimination and anxiety from unvalidated scores are risks. Direct-to-consumer aging tests may sell interventions based on noisy measurements. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Horvath S, 2013, Genome Biology, DNA methylation age of human tissues and cell types",
+      "Belsky DW et al., 2015, Proceedings of the National Academy of Sciences, Quantification of biological aging in young adults"
+    ]
+  },
+  {
+    "id": 182,
+    "slug": "proteomic-organ-age-predictors",
+    "title": "Proteomic and Organ-Age Predictors",
+    "domain": "Measurement and Regulatory Science",
+    "hypothesis": "Plasma proteomic signatures can estimate organ-specific aging and predict organ disease earlier than standard clinical tests.",
+    "mechanism": "Organ-enriched proteins leak or are secreted into blood, reflecting cell state, inflammation and tissue injury. Machine-learning models map protein patterns to chronological age or disease risk for brain, heart, kidney and other organs. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Large human proteomic studies find nonlinear lifespan trajectories and organ-age signatures associated with disease and mortality. Animal perturbation studies support some protein pathways. Prospective clinical utility and intervention responsiveness in humans are not yet established. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Proteins reflect acute illness, medication, kidney clearance and assay batch effects. Models trained in biobanks may not transfer across ancestry, age range or healthcare settings. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Organ age predicts organ-specific events",
+      "Signatures change before clinical diagnosis",
+      "Models calibrate in external cohorts"
+    ],
+    "experiment": "External prospective validation with locked algorithms, standardized pre-analytics, comparison to standard tests, decision-curve analysis and trial embedding to test whether signature change tracks treatment benefit. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Organ-specific incident disease",
+      "Incremental discrimination over standard tests",
+      "Assay reproducibility"
+    ],
+    "falsification": "No incremental prediction or poor external calibration would falsify clinical readiness of proteomic organ-age tests.",
+    "risks": "Incidental findings, false alarms, privacy and cost could burden patients. Organ-age labels may stigmatize or affect insurance without proven interventions. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Lehallier B et al., 2019, Nature Medicine, Undulating changes in human plasma proteome profiles across the lifespan",
+      "Oh HS et al., 2023, Nature, Organ aging signatures in the plasma proteome track health and disease"
+    ]
+  },
+  {
+    "id": 183,
+    "slug": "composite-functional-endpoints",
+    "title": "Composite Functional Endpoints",
+    "domain": "Measurement and Regulatory Science",
+    "hypothesis": "A composite of mobility, cognition, strength and independence will detect healthspan interventions more efficiently than single-disease endpoints.",
+    "mechanism": "Aging affects multiple systems simultaneously, so geroprotective interventions should produce correlated small gains across function. Composite endpoints increase event rates and capture patient-centered outcomes, if components are clinically meaningful and not dominated by soft measures. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "LIFE showed structured activity reduced major mobility disability, validating functional endpoints in older adults. Frailty phenotype research links weakness, slowness and exhaustion to adverse outcomes. Composite aging endpoints still need regulatory and patient-preference validation. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Composites can hide harm in one domain, weight trivial components equally with death, and complicate interpretation. Practice effects and missing data from illness or death bias cognitive and physical testing. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Intervention improves composite versus control",
+      "No component shows offsetting harm",
+      "Composite predicts independence and mortality"
+    ],
+    "experiment": "Trial-methodology study embedding candidate composites in randomized interventions, with patient preference weighting, hierarchical win-ratio analysis, missing-data sensitivity analyses and validation against independence and survival. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Hierarchical composite of death, disability and function",
+      "Mobility and cognition components",
+      "Patient-reported independence"
+    ],
+    "falsification": "A composite that improves while independence, survival or patient priorities worsen would falsify its validity as a healthspan measure.",
+    "risks": "Endpoint gaming by sponsors and burdensome testing for frail participants are risks. Digital measures must not exclude people without devices or connectivity. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Fried LP et al., 2001, Journals of Gerontology Series A, Frailty in Older Adults: Evidence for a Phenotype",
+      "Newman AB et al., 2016, Journals of Gerontology Series A, Health and Function of Participants in the Lifestyle Interventions and Independence for Elders Pilot and Randomized Clinical Trial",
+      "Pahor M et al., 2014, JAMA, Effect of Structured Physical Activity on Prevention of Major Mobility Disability in Older Adults: The LIFE Study Randomized Clinical Trial"
+    ]
+  },
+  {
+    "id": 184,
+    "slug": "regulatory-pathway-aging-indication",
+    "title": "Regulatory Pathway for Aging Indications",
+    "domain": "Measurement and Regulatory Science",
+    "hypothesis": "Aging-related functional decline can be regulated as a treatable condition if trials show clinically meaningful benefit on accepted endpoints.",
+    "mechanism": "Regulators approve drugs for defined diseases or conditions with substantial evidence of effectiveness and safety. A geroscience indication would need a precise population, measurable decline, clinically meaningful endpoint and acceptable risk in often healthy older adults. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "No drug is approved specifically to slow aging. TAME was designed partly to test whether regulators accept a composite age-related disease endpoint. Sarcopenia, frailty and Alzheimer prevention pathways show both feasibility and repeated endpoint failures. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Aging is universal and heterogeneous, making indication boundaries, comparator choice and benefit-risk thresholds difficult. Approving vague anti-aging claims could flood markets with ineffective products. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Regulators accept composite endpoint for pivotal trials",
+      "Benefit-risk is favorable in defined population",
+      "Post-marketing data confirm durability"
+    ],
+    "experiment": "Regulatory science program with endpoint qualification meetings, natural-history cohorts, patient-preference studies, pivotal randomized trials and post-marketing registries for long-term safety and real-world effectiveness. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Accepted primary endpoint",
+      "Clinically meaningful functional benefit",
+      "Long-term serious adverse events"
+    ],
+    "falsification": "Regulatory rejection of endpoints or failure to show meaningful benefit would falsify near-term approval feasibility for that indication.",
+    "risks": "Lowering standards could expose healthy people to harm and cost, while excessive rigidity could block useful prevention. Industry lobbying and hype require transparent evidence thresholds. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "Barzilai N et al., 2016, Cell Metabolism, Metformin as a Tool to Target Aging",
+      "Kennedy BK et al., 2014, Cell, Geroscience: linking aging to chronic disease",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing"
+    ]
+  },
+  {
+    "id": 185,
+    "slug": "surrogate-endpoint-qualification",
+    "title": "Surrogate Endpoint Qualification",
+    "domain": "Measurement and Regulatory Science",
+    "hypothesis": "A biomarker can serve as a surrogate for healthspan only if treatment effects on it reliably predict treatment effects on clinical outcomes.",
+    "mechanism": "Surrogates substitute for clinical endpoints when they lie on causal pathways and capture net benefit and harm. Qualification requires analytical validity, clinical validity and trial-level evidence that intervention-induced change predicts outcome change. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Blood pressure and LDL cholesterol are validated surrogates in specific contexts. Aging clocks and inflammatory markers predict risk observationally, but no aging biomarker has trial-level surrogacy for multimorbidity, disability or mortality across interventions. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "A marker may move through off-target pathways, improve while harm accumulates elsewhere, or reflect cell composition rather than aging. Accelerated approval surrogates in other fields sometimes fail confirmatory trials. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Marker change predicts outcome across trials",
+      "Effects are consistent across intervention classes",
+      "Harm signals are captured by marker panel"
+    ],
+    "experiment": "Meta-analytic qualification across multiple randomized trials and mechanisms, with individual-participant data, causal mediation analysis, prespecified thresholds and confirmatory clinical outcome trials. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Trial-level correlation of marker and outcome effects",
+      "Clinical event reduction",
+      "Serious harm detection"
+    ],
+    "falsification": "Weak trial-level association between marker change and clinical benefit would falsify surrogacy even if observational prediction is strong.",
+    "risks": "Premature surrogate approval can entrench ineffective or harmful products and discourage definitive trials. Biomarker monopolies and testing costs raise equity concerns. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Califf RM, 2017, Circulation, Biomarker Definitions and Their Applications",
+      "Moore TJ et al., 2020, JAMA Internal Medicine, Assessment of the Clinical Benefit of Cancer Drugs Receiving Accelerated Approval"
+    ]
+  },
+  {
+    "id": 186,
+    "slug": "decentralized-trials-older-adults",
+    "title": "Decentralized Trials in Older Adults",
+    "domain": "Measurement and Regulatory Science",
+    "hypothesis": "Decentralized trial designs will enroll more representative older adults without reducing data quality or safety monitoring.",
+    "mechanism": "Remote consent, home visits, wearables, local laboratories and telehealth reduce travel burden, a major barrier for frail, rural and caregiving participants. Digital phenotyping can capture real-world function continuously rather than only clinic snapshots. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "COVID-era and digital-biomarker research shows remote collection is feasible for many endpoints. Older adults remain underrepresented in trials, and device access, cognition, language and connectivity vary widely. Aging-specific decentralized efficacy trials are still limited. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Remote designs may select digitally literate participants, miss physical examination findings, and generate noisy wearable data. Privacy breaches and algorithm bias can undermine trust. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Enrollment diversity improves versus site-based trial",
+      "Missing data and protocol deviations do not increase",
+      "Safety events are detected as quickly"
+    ],
+    "experiment": "Randomized methods trial comparing decentralized, hybrid and site-based recruitment and follow-up within a geroscience study, stratified by rurality, income, cognition and digital access, with data-quality audits. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Representativeness of enrolled cohort",
+      "Endpoint completeness and accuracy",
+      "Time to safety-event detection"
+    ],
+    "falsification": "More diverse enrollment with materially worse data quality or delayed safety detection would falsify net advantage without hybrid safeguards.",
+    "risks": "Digital exclusion, surveillance concerns, data breaches and caregiver burden are central. Providing devices and support costs money but is necessary for equity. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Coravos A et al., 2019, npj Digital Medicine, Developing and adopting safe and effective digital biomarkers to improve patient outcomes",
+      "Newman AB et al., 2016, Journals of Gerontology Series A, Health and Function of Participants in the Lifestyle Interventions and Independence for Elders Pilot and Randomized Clinical Trial"
+    ]
+  },
+  {
+    "id": 187,
+    "slug": "biomarker-stratification-heterogeneity",
+    "title": "Biomarker Stratification and Heterogeneity",
+    "domain": "Measurement and Regulatory Science",
+    "hypothesis": "Stratifying aging trials by baseline biology will reveal responder subgroups that average treatment effects conceal.",
+    "mechanism": "Older adults differ in inflammation, senescence burden, metabolic state, genetics, comorbidity and medication exposure. Interventions targeting one hallmark should work best when that hallmark is active and downstream damage remains reversible. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Animal studies show strain, sex and diet modify longevity interventions. Human trials in diabetes, Alzheimer disease and frailty show heterogeneous responses, but validated predictive biomarkers for geroprotectors are lacking. Post-hoc subgroup claims frequently fail replication. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Stratification can become data dredging, shrink sample sizes and produce non-generalizable labels. Biomarkers may be prognostic without predicting differential treatment response. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Prespecified biomarker-by-treatment interaction replicates",
+      "Responder subgroup shows larger clinical benefit",
+      "Nonresponders avoid futile exposure"
+    ],
+    "experiment": "Biomarker-stratified randomized trial with locked assay and cutoff, powered interaction test, independent replication cohort and adaptive enrichment only under prespecified rules with alpha control. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Treatment-by-biomarker interaction",
+      "Clinical benefit in biomarker-positive group",
+      "Harm in biomarker-negative group"
+    ],
+    "falsification": "No replicated interaction despite adequate power would falsify predictive stratification for that biomarker and intervention.",
+    "risks": "Testing costs, false classification and denial of treatment to misclassified patients are risks. Genetic stratification must avoid ancestry-based inequities. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Belsky DW et al., 2015, Proceedings of the National Academy of Sciences, Quantification of biological aging in young adults",
+      "Lopez-Otin C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 188,
+    "slug": "longevity-equity-access",
+    "title": "Equity of Access to Longevity Interventions",
+    "domain": "Ethics, Equity and Society",
+    "hypothesis": "Without deliberate policy, effective healthspan interventions will widen socioeconomic gaps in healthy life expectancy.",
+    "mechanism": "Wealthier groups adopt preventive care, healthy environments and new technologies earlier, while poorer groups face higher exposure, less healthcare access and greater comorbidity. Pricing, patents, clinic location and digital requirements amplify diffusion gradients. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Human data consistently show large socioeconomic gaps in life expectancy and healthy years within countries. WHO ageing reports emphasize social determinants and functional ability. No proven longevity drug exists yet, so distribution effects are projected from analogous technologies. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Cheap generics, public health delivery or universal coverage could narrow gaps, as with some vaccines and essential medicines. Longer healthspan could also reduce care costs and benefit public systems if broadly shared. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear.",
+    "predictions": [
+      "Uptake correlates with income and education",
+      "Healthy life expectancy gap widens after introduction",
+      "Public provision reduces gradient"
+    ],
+    "experiment": "Prospective policy evaluation using rollout variation across regions, measuring uptake, healthy life expectancy, out-of-pocket cost and outcomes by income, race, sex, disability and rurality, with qualitative community input. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Healthy life expectancy gap",
+      "Intervention uptake by socioeconomic group",
+      "Catastrophic health expenditure"
+    ],
+    "falsification": "Equal uptake and narrowing healthy-life gaps under market rollout would falsify the default inequity prediction.",
+    "risks": "Research agendas may prioritize affluent consumers over diseases of poverty and disability. Ethical analysis must include global access, not only within-country distribution. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "World Health Organization, 2015, World Report on Ageing and Health",
+      "Daniels N, 1985, Just Health Care, Cambridge University Press",
+      "United Nations Department of Economic and Social Affairs, 2023, World Social Report 2023: Leaving No One Behind In An Ageing World"
+    ]
+  },
+  {
+    "id": 189,
+    "slug": "intergenerational-justice-longevity",
+    "title": "Intergenerational Justice and Longer Lives",
+    "domain": "Ethics, Equity and Society",
+    "hypothesis": "Extending healthy lifespan without reforming work, pensions and inheritance will increase intergenerational resource concentration.",
+    "mechanism": "Longer healthy lives can extend careers, asset accumulation and political incumbency, delaying housing, promotion and inheritance transfers to younger cohorts. Simultaneously, delayed disability could reduce dependency ratios and care burdens if healthspan truly expands. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Demographic research shows population aging strains pay-as-you-go pensions and care systems, while healthy aging can raise labor participation. No society has experienced radical lifespan extension, so projections depend on assumptions about fertility, productivity and policy. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Older people are not a homogeneous bloc, and ageism can frame longevity as burden. Productivity, automation and later retirement in good health could benefit all generations. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Wealth concentration by age increases",
+      "Youth housing and promotion access worsen",
+      "Healthy extension improves fiscal balance if retirement adapts"
+    ],
+    "experiment": "Scenario modeling linked to empirical cohort data on wealth, housing, labor and care, testing policy packages such as pension age indexing, inheritance taxation and lifelong education under varied healthspan gains. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Age-specific wealth share",
+      "Dependency and care ratios",
+      "Youth economic mobility"
+    ],
+    "falsification": "Broadly shared gains with stable youth mobility under unreformed institutions would falsify the concentration hypothesis.",
+    "risks": "Policies could penalize people who age in poor health or cannot work longer. Intergenerational framing must avoid pitting age groups against each other. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "United Nations Department of Economic and Social Affairs, 2023, World Social Report 2023: Leaving No One Behind In An Ageing World",
+      "World Health Organization, 2015, World Report on Ageing and Health",
+      "Temkin LS, 2022, Being Good in a World of Need, Oxford University Press"
+    ]
+  },
+  {
+    "id": 190,
+    "slug": "population-aging-society-adaptation",
+    "title": "Population Aging and Social Adaptation",
+    "domain": "Ethics, Equity and Society",
+    "hypothesis": "Societies that invest in functional ability, age-friendly environments and caregiver support will achieve better outcomes than those focused only on lifespan extension.",
+    "mechanism": "Health in old age depends on intrinsic capacity interacting with housing, transport, social connection, income security and healthcare. Interventions on environments can preserve independence even when diseases are present. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "WHO's healthy ageing framework and global reports document rising older populations and unmet care needs. Human trials and programs show exercise, fall prevention and integrated care can preserve function. Lifespan-extending drugs remain unproven. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Environmental programs may be underfunded, difficult to scale and less attractive to investors than patentable drugs. Functional gains may not reduce total care costs if people live longer with complex needs. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear.",
+    "predictions": [
+      "Age-friendly investment improves independence",
+      "Caregiver burden falls",
+      "Cost per healthy year compares favorably with drugs"
+    ],
+    "experiment": "Pragmatic cluster-randomized or stepped-wedge evaluation of integrated healthy-aging programs across municipalities, measuring independence, loneliness, hospital use, caregiver strain and equity of reach. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Years lived independently",
+      "Unmet care need",
+      "Caregiver burden and cost"
+    ],
+    "falsification": "No improvement in independence or caregiver outcomes despite faithful implementation would falsify the program model in that context.",
+    "risks": "Programs can become paternalistic or surveil older adults. Adaptation must respect autonomy, cultural preferences and disability rights rather than treating aging itself as failure. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "World Health Organization, 2015, World Report on Ageing and Health",
+      "United Nations Department of Economic and Social Affairs, 2023, World Social Report 2023: Leaving No One Behind In An Ageing World"
+    ]
+  },
+  {
+    "id": 191,
+    "slug": "disability-aging-healthspan-ethics",
+    "title": "Disability, Aging and Healthspan Ethics",
+    "domain": "Ethics, Equity and Society",
+    "hypothesis": "Healthspan research framed solely as eliminating disability will stigmatize disabled people and mismeasure outcomes that matter to them.",
+    "mechanism": "Aging and disability overlap but are not identical; many disabled people report good quality of life with appropriate support. Outcome measures prioritizing normal function can devalue adaptation, assistive technology and social participation. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Disability studies and WHO functioning frameworks distinguish impairment, activity and participation. Human aging trials often exclude disabled participants and rarely co-design endpoints. No evidence supports treating disabled lives as failed aging. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Some conditions causing disability involve pain or progressive loss that affected people strongly want treated. Rejecting cure-oriented research entirely could ignore those preferences. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Co-designed endpoints change trial conclusions",
+      "Disabled participants report different priorities than investigators",
+      "Inclusion improves generalizability"
+    ],
+    "experiment": "Participatory research program co-designing endpoints with older disabled people, then embedding those endpoints in trials and comparing conclusions, recruitment and retention against conventional functional composites. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Patient-prioritized quality of life",
+      "Participation and autonomy",
+      "Trial inclusion and retention"
+    ],
+    "falsification": "If co-designed endpoints never change interpretation or priorities align fully with conventional measures, the practical importance claim would be weakened.",
+    "risks": "Tokenistic involvement, inaccessible research procedures and cure-or-nothing rhetoric are risks. Consent and communication support must be funded, not assumed. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "World Health Organization, 2015, World Report on Ageing and Health",
+      "Daniels N, 1985, Just Health Care, Cambridge University Press"
+    ]
+  },
+  {
+    "id": 192,
+    "slug": "biomarker-discrimination-insurance-employment",
+    "title": "Biomarker Discrimination in Insurance and Employment",
+    "domain": "Ethics, Equity and Society",
+    "hypothesis": "Aging biomarkers will be used to discriminate in insurance or employment unless explicitly governed, even when predictive value is modest.",
+    "mechanism": "Biological age scores summarize risk in a single number attractive to underwriters and employers. Weak regulation, data brokerage and wearable data create pathways for adverse selection, pricing and hiring decisions based on inferred future decline. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Genetic discrimination concerns led to laws such as GINA in the United States, with gaps for life insurance and other domains. Human biomarker prediction is probabilistic and ancestry-sensitive. Documented aging-score discrimination is still emerging rather than widespread. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Insurers may argue risk classification is actuarially fair, and some biomarker use could reward prevention. Bans could shift proxies to less transparent variables. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Biological age affects premiums or hiring in audits",
+      "Effects persist after controlling legitimate risk factors",
+      "Governance reduces discriminatory use"
+    ],
+    "experiment": "Audit study and policy analysis using synthetic applications, regulatory review and cohort data to test whether aging scores influence pricing or employment decisions, with legal and community oversight. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Premium or hiring disparity by biomarker",
+      "Use of proxy variables",
+      "Complaints and enforcement outcomes"
+    ],
+    "falsification": "No detectable biomarker-based disparity under transparent auditing across markets would falsify the near-term discrimination prediction.",
+    "risks": "Privacy loss, chilling effects on testing and research participation, and racial or disability disparate impact are central. Consent for research must not become consent for underwriting. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "Hudson KL, 2011, New England Journal of Medicine, Genomics, Health Care, and Society",
+      "Horvath S, 2013, Genome Biology, DNA methylation age of human tissues and cell types"
+    ]
+  },
+  {
+    "id": 193,
+    "slug": "multi-hallmark-combination-therapy",
+    "title": "Multi-Hallmark Combination Therapy",
+    "domain": "Systems Integration Toward Homo Aeternus",
+    "hypothesis": "Combining interventions against independent aging hallmarks will produce additive or synergistic healthspan benefit exceeding single interventions.",
+    "mechanism": "Aging hallmarks interact: senescence drives inflammation, mitochondrial dysfunction amplifies proteostasis failure, and epigenetic drift alters repair. Rational combinations could break feedback loops, but also multiply toxicity and drug interactions. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Animal studies show some combinations outperform singles, while others show antagonism or harm. Human combination evidence in aging is essentially absent; oncology and cardiometabolic medicine show combinations can help when mechanisms and safety are well characterized. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Hallmarks may be downstream manifestations of fewer root causes, making combinations redundant. Older adults already face polypharmacy, so added agents may increase falls, interactions and burden. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Combination beats best single agent on function",
+      "Biomarkers across hallmarks move concordantly",
+      "Toxicity remains acceptable in older adults"
+    ],
+    "experiment": "Factorial randomized trial testing each component and combination against placebo, with pharmacokinetic interaction monitoring, geriatric assessment, deprescribing review and prespecified synergy analysis on clinical endpoints. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Composite function and multimorbidity",
+      "Hallmark biomarker panel",
+      "Serious adverse events and polypharmacy burden"
+    ],
+    "falsification": "No benefit beyond best single agent, or excess toxicity, would falsify the combination rationale for that regimen.",
+    "risks": "Drug interactions, cost, adherence burden and attributing harm are major challenges. Combination hype can bypass the need to prove each component works. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Lopez-Otin C et al., 2023, Cell, Hallmarks of aging: An expanding universe",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing",
+      "Kennedy BK et al., 2014, Cell, Geroscience: linking aging to chronic disease"
+    ]
+  },
+  {
+    "id": 194,
+    "slug": "digital-twins-aging-simulation",
+    "title": "Digital Twins of Aging",
+    "domain": "Systems Integration Toward Homo Aeternus",
+    "hypothesis": "Validated digital twins integrating longitudinal biomarkers will predict individual intervention responses better than population-average models.",
+    "mechanism": "Digital twins simulate organ and molecular networks using personal longitudinal data, updating predictions as measurements arrive. Mechanistic constraints plus machine learning could forecast trajectories and in-silico trial outcomes for specific interventions. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Digital twin concepts are advancing in cardiology and manufacturing, and aging biomarker cohorts enable prototype models. No digital twin is validated to predict human longevity intervention response or replace clinical trials. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Models may overfit biobank data, encode bias, and fail under interventions outside training distribution. Unmeasured social and environmental factors dominate many outcomes. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Twin predictions calibrate prospectively",
+      "Predicted responders benefit more in trials",
+      "Model updates improve accuracy over time"
+    ],
+    "experiment": "Prospective validation locking model versions before intervention trials, comparing twin-guided stratification against standard risk models, with external sites, fairness audits and decision-impact analysis. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Prediction calibration and discrimination",
+      "Responder enrichment in trials",
+      "Fairness across demographic groups"
+    ],
+    "falsification": "No prospective advantage over simpler models would falsify clinical utility of aging digital twins as implemented.",
+    "risks": "Privacy, data ownership, model opacity and false confidence are serious. Simulations must never be marketed as personal lifespan forecasts without validation. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "Bjornson K et al., 2020, Nature Biotechnology, Digital twins and the future of medicine",
+      "Belsky DW et al., 2015, Proceedings of the National Academy of Sciences, Quantification of biological aging in young adults"
+    ]
+  },
+  {
+    "id": 195,
+    "slug": "organ-replacement-xenotransplantation",
+    "title": "Organ Replacement and Xenotransplantation",
+    "domain": "Systems Integration Toward Homo Aeternus",
+    "hypothesis": "Genetically engineered pig organs can provide durable replacement for failing human organs without unacceptable rejection or infection.",
+    "mechanism": "CRISPR editing removes pig antigens and adds human complement and coagulation regulators, reducing hyperacute rejection. Immunosuppression, organ size matching and infection screening aim to sustain function in recipients with no human donor option. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Pig-to-human heart and kidney transplants in 2022 onward showed short-term function but recipients died within weeks to months from complex causes. Nonhuman primate studies show longer survival in some kidney models. Durable healthspan benefit is unproven. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Rejection, coagulopathy, porcine viruses and immunosuppression toxicity may limit durability. Success in terminal patients may not justify elective organ replacement for aging. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Graft function persists beyond one year",
+      "No porcine virus transmission",
+      "Survival exceeds waitlist controls"
+    ],
+    "experiment": "Carefully staged trials in patients without alternatives, with independent oversight, lifelong infection surveillance, standardized immunosuppression, and comparison to waitlist outcomes using target-trial methods. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Graft survival and function",
+      "Patient survival and quality of life",
+      "Zoonotic infection and rejection"
+    ],
+    "falsification": "Repeated early graft loss or virus transmission would falsify near-term clinical viability for that organ and protocol.",
+    "risks": "Animal welfare, zoonotic pandemic risk, consent under desperation and allocation equity require public governance. Organ replacement must not divert resources from prevention and human donation. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Griffith BP et al., 2022, New England Journal of Medicine, Genetically Modified Porcine-to-Human Cardiac Xenotransplantation",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing"
+    ]
+  },
+  {
+    "id": 196,
+    "slug": "bioprinted-artificial-organs",
+    "title": "Bioprinted and Artificial Organs",
+    "domain": "Systems Integration Toward Homo Aeternus",
+    "hypothesis": "Vascularized bioprinted tissues will replace simple organ functions in humans before whole complex organs become feasible.",
+    "mechanism": "Bioprinting deposits cells, hydrogels and sacrificial channels to create perfusable structures. Maturation in bioreactors, endothelialization and host integration are required for nutrient delivery, waste removal and durable function at human scale. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Animal studies show printed skin, cartilage, vascular grafts and partial liver or kidney constructs can function short term. Human use is limited to simpler tissues and devices; no bioprinted whole heart, liver or kidney sustains a patient. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Scaling to metabolically demanding organs faces vascular, innervation, immune and manufacturing reproducibility barriers. Artificial devices may outperform living constructs for some functions. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Printed tissue vascularizes and persists",
+      "Function exceeds acellular scaffold control",
+      "Manufacturing is reproducible across batches"
+    ],
+    "experiment": "Translational program moving from small-animal to large-animal orthotopic implants, with acellular and standard-care controls, quantitative perfusion imaging, durability follow-up and good-manufacturing-practice validation. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Tissue perfusion and survival",
+      "Organ-specific function",
+      "Infection, thrombosis and tumor formation"
+    ],
+    "falsification": "Failure to vascularize or maintain function at large-animal scale would falsify readiness for human organ replacement.",
+    "risks": "Cell sourcing, tumorigenicity, cost and hype around printed organs can mislead patients. Regulatory classification as device, biologic or combination product affects evidence standards. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Murphy SV and Atala A, 2014, Nature Biotechnology, 3D bioprinting of tissues and organs",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing"
+    ]
+  },
+  {
+    "id": 197,
+    "slug": "cryobiology-limits-vitrification",
+    "title": "Cryobiology Limits and Vitrification",
+    "domain": "Systems Integration Toward Homo Aeternus",
+    "hypothesis": "Current vitrification cannot preserve a whole human brain or body in a state demonstrably recoverable to life.",
+    "mechanism": "Vitrification uses high cryoprotectant concentrations and rapid cooling to avoid ice, but toxicity, thermal stress fractures, incomplete perfusion and warming devitrification damage tissues. Recovery requires repairing original disease, cryoinjury and information loss in neural circuits. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Small tissues, embryos and some organs can be cryopreserved successfully, and rabbit kidney vitrification with transplantation has been reported in research settings. No mammal has been revived after whole-body vitrification, and human cryonics outcomes are unknown. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Future molecular repair is speculative and cannot be tested on current patients. Structural preservation in electron micrographs does not prove memory or identity preservation. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Large organs recover function after vitrification and warming",
+      "Neural circuit information is preserved measurably",
+      "Cryoprotectant toxicity is reversible at scale"
+    ],
+    "experiment": "Large-animal organ vitrification studies with transplantation endpoints, blinded histology, electrophysiology and memory-circuit assays in brain slices, progressing only with demonstrated functional recovery. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Post-warming organ function",
+      "Ice formation and fracture rates",
+      "Neural connectivity preservation"
+    ],
+    "falsification": "Demonstrated revival of a large mammal with memory intact after vitrification would falsify the current-limits claim; continued functional failure supports it.",
+    "risks": "False hope, financial exploitation, legal status of preserved bodies and diversion from proven medicine are concerns. Consent must state recovery is unproven and may never occur. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "Fahy GM et al., 2004, Cryobiology, Cryoprotectant toxicity and cryoprotectant toxicity reduction: in search of molecular mechanisms",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing"
+    ]
+  },
+  {
+    "id": 198,
+    "slug": "spaceflight-aging-radiation",
+    "title": "Spaceflight Aging and Radiation",
+    "domain": "Systems Integration Toward Homo Aeternus",
+    "hypothesis": "Long-duration spaceflight accelerates aging-like decline through radiation, microgravity and circadian disruption, partially reversible after return.",
+    "mechanism": "Cosmic radiation causes DNA damage and senescence, microgravity unloads muscle and bone and shifts fluids, and isolation disrupts sleep and immunity. Countermeasures include exercise, shielding, nutrition and pharmacologic radioprotection under investigation. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "NASA Twins Study found gene-expression, telomere, cognitive and microbiome changes during a year in space, many reverting after return. Astronaut cohorts show bone, muscle, ocular and cardiovascular effects. Whether spaceflight accelerates fundamental aging or mimics it remains unresolved. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Astronauts are highly selected and few, missions differ, and many changes reverse. Earth aging analogs such as bed rest do not capture radiation or exploration-class exposures. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Biological age markers rise during mission",
+      "Function recovers incompletely after long missions",
+      "Countermeasures blunt marker and function changes"
+    ],
+    "experiment": "Prospective astronaut and analog studies with pre-registered biomarker panels, radiation dosimetry, bed-rest and Antarctic controls, countermeasure randomization where feasible and decade-long follow-up. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Bone, muscle and cardiovascular function",
+      "DNA damage and senescence markers",
+      "Cognition and ocular health"
+    ],
+    "falsification": "No persistent aging-marker or functional change beyond reversible adaptation would falsify accelerated-aging claims for tested missions.",
+    "risks": "Radiation cancer risk, mission pressure to underreport symptoms and extrapolation to commercial passengers are concerns. Countermeasure drugs must meet strict safety standards in healthy crew. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "B — human observational + animal causal",
+    "references": [
+      "Garrett-Bakelman FE et al., 2019, Science, The NASA Twins Study: A multidimensional analysis of a year-long human spaceflight",
+      "Lopez-Otin C et al., 2023, Cell, Hallmarks of aging: An expanding universe"
+    ]
+  },
+  {
+    "id": 199,
+    "slug": "partial-reprogramming-systems-safety",
+    "title": "Partial Reprogramming as a Systems Intervention",
+    "domain": "Systems Integration Toward Homo Aeternus",
+    "hypothesis": "Systemic partial reprogramming can rejuvenate multiple tissues simultaneously without increasing cancer or erasing identity.",
+    "mechanism": "Cyclic expression of Yamanaka factors remodels epigenetic marks, restores youthful gene expression and improves proteostasis across tissues. Safety depends on pulse duration, delivery specificity and avoiding pluripotency or dedifferentiation in stem-cell compartments. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Mouse studies report improved tissue function and lifespan in progeroid models, with later work in naturally aged mice showing benefits in some tissues. Human evidence is absent, and long-term cancer, fertility and identity effects are unresolved. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Epigenetic rejuvenation may be cosmetic at marker level, delivery reaches tissues unevenly, and reprogramming can promote tumors or disrupt specialized function. Mouse lifespan effects may reflect strain-specific pathology. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Multiple tissues show functional improvement",
+      "Cell identity markers remain stable",
+      "Cancer incidence does not increase"
+    ],
+    "experiment": "Naturally aged animal trial with inducible, tissue-tracked reprogramming, single-cell identity and mutation monitoring, blinded functional testing, both sexes and lifespan follow-up with necropsy. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Multisystem function",
+      "Epigenetic age and identity fidelity",
+      "Tumor incidence and mortality"
+    ],
+    "falsification": "Functional gains accompanied by identity loss or tumors, or marker change without function, would falsify safe systemic rejuvenation.",
+    "risks": "Cancer, germline effects, immune reactions and irreversible developmental disruption are paramount. First human use, if ever, requires local, reversible, tightly monitored designs. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "C — animal/cell causal",
+    "references": [
+      "Ocampo A et al., 2016, Cell, In Vivo Amelioration of Age-Associated Hallmarks by Partial Reprogramming",
+      "Takahashi K and Yamanaka S, 2006, Cell, Induction of pluripotent stem cells from mouse embryonic and adult fibroblast cultures by defined factors",
+      "Sen P et al., 2016, Molecular Cell, Epigenetic Mechanisms of Longevity and Aging"
+    ]
+  },
+  {
+    "id": 200,
+    "slug": "homo-aeternus-research-horizon",
+    "title": "Homo Aeternus as a Research Horizon",
+    "domain": "Systems Integration Toward Homo Aeternus",
+    "hypothesis": "Homo Aeternus is best defined not as immortality but as a measurable state of sustained health, function and adaptability across an extended lifespan.",
+    "mechanism": "Integrating hallmark biology, prevention, regenerative medicine, environmental design and social policy could compress morbidity and extend healthy years. Systems feedback among metabolism, immunity, brain, vasculature and behavior determines whether gains compound or plateau. This mechanism predicts measurable intermediate changes before clinical outcomes, allowing target-engagement tests rather than reliance on lifespan claims alone. Effects likely depend on timing, baseline state, sex, comorbidity and tissue context, so uniform responses across all older adults should not be assumed.",
+    "evidence": "Human life expectancy rose through sanitation, nutrition, vaccines and medicine, while healthy life expectancy gaps persist. Animal interventions extend lifespan in controlled settings, but no intervention or combination is proven to radically extend human healthspan or lifespan. Distinguishing human causal evidence from animal and cell findings is essential, because translation has repeatedly failed when surrogate or model effects were overgeneralized. Replication, prespecification and clinically meaningful endpoints remain the decisive tests for moving this hypothesis toward practice.",
+    "counterevidence": "Biological trade-offs, evolutionary constraints, social inequity and unknown long-term harms may impose ceilings. Framing a new species risks hype, eugenic associations and neglect of present aging populations. Alternative explanations and boundary conditions must be tested directly, not treated as minor caveats after positive headline results appear. Heterogeneity may hide benefit or harm in subgroups, requiring prespecified analyses rather than selective reporting of favorable strata.",
+    "predictions": [
+      "Healthy years increase faster than total years",
+      "Multimorbidity onset is delayed across populations",
+      "Gains are equitably distributed"
+    ],
+    "experiment": "International research program harmonizing cohorts, trials, biomarker qualification, ethics oversight and policy evaluation, with public dashboards for healthy life expectancy, equity, safety and replication before any species-level claim. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection. Blinded adjudication, adherence measurement and sensitivity analyses for missing data and competing risks are required for credible inference. Analysis plans, stopping rules, data sharing and replication cohorts should be registered before enrollment, with patient representatives involved in outcome selection.",
+    "endpoints": [
+      "Healthy life expectancy",
+      "Age at multimorbidity and disability",
+      "Equity gap in healthy years"
+    ],
+    "falsification": "Failure to delay multimorbidity or disability at population scale despite interventions would falsify progress toward the defined horizon.",
+    "risks": "Immortality marketing, eugenics, resource diversion and false certainty are major risks. The horizon must remain a research program accountable to evidence, consent and justice. Transparent consent must state what is proven, what is speculative, and what alternatives exist, especially when participants are healthy or desperate for treatment.",
+    "evidence_grade": "D — early/speculative",
+    "references": [
+      "Lopez-Otin C et al., 2023, Cell, Hallmarks of aging: An expanding universe",
+      "World Health Organization, 2015, World Report on Ageing and Health",
+      "Campisi J et al., 2019, Nature, From discoveries in ageing research to therapeutics for healthy ageing"
+    ]
+  }
+]

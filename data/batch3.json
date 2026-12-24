@@ -1,0 +1,1162 @@
+[
+ {
+  "id": 81,
+  "slug": "proteasome-capacity-decline",
+  "title": "Proteasome capacity decline drives proteotoxic aging",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Age-related loss of 26S proteasome activity in post-mitotic tissues causally increases ubiquitinated protein burden and functional decline, and restoring activity toward young levels will reduce that burden.",
+  "mechanism": "Proteasomes degrade ubiquitinated, short-lived and misfolded proteins. Aging, oxidative modification of subunits, and reduced assembly can lower peptidase activity, causing substrates and aggregates to accumulate, sequester chaperones, and impair signalling, synaptic function and muscle proteostasis. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "In cell and animal models, proteasome inhibition accelerates aggregate accumulation and dysfunction, whereas genetic enhancement of proteasome subunits or assembly factors extends lifespan or stress resistance in yeast, worms and flies. Human evidence is mainly observational: proteasome activity and subunit expression differ with age and disease in blood, muscle and brain, without causal intervention trials. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Proteasome activity does not decline uniformly across tissues or assays, and compensatory upregulation occurs in some long-lived models. Increased degradation could also remove needed regulatory proteins, so association with aggregates may reflect upstream oxidative damage rather than primary proteasome failure. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Tissues with lowest proteasome flux show earliest aggregate and functional loss",
+   "Restoring activity lowers ubiquitinated substrates before improving function",
+   "Benefit is largest in post-mitotic, high-protein-turnover cells"
+  ],
+  "experiment": "Use aged mice with inducible, tissue-specific enhancement of proteasome assembly versus inactive construct, randomised and blinded, with young and aged controls. Measure proteasome flux with activity-based probes, aggregate load, tissue function and survival. Include dose-response and washout arms to test reversibility. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "26S proteasome flux",
+   "Ubiquitinated aggregate burden",
+   "Tissue-specific functional performance"
+  ],
+  "falsification": "If verified restoration of proteasome flux does not reduce substrate burden or improve function versus control, the causal hypothesis is falsified for that tissue.",
+  "risks": "Excess proteolysis may deplete tumour suppressors, alter antigen presentation, disturb cell-cycle control and promote cancer or immune dysregulation. Systemic activators require tissue targeting, dose limits and long-term safety monitoring. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "López-Otín et al., 2023, Cell, Hallmarks of aging: An expanding universe",
+   "Tomaru et al., 2012, EMBO Journal, Decreased proteasomal activity causes age-related phenotypes and promotes the development of metabolic abnormalities",
+   "Chondrogianni et al., 2015, Ageing Research Reviews, Anti-ageing and rejuvenation effects of proteasome activation"
+  ]
+ },
+ {
+  "id": 82,
+  "slug": "autophagy-flux-not-static-markers",
+  "title": "Autophagy flux, not static LC3 levels, predicts tissue aging",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Declining autophagic flux with age causally impairs clearance of damaged organelles and aggregates, whereas static LC3-II abundance alone will not predict benefit from autophagy-inducing interventions.",
+  "mechanism": "Autophagy sequesters cytoplasmic cargo in autophagosomes for lysosomal degradation. Flux requires initiation, cargo recognition, fusion and lysosomal acidification. If lysosomes fail, autophagosomes accumulate despite high LC3-II, creating a misleading appearance of increased autophagy while clearance falls. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "ATG5 or ATG7 disruption in mice causes aggregate accumulation and tissue degeneration; restoring autophagy in aged models improves proteostasis and some functions. Human studies largely measure static markers in blood or muscle and show inconsistent age associations, because flux cannot be inferred without lysosomal blockade or tandem reporters. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Some aged tissues upregulate autophagy as compensation, and excessive autophagy can cause cell death or support established tumours. Marker changes after exercise, fasting or drugs do not prove increased completed degradation in relevant human tissues. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Tandem-reporter flux declines earlier than static LC3-II rises",
+   "Interventions improving flux reduce cargo; those only raising LC3-II do not",
+   "Flux measures predict function better than transcript signatures"
+  ],
+  "experiment": "Compare aged animals receiving an autophagy inducer, lysosomal inhibitor controls, and vehicle, using tandem fluorescent reporters and cargo clearance assays. In human cells, measure flux with and without lysosomal blockade under blinded conditions. Pre-register flux as primary endpoint. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Completed autophagic flux",
+   "Cargo and aggregate clearance",
+   "Cell or tissue function"
+  ],
+  "falsification": "If flux does not decline with age, or increasing verified flux fails to clear cargo and improve function, the hypothesis is rejected.",
+  "risks": "Chronic autophagy induction may impair immunity, promote tumour survival, cause muscle wasting or interact with infection. Interventions need tissue, timing and cancer-risk stratification. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Mizushima & Levine, 2020, Nature Cell Biology, Autophagy in human diseases",
+   "Rubinsztein et al., 2011, Nature Reviews Molecular Cell Biology, Autophagy and aging",
+   "Klionsky et al., 2021, Autophagy, Guidelines for the use and interpretation of assays for monitoring autophagy"
+  ]
+ },
+ {
+  "id": 83,
+  "slug": "pink1-parkin-mitophagy-failure-proteostasis",
+  "title": "Impaired PINK1–Parkin mitophagy accumulates dysfunctional mitochondria",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Age-related impairment of PINK1–Parkin mitophagy causally increases depolarised mitochondria, reactive oxygen species and tissue dysfunction, and selective mitophagy restoration will reverse these phenotypes.",
+  "mechanism": "When mitochondria depolarise, PINK1 stabilises on the outer membrane and recruits Parkin, which ubiquitinates outer-membrane proteins and triggers autophagic removal. Failure leaves respiratory-deficient mitochondria that leak oxidants, release mitochondrial DNA and amplify inflammation and energy failure. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "PINK1 or Parkin mutations cause early-onset Parkinson disease in humans, and fly and mouse models show mitochondrial accumulation and neurodegeneration. Mitophagy reporters in aged animals show tissue-specific decline, and enhancing mitophagy pathways improves some phenotypes in model organisms. Direct causal evidence in normal human aging remains limited. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Parkin-independent mitophagy pathways can compensate, and PINK1–Parkin may be more important under acute damage than basal aging. Reporter signals vary by tissue, and forcing mitochondrial removal could worsen energy supply if biogenesis does not match clearance. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Depolarised mitochondria accumulate where mitophagy flux is lowest",
+   "Restoring mitophagy lowers mitochondrial ROS and mtDNA release",
+   "Combined mitophagy plus biogenesis outperforms either alone"
+  ],
+  "experiment": "Use aged mice with mitophagy reporters and inducible Parkin-pathway enhancement versus catalytically inactive control. Quantify mitophagy flux, respiration, mtDNA damage, inflammation and function, blinded to genotype and treatment, with mitochondrial biogenesis measured concurrently. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Mitophagy flux",
+   "Mitochondrial respiration and ROS",
+   "Tissue function"
+  ],
+  "falsification": "If mitophagy flux is unchanged with age or its restoration does not reduce dysfunctional mitochondria and improve function, the hypothesis is falsified.",
+  "risks": "Excess mitophagy may deplete mitochondria, impair exercise capacity and harm high-energy tissues. Pathway activation could affect immunity and tumour metabolism, requiring targeted delivery. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Pickrell & Youle, 2015, Neuron, The roles of PINK1, parkin, and mitochondrial fidelity in Parkinson's disease",
+   "Sun et al., 2015, Cell Metabolism, Measuring in vivo mitophagy",
+   "Fang et al., 2019, Nature Neuroscience, Mitophagy inhibits amyloid-beta and tau pathology and reverses cognitive deficits in models of Alzheimer's disease"
+  ]
+ },
+ {
+  "id": 84,
+  "slug": "hsf1-chaperone-reserve",
+  "title": "Loss of HSF1 chaperone reserve limits proteotoxic stress tolerance",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Age-related attenuation of HSF1-mediated heat-shock response causally reduces chaperone reserve, increasing protein misfolding after stress, and restoring HSF1 responsiveness will improve proteostasis without chronic overactivation.",
+  "mechanism": "HSF1 activates heat-shock proteins such as HSP70 and small HSPs that refold proteins, prevent aggregation and route clients to degradation. With age, HSF1 activation, chromatin accessibility or feedback control may weaken, leaving cells unable to mount sufficient chaperone capacity during proteotoxic stress. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "In worms and flies, HSF1 activity influences lifespan and proteotoxicity, and chaperone overexpression can suppress aggregation models. Human cells show variable heat-shock responses with donor age and disease, but causal human aging trials targeting HSF1 are absent, and cancer cells often exploit HSF1. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "HSF1 also drives a pro-survival programme in cancer and may promote tumour growth. Some aged cells retain robust responses, and chronic chaperone induction can disturb signalling, immunity and protein degradation balance. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Stressed aged cells induce HSPs more slowly than young cells",
+   "Transient HSF1 priming reduces aggregates after proteotoxic challenge",
+   "Benefit disappears when HSP70 induction is blocked"
+  ],
+  "experiment": "Expose young and aged human primary cells and aged mice to controlled proteotoxic stress, with transient HSF1 activation versus vehicle and HSF1 knockdown controls. Measure HSP induction kinetics, aggregate clearance, viability and tissue function, with tumour surveillance in animals. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "HSF1 transcriptional response",
+   "Aggregate clearance after stress",
+   "Cell survival and tissue function"
+  ],
+  "falsification": "If aged cells show intact HSF1 responses or restoring them does not improve aggregate handling, the hypothesis is rejected.",
+  "risks": "HSF1 activation may support occult cancers, alter immunity and cause fever-like or metabolic effects. Pulsed, tissue-restricted dosing and cancer exclusion would be essential in any translation. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Morimoto, 2008, Cold Spring Harbor Symposia on Quantitative Biology, Proteotoxic stress and inducible chaperone networks in neurodegenerative disease and aging",
+   "Hsu et al., 2003, Science, Regulation of aging and age-related disease by DAF-16 and heat-shock factor",
+   "Dai et al., 2007, Cell, Heat shock factor 1 is a powerful multifaceted modifier of carcinogenesis"
+  ]
+ },
+ {
+  "id": 85,
+  "slug": "er-unfolded-protein-response",
+  "title": "Chronic ER unfolded protein response converts adaptation into aging damage",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Sustained endoplasmic reticulum stress with maladaptive unfolded protein response signalling causally contributes to metabolic and secretory-cell aging, while restoring adaptive chaperone capacity will improve function.",
+  "mechanism": "The ER folds secretory and membrane proteins. PERK, IRE1 and ATF6 branches initially increase chaperones and reduce translation, but chronic activation induces CHOP, inflammation, insulin resistance and apoptosis. Aging secretory cells face high load with declining folding and ER-associated degradation capacity. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Animal models of ER stress show diabetes, neurodegeneration and accelerated phenotypes; chemical chaperones or branch modulation improve some outcomes. Human evidence links ER stress markers to obesity, diabetes and neurodegeneration observationally, but selective causal manipulation in human aging is lacking. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "UPR branches can be protective, and inhibiting them may worsen protein folding. Marker elevation may be consequence rather than cause of disease, and systemic ER-stress drugs have broad off-target effects. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Maladaptive PERK–CHOP signalling rises before secretory failure",
+   "Adaptive ATF6/XBP1 support improves folding without CHOP induction",
+   "Branch-specific effects differ by tissue and disease stage"
+  ],
+  "experiment": "Use aged secretory-cell models and mice with branch-specific inducible modulation versus inactive controls. Measure ER folding load, UPR branch activity, insulin or secretory function, inflammation and survival, blinded, with dose and timing varied to separate adaptation from chronic stress. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "ER folding capacity",
+   "UPR branch activity",
+   "Secretory tissue function"
+  ],
+  "falsification": "If normalising maladaptive UPR signalling does not improve folding or function, or worsens them, the causal claim is falsified.",
+  "risks": "Manipulating UPR may impair antibody production, pancreatic function, liver metabolism and tumour surveillance. Branch and tissue specificity are critical to avoid disabling essential stress responses. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Hetz & Papa, 2018, Molecular Cell, The unfolded protein response and cell fate control",
+   "Walter & Ron, 2011, Science, The unfolded protein response: from stress pathway to homeostatic regulation",
+   "Özcan et al., 2006, Science, Chemical chaperones reduce ER stress and restore glucose homeostasis in a mouse model of type 2 diabetes"
+  ]
+ },
+ {
+  "id": 86,
+  "slug": "lysosomal-acidification-tfeb",
+  "title": "Lysosomal de-acidification is a bottleneck for autophagy in aging",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Loss of lysosomal acidification with age causally limits autophagic degradation, and restoring lysosomal pH or TFEB-driven lysosomal biogenesis will increase flux and reduce aggregate burden.",
+  "mechanism": "Lysosomal hydrolases require acidic pH maintained by V-ATPase. Aging, lipid accumulation and membrane damage can raise pH, impair cathepsins and block autophagosome clearance. TFEB coordinates lysosomal biogenesis and autophagy genes, potentially restoring degradative capacity if acidification is corrected. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Cells from aged or disease models show lysosomal alkalinisation and impaired degradation; re-acidification improves clearance in several systems. TFEB activation enhances autophagy-lysosome function in animal disease models. Human aging evidence is mostly cellular and observational, without trials proving functional benefit. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "TFEB activation also increases autophagosome formation, which could worsen congestion if fusion or acidification remains defective. Lysosomal pH measurements are technically sensitive, and some tissues maintain acidity despite age. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Lysosomal pH rises before aggregate accumulation",
+   "Re-acidification restores cathepsin activity and flux",
+   "TFEB benefit requires intact V-ATPase function"
+  ],
+  "experiment": "Measure lysosomal pH with ratiometric probes in young and aged cells and tissues, then randomise to re-acidification, TFEB activation, combined treatment or vehicle. Include V-ATPase inhibition controls and blinded flux, aggregate and function assays. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Lysosomal pH and cathepsin activity",
+   "Autophagic flux",
+   "Aggregate burden and function"
+  ],
+  "falsification": "If lysosomal pH is preserved with age or correcting it does not restore flux and function, the hypothesis is rejected.",
+  "risks": "Altering lysosomes may affect pathogen killing, antigen presentation, bone resorption and drug metabolism. TFEB activation could support tumour growth or cause tissue-specific toxicity. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Colacurcio & Nixon, 2016, Ageing Research Reviews, Disorders of lysosomal acidification—the emerging role of v-ATPase in aging and neurodegenerative diseases",
+   "Settembre et al., 2011, Science, TFEB links autophagy to lysosomal biogenesis",
+   "Coffey et al., 2014, Autophagy, Lysosome heterogeneity: taking shape"
+  ]
+ },
+ {
+  "id": 87,
+  "slug": "protein-aggregation-phase-separation",
+  "title": "Aberrant biomolecular condensates seed age-related protein aggregation",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Age-related changes in biomolecular condensate dynamics causally promote pathological protein aggregation, and restoring condensate reversibility will reduce aggregate seeding without disrupting normal RNA granules.",
+  "mechanism": "Proteins such as TDP-43, FUS and tau participate in dynamic liquid-like condensates. Mutations, stress, RNA loss or post-translational modifications can harden condensates into amyloid-like assemblies, sequestering essential factors and seeding further aggregation in neurons and other long-lived cells. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Cell studies show stress granules and RNA-binding proteins can transition toward pathological aggregates, and human pathology links TDP-43 and tau aggregates to neurodegeneration. Animal models support seeding and propagation. Whether normal condensate aging initiates sporadic human disease remains unproven. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Condensates are essential for normal cell physiology, and aggregates may be protective sequestration rather than toxic species. In vitro phase separation often uses non-physiological concentrations, limiting direct extrapolation to human aging. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Aged cells form less reversible condensates after stress",
+   "Hardened condensates seed aggregation in recipient cells",
+   "Restoring reversibility lowers seeding and toxicity"
+  ],
+  "experiment": "Use human neurons derived from young and aged donors, with live imaging of condensate dynamics, stress-washout recovery, seeding assays and viability. Compare condensate-modulating interventions with inactive analogues and genetic controls, blinded and replicated across donor lines. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Condensate reversibility",
+   "Aggregate seeding activity",
+   "Neuronal survival and function"
+  ],
+  "falsification": "If condensate dynamics do not change with age or restoring reversibility does not reduce seeding and toxicity, the hypothesis is falsified.",
+  "risks": "Disrupting condensates may impair transcription, RNA processing, stress responses and synaptic function. Interventions must distinguish pathological assemblies from physiological granules. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "D — early/speculative",
+  "references": [
+   "Alberti & Dormann, 2019, Annual Review of Genetics, Liquid-liquid phase separation in disease",
+   "Molliex et al., 2015, Cell, Phase separation by low complexity domains promotes stress granule assembly and drives pathological fibrillization",
+   "Patel et al., 2015, Cell, A liquid-to-solid phase transition of the ALS protein FUS accelerated by disease mutation"
+  ]
+ },
+ {
+  "id": 88,
+  "slug": "spermidine-autophagy",
+  "title": "Spermidine restores autophagy and proteostasis in aged tissues",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Declining spermidine availability contributes to reduced autophagy with age, and spermidine supplementation that raises tissue levels will increase autophagic flux and improve age-related function.",
+  "mechanism": "Spermidine is a polyamine involved in translation, chromatin regulation and autophagy induction, partly through inhibition of acetyltransferases and effects on eIF5A hypusination. Age-related declines in polyamine metabolism may reduce autophagy and mitochondrial quality control in heart, brain and immune cells. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Spermidine extends lifespan or healthspan in yeast, worms, flies and mice and improves cardiovascular and cognitive phenotypes in some models. Human dietary intake is observationally associated with mortality outcomes, and small trials show feasibility and some cognitive signals, but definitive causal aging trials are lacking. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Human evidence is confounded by diet quality, and supplementation may not raise relevant tissue levels or flux. Effects vary by dose, sex, microbiome and baseline polyamine status, and cancer cells also use polyamines. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Supplementation raises tissue spermidine and verified autophagic flux",
+   "Benefits are abolished when autophagy genes are disabled",
+   "Low baseline spermidine predicts larger response"
+  ],
+  "experiment": "Randomise aged mice and, separately, older adults in a placebo-controlled trial measuring blood and accessible tissue spermidine, autophagic flux in cells, cardiac, cognitive and immune endpoints. Pre-register dose, duration, dietary controls and cancer safety monitoring. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Tissue spermidine and autophagic flux",
+   "Cardiac or cognitive function",
+   "Adverse events including cancer signals"
+  ],
+  "falsification": "If spermidine raises levels without increasing flux or improving function versus placebo, the hypothesis is falsified for that dose and population.",
+  "risks": "Polyamines may support tumour growth, alter blood pressure or interact with medicines. Long-term supplementation in older adults requires cancer and metabolic safety data. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Eisenberg et al., 2016, Nature Medicine, Cardioprotection and lifespan extension by the natural polyamine spermidine",
+   "Madeo et al., 2018, Science, Spermidine in health and disease",
+   "Wirth et al., 2019, Cortex, The effect of spermidine on memory performance in older adults at risk for dementia"
+  ]
+ },
+ {
+  "id": 89,
+  "slug": "mtor-proteostasis-balance",
+  "title": "Partial mTOR inhibition rebalances proteostasis without disabling growth",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Partial, intermittent mTORC1 inhibition in aging will increase autophagy and reduce proteotoxic burden while preserving muscle, immunity and wound healing better than continuous strong inhibition.",
+  "mechanism": "mTORC1 senses nutrients and promotes protein synthesis while suppressing autophagy initiation. Chronic hyperactivity may increase translation load and reduce clearance. Partial inhibition could rebalance synthesis and degradation, but complete suppression impairs growth, immune responses and tissue repair. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Rapamycin extends lifespan in mice, including when started late in life, and improves some age-related phenotypes. Human trials show immune and vaccine-response effects at low doses, but also mouth ulcers, metabolic changes and infection concerns. No human trial proves lifespan or broad healthspan extension. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Rapamycin effects are tissue-, sex-, dose- and schedule-dependent, and autophagy may not be the sole mechanism. Benefits in mice may reflect cancer suppression rather than slowed aging, and chronic use can worsen glucose tolerance. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Intermittent dosing increases flux with less immune suppression",
+   "Proteotoxic burden falls before functional improvement",
+   "Muscle protein synthesis recovers between doses"
+  ],
+  "experiment": "Randomise aged animals to intermittent, continuous or vehicle regimens with matched exposure, measuring mTOR signalling, autophagic flux, muscle mass, immunity, wound healing, cancer and survival. Human studies should use placebo control and pre-specified safety stopping rules. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Autophagic flux and aggregate burden",
+   "Muscle, immune and wound-healing function",
+   "Metabolic and infection adverse events"
+  ],
+  "falsification": "If intermittent inhibition does not improve proteostasis or preserves function no better than continuous inhibition, the hypothesis is rejected.",
+  "risks": "mTOR inhibition can cause immunosuppression, dyslipidaemia, hyperglycaemia, mouth ulcers and impaired healing. Use in healthy older adults requires rigorous risk-benefit evidence. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Harrison et al., 2009, Nature, Rapamycin fed late in life extends lifespan in genetically heterogeneous mice",
+   "Mannick et al., 2014, Science Translational Medicine, mTOR inhibition improves immune function in the elderly",
+   "Johnson et al., 2013, Nature, mTOR is a key modulator of ageing and age-related disease"
+  ]
+ },
+ {
+  "id": 90,
+  "slug": "exercise-autophagy-human",
+  "title": "Exercise-induced autophagy mediates part of human muscle rejuvenation",
+  "domain": "Proteostasis & Autophagy",
+  "hypothesis": "Regular exercise improves aged human muscle partly by increasing autophagic and mitophagic flux, and blocking this flux in model systems will attenuate exercise benefits on mitochondrial quality.",
+  "mechanism": "Exercise activates AMPK and calcium signalling, inhibits mTOR transiently, and stimulates autophagy and mitophagy to remove damaged mitochondria and proteins. Repeated bouts may remodel muscle proteostasis, improve insulin sensitivity and reduce inflammation in aging muscle. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Animal studies show exercise induces autophagy and that autophagy-deficient muscle adapts poorly. Human studies show changes in autophagy-related proteins after acute or chronic exercise, but flux is rarely measured directly, so mediation in humans remains inferential rather than proven. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Exercise benefits many systems simultaneously, making autophagy-specific attribution difficult. Marker changes may reflect damage or remodelling rather than improved clearance, and excessive exercise can cause injury in frail older adults. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Training increases verified muscle autophagic flux",
+   "Flux increase predicts mitochondrial quality improvement",
+   "Autophagy blockade attenuates exercise adaptation in animals"
+  ],
+  "experiment": "Randomise older adults to supervised exercise or attention control with muscle biopsies before and after training, measuring flux ex vivo with lysosomal blockade, mitochondrial respiration and strength. Parallel animal experiments test autophagy blockade under matched exercise load. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Muscle autophagic and mitophagic flux",
+   "Mitochondrial respiration",
+   "Strength and physical performance"
+  ],
+  "falsification": "If training improves function without increasing flux, or flux blockade does not attenuate animal adaptation, mediation is falsified.",
+  "risks": "Exercise prescription must account for cardiovascular risk, falls, joint disease and frailty. Biopsy studies carry pain, bleeding and infection risks requiring consent and monitoring. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "He et al., 2012, Nature, Exercise-induced BCL2-regulated autophagy is required for muscle glucose homeostasis",
+   "Lira et al., 2013, Cell Metabolism, Autophagy is required for exercise training-induced skeletal muscle adaptation and mitochondrial biogenesis",
+   "Schwalm et al., 2015, Journal of Physiology, Activation of autophagy in human skeletal muscle is dependent on exercise intensity and AMPK activation"
+  ]
+ },
+ {
+  "id": 91,
+  "slug": "double-strand-break-accumulation",
+  "title": "Persistent DNA double-strand breaks drive senescence and tissue aging",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "Accumulation of unrepaired DNA double-strand breaks with age causally drives cellular senescence, inflammation and stem-cell dysfunction, and enhancing faithful repair will reduce these phenotypes.",
+  "mechanism": "Double-strand breaks arise from replication stress, oxidants, radiation and topoisomerase activity. Persistent breaks activate ATM, p53 and p21, causing senescence or apoptosis. In stem cells, this depletes regenerative capacity; senescent cells secrete inflammatory factors that damage neighbouring tissue. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Human progeroid syndromes with defective break repair show premature aging features. Mouse models with repair defects develop senescence and tissue degeneration, while reducing damage or senescent burden improves some phenotypes. Direct quantification of break burden in normal human aging tissues remains technically difficult. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Break markers such as gamma-H2AX also reflect replication stress and chromatin changes, not only unrepaired breaks. Enhancing repair could allow damaged or premalignant cells to survive, increasing cancer risk. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Persistent break foci predict senescence in aged stem cells",
+   "Faithful repair enhancement lowers senescence and inflammation",
+   "Benefit requires intact p53 surveillance"
+  ],
+  "experiment": "Use aged mice with inducible, tissue-specific modulation of break repair versus inactive control, measuring break foci by orthogonal assays, mutation burden, senescence, stem-cell function and cancer incidence. Include young controls and blinded histopathology. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Persistent double-strand break burden",
+   "Senescence and inflammatory markers",
+   "Stem-cell function and cancer incidence"
+  ],
+  "falsification": "If reducing persistent breaks does not reduce senescence or improve tissue function, the causal hypothesis is falsified.",
+  "risks": "Repair enhancement may preserve mutated cells, promote cancer or alter immunity. Any intervention requires long-term tumour monitoring and tissue restriction. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "d'Adda di Fagagna, 2008, Nature Reviews Cancer, Living on a break: cellular senescence as a DNA-damage response",
+   "López-Otín et al., 2013, Cell, The hallmarks of aging",
+   "Rodier et al., 2009, Nature Cell Biology, Persistent DNA damage signalling triggers senescence-associated inflammatory cytokine secretion"
+  ]
+ },
+ {
+  "id": 92,
+  "slug": "base-excision-repair-decline",
+  "title": "Declining base excision repair increases oxidative mutation burden",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "Age-related decline in base excision repair causally increases oxidative DNA lesions and mutations in long-lived cells, and restoring repair capacity will lower lesion burden without increasing strand breaks.",
+  "mechanism": "Oxidative metabolism generates lesions such as 8-oxoguanine. Base excision repair removes damaged bases through glycosylases, AP endonuclease, polymerase beta and ligase. Imbalanced repair can leave abasic sites or single-strand breaks, while insufficient repair permits mutagenic mispairing during replication. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Repair-deficient mice and cells accumulate oxidative lesions and show tissue dysfunction or cancer predisposition. Human studies report age-associated changes in repair capacity and lesion levels, but assays vary and causal intervention evidence in normal aging is absent. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Lesion measurements are prone to oxidation artefacts during sample preparation. Some repair enzymes have signalling roles, and overexpression of one component may create toxic intermediates if downstream steps are limiting. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Oxidative lesions rise where BER capacity is lowest",
+   "Balanced BER restoration lowers lesions and mutations",
+   "Single-enzyme overexpression without downstream support increases breaks"
+  ],
+  "experiment": "Measure BER capacity and lesions with artefact-controlled mass spectrometry in young and aged tissues. Randomise aged animals to balanced repair enhancement, single-enzyme enhancement or control, assessing lesions, strand breaks, mutations by duplex sequencing and tissue function. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Oxidative DNA lesion burden",
+   "BER capacity and strand breaks",
+   "Somatic mutation frequency"
+  ],
+  "falsification": "If BER capacity does not decline or restoring it does not lower lesions and mutations, the hypothesis is rejected.",
+  "risks": "Altering repair may increase strand breaks, cancer or cell death if pathway balance is disturbed. Interventions need mutation and tumour endpoints, not lesion markers alone. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Krokan & Bjørås, 2013, Cold Spring Harbor Perspectives in Biology, Base excision repair",
+   "Frosina et al., 1996, Journal of Biological Chemistry, Two pathways for base excision repair in mammalian cells",
+   "Sampath et al., 2012, PLoS Genetics, 8-Oxoguanine DNA glycosylase (OGG1) deficiency increases susceptibility to obesity and metabolic dysfunction"
+  ]
+ },
+ {
+  "id": 93,
+  "slug": "transcription-coupled-repair",
+  "title": "Transcription-coupled repair failure accelerates aging in active genes",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "Declining transcription-coupled nucleotide excision repair with age causally stalls transcription in long, active genes, contributing to neuronal and stem-cell dysfunction.",
+  "mechanism": "Bulky DNA lesions block RNA polymerase II. Transcription-coupled repair, involving CSA, CSB and UVSSA, removes lesions from transcribed strands and restarts transcription. Failure causes persistent polymerase stalling, R-loops, senescence and loss of expression from long genes essential to neurons. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Cockayne syndrome mutations in CSA or CSB cause progeroid features, neurodegeneration and photosensitivity in humans. Mouse models show transcription stress and premature aging phenotypes. Evidence that milder decline drives normal human aging is suggestive but not yet causal. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Progeroid syndromes involve developmental and systemic defects beyond normal aging. Global nucleotide excision repair may compensate in some tissues, and transcription changes with age have many causes besides lesion stalling. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Lesions persist longer on transcribed strands in aged cells",
+   "Long active genes show disproportionate expression loss",
+   "Restoring CSA/CSB function rescues transcription restart"
+  ],
+  "experiment": "Compare young and aged human cells using strand-specific lesion mapping and nascent transcription assays after controlled damage. Rescue with wild-type CSA/CSB versus mutant controls and measure transcription recovery, R-loops, senescence and cell function. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Transcribed-strand lesion removal",
+   "Transcription restart kinetics",
+   "Long-gene expression and cell function"
+  ],
+  "falsification": "If aged cells repair transcribed strands normally or rescue does not restore transcription, the hypothesis is falsified.",
+  "risks": "Enhancing repair could alter transcription programmes or permit survival of damaged cells. Delivery to brain and stem cells poses safety and specificity challenges. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Marteijn et al., 2014, Nature Reviews Molecular Cell Biology, Understanding nucleotide excision repair and its roles in cancer and ageing",
+   "Hoeijmakers, 2009, Nature, DNA damage, aging, and cancer",
+   "Vermeulen & Fousteri, 2013, Cold Spring Harbor Perspectives in Biology, Mammalian transcription-coupled excision repair"
+  ]
+ },
+ {
+  "id": 94,
+  "slug": "telomere-shortening-causal",
+  "title": "Critically short telomeres, not average length, trigger tissue aging",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "The burden of critically short telomeres in stem and progenitor cells causally limits regeneration with age, whereas average leukocyte telomere length is a weak proxy that will not predict intervention benefit.",
+  "mechanism": "Telomeres protect chromosome ends from being recognised as breaks. Progressive shortening or damage can produce telomere dysfunction-induced foci, activating p53 and senescence even when average length appears adequate. A few critically short telomeres may be sufficient to arrest a stem cell. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Human telomere-maintenance disorders cause bone-marrow failure, pulmonary fibrosis and premature aging features. Mice with short telomeres show tissue degeneration reversible by telomerase reactivation in some models. Leukocyte telomere length associates with disease and mortality observationally, with substantial confounding. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Most laboratory mice have long telomeres, limiting translation. Average length reflects cell composition, genetics and exposures, and longer telomeres associate with increased risk of some cancers in Mendelian randomisation studies. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Shortest-telomere burden predicts senescence better than mean length",
+   "Stem cells with dysfunctional telomeres show impaired regeneration",
+   "Elongating only critically short telomeres restores function"
+  ],
+  "experiment": "Measure single-telomere length and dysfunction foci in aged human stem-cell samples and animal tissues, relating them to clonogenic function. Test targeted telomere elongation versus control in animals with cancer, mutation and regeneration endpoints, blinded throughout. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Critically short telomere burden",
+   "Telomere dysfunction foci",
+   "Stem-cell regenerative capacity"
+  ],
+  "falsification": "If critically short telomeres do not predict dysfunction better than mean length, or elongating them does not restore regeneration, the hypothesis is rejected.",
+  "risks": "Telomere elongation may immortalise premalignant clones and increase cancer. Biomarker assays require validation before guiding any intervention. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Blackburn et al., 2015, Nature Reviews Molecular Cell Biology, Human telomere biology: a contributory and interactive factor in aging, disease risks, and protection",
+   "Jaskelioff et al., 2011, Nature, Telomerase reactivation reverses tissue degeneration in aged telomerase-deficient mice",
+   "Armanios & Blackburn, 2012, Nature Reviews Genetics, The telomere syndromes"
+  ]
+ },
+ {
+  "id": 95,
+  "slug": "transient-telomerase-activation",
+  "title": "Transient telomerase activation can rejuvenate tissues with bounded cancer risk",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "Brief, tissue-restricted telomerase activation in aged animals will elongate critically short telomeres and improve regeneration without the cancer risk expected from constitutive activation.",
+  "mechanism": "Telomerase extends telomeric repeats using TERT and its RNA template. Transient expression could rescue stem cells arrested by short telomeres, then switch off to restore tumour-suppressive limits. Timing, dose and tissue targeting determine whether benefit outweighs oncogenic risk. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Telomerase reactivation reverses degeneration in telomerase-deficient mice, and TERT gene therapy improves some aging phenotypes in wild-type mice. Human evidence comes from telomere disorders and cancer biology, not from trials of telomerase activation for normal aging. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Cancer cells commonly reactivate telomerase, and human genetic variants raising telomere length increase risk of several cancers. Mouse telomere biology differs from human, and transient delivery may still select premalignant clones. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Transient activation elongates shortest telomeres preferentially",
+   "Regeneration improves after expression switches off",
+   "Cancer incidence does not rise versus control over lifespan"
+  ],
+  "experiment": "Randomise aged mice to transient tissue-restricted TERT, constitutive TERT or vehicle, with lineage tracing of treated clones. Measure telomere length distribution, tissue regeneration, mutation burden, tumour incidence and survival with blinded pathology. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Shortest telomere elongation",
+   "Tissue regeneration",
+   "Tumour incidence and survival"
+  ],
+  "falsification": "If transient activation fails to improve regeneration or increases tumours versus control, the bounded-risk hypothesis is falsified.",
+  "risks": "Cancer promotion is the principal risk, alongside immune reactions to delivery vectors and off-target expression. Human use would require exceptional safety evidence. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Jaskelioff et al., 2011, Nature, Telomerase reactivation reverses tissue degeneration in aged telomerase-deficient mice",
+   "Bernardes de Jesus et al., 2012, EMBO Molecular Medicine, Telomerase gene therapy in adult and old mice delays aging and increases longevity without increasing cancer",
+   "Haycock et al., 2017, JAMA Oncology, Association between telomere length and risk of cancer and non-neoplastic diseases"
+  ]
+ },
+ {
+  "id": 96,
+  "slug": "somatic-mosaicism-clonal",
+  "title": "Somatic mosaicism and clonal expansion erode tissue function with age",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "Age-related somatic mutations and clonal expansion in stem-cell compartments causally impair tissue function and increase disease risk beyond cancer, proportional to clone size and driver effect.",
+  "mechanism": "Stem cells accumulate mutations from replication errors and DNA damage. Advantageous clones expand, reducing diversity and potentially altering blood, skin, oesophageal or brain function. In blood, clonal haematopoiesis links mutant clones to inflammation, cardiovascular disease and haematologic malignancy. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Deep sequencing shows clonal haematopoiesis becomes common with age in humans and associates with mortality, cardiovascular events and leukaemia. Normal human tissues harbour many driver-mutant clones. Animal and cell studies support inflammatory effects of some clones, but causal contribution to general aging remains incompletely quantified. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Many clones are neutral passengers or adaptive responses, and detection depends on sequencing depth. Associations may reflect smoking, chemotherapy or underlying disease rather than clone-driven aging. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Larger driver clones predict greater functional impairment",
+   "Mutant blood clones increase inflammatory cytokine output",
+   "Suppressing clone expansion improves tissue function in models"
+  ],
+  "experiment": "Follow older adults longitudinally with error-corrected sequencing, clone-size tracking, inflammatory markers and functional outcomes, adjusting for exposures. In animals, induce defined clones at controlled sizes versus neutral barcodes and measure tissue function and disease. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Clone size and driver identity",
+   "Inflammatory and tissue function measures",
+   "Incident disease and mortality"
+  ],
+  "falsification": "If clone size and driver status do not predict dysfunction after confounding control, or suppressing clones does not improve function, causality is weakened.",
+  "risks": "Attempting to eliminate clones could damage stem-cell pools, select resistant mutants or cause cytopenias. Screening may generate anxiety and overtreatment without proven interventions. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Jaiswal et al., 2014, New England Journal of Medicine, Age-related clonal hematopoiesis associated with adverse outcomes",
+   "Martincorena et al., 2018, Science, Somatic mutant clones colonize the human esophagus with age",
+   "Fuster et al., 2017, Science, Clonal hematopoiesis associated with TET2 deficiency accelerates atherosclerosis development in mice"
+  ]
+ },
+ {
+  "id": 97,
+  "slug": "line1-transposon-derepression",
+  "title": "LINE-1 derepression amplifies genomic instability and inflammation in aging",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "Age-related loss of LINE-1 retrotransposon silencing causally increases DNA damage, cytosolic DNA sensing and inflammation, and suppressing LINE-1 will reduce senescence-associated phenotypes.",
+  "mechanism": "LINE-1 elements can transcribe, nick DNA and retrotranspose into new genomic sites. Heterochromatin loss, reduced sirtuin or KRAB-zinc-finger repression and senescence can derepress them. Resulting DNA damage and cytoplasmic nucleic acids activate innate immune pathways such as cGAS-STING. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "LINE-1 activity rises in senescent human cells and aged mouse tissues; reverse-transcriptase inhibitors or LINE-1 suppression reduce inflammation and improve some phenotypes in models. Human aging evidence is largely correlative, and retrotransposition rates in normal tissues remain debated. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "LINE-1 expression may be a marker of senescence rather than driver, and inhibitors used experimentally have off-target effects. Some retrotransposition occurs in brain development and may not be uniformly harmful. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "LINE-1 derepression precedes interferon and SASP activation",
+   "LINE-1 suppression lowers cytosolic DNA and inflammation",
+   "Benefit is lost when cGAS-STING signalling is already blocked"
+  ],
+  "experiment": "Use aged mice and senescent human cells randomised to LINE-1 antisense, reverse-transcriptase inhibition or control, measuring LINE-1 RNA, new insertions, DNA damage, interferon signalling, senescence and tissue function. Include genetic suppression to control drug off-target effects. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "LINE-1 expression and retrotransposition",
+   "DNA damage and interferon signalling",
+   "Senescence and tissue function"
+  ],
+  "falsification": "If suppressing LINE-1 does not reduce damage, inflammation or dysfunction, the causal hypothesis is falsified.",
+  "risks": "Reverse-transcriptase inhibitors can cause mitochondrial, renal and metabolic toxicity. Suppressing retroelements may affect immunity, fertility or genome regulation unpredictably. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "De Cecco et al., 2019, Nature, L1 drives IFN in senescent cells and promotes age-associated inflammation",
+   "Simon et al., 2019, Cell Metabolism, SIRT6 is a key regulator of mitochondrial function in the brain",
+   "Muñoz-López & García-Pérez, 2010, Current Genomics, DNA transposons: nature and applications in genomics"
+  ]
+ },
+ {
+  "id": 98,
+  "slug": "mitochondrial-dna-deletions",
+  "title": "Mitochondrial DNA deletions cause respiratory mosaicism in aged tissues",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "Clonal expansion of mitochondrial DNA deletions in aged post-mitotic tissues causally creates respiratory-deficient cells that impair organ function, proportional to deletion burden.",
+  "mechanism": "Mitochondrial DNA is multicopy and lacks protective histones. Deletions can clonally expand within cells, crossing a threshold that impairs oxidative phosphorylation. Mosaic respiratory deficiency affects muscle, neurons and endocrine cells, increasing oxidant production and energy failure. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Human aged muscle and brain contain clonally expanded mtDNA deletions in respiratory-deficient cells. Mutator mice with defective mtDNA polymerase develop premature aging phenotypes, although point mutations dominate. Human causal evidence for normal aging is observational and post-mortem. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Mutator mouse phenotypes may reflect mutation load far above normal aging. Many cells tolerate substantial heteroplasmy, and deletion burden may follow rather than cause mitochondrial dysfunction. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Respiratory-deficient cells carry higher deletion heteroplasmy",
+   "Deletion burden predicts organ function decline",
+   "Reducing mutant mtDNA restores respiration in models"
+  ],
+  "experiment": "Map single-cell mtDNA deletions and respiratory activity in aged human tissues, relating burden to function. In animals, test selective reduction of mutant mtDNA versus control, measuring heteroplasmy, respiration, tissue performance and off-target nuclear effects. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "mtDNA deletion heteroplasmy",
+   "Single-cell respiratory capacity",
+   "Organ function"
+  ],
+  "falsification": "If deletion burden does not predict respiratory deficiency or reducing it does not restore function, the hypothesis is rejected.",
+  "risks": "Mitochondrial genome editing may cause off-target deletions, energy failure or germline concerns. Delivery to brain and muscle remains a major safety barrier. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Trifunovic et al., 2004, Nature, Premature ageing in mice expressing defective mitochondrial DNA polymerase",
+   "Kujoth et al., 2005, Science, Mitochondrial DNA mutations, oxidative stress, and apoptosis in mammalian aging",
+   "Payne & Chinnery, 2015, Biochimica et Biophysica Acta, Mitochondrial dysfunction in aging: much progress but many unresolved questions"
+  ]
+ },
+ {
+  "id": 99,
+  "slug": "p53-p21-senescence-tradeoff",
+  "title": "p53–p21 senescence trades cancer protection against regenerative aging",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "Sustained p53–p21 activation after DNA damage protects against cancer early in life but causally depletes stem-cell regeneration later, and time-limited modulation will improve repair without raising tumour incidence.",
+  "mechanism": "DNA damage stabilises p53, inducing p21-mediated cell-cycle arrest, senescence or apoptosis. This suppresses tumours but can exhaust stem cells and generate inflammatory senescent cells. The balance depends on damage load, tissue, age and duration of signalling. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Hyperactive p53 mouse models show cancer resistance with premature aging features, while p53 loss causes cancer. Human germline TP53 mutations predispose to early cancers. Evidence that modulating p53 in normal human aging can safely improve regeneration is absent. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Some p53 isoforms and regulatory contexts extend lifespan without premature aging in mice, showing the pathway is not simply detrimental. Senescence also aids wound healing and tumour suppression, so suppression may cause harm. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Sustained p21 predicts stem-cell exhaustion after damage",
+   "Transient p21 modulation improves regeneration after injury",
+   "Tumour incidence rises if modulation is chronic or early"
+  ],
+  "experiment": "Use aged mice with inducible, time-limited p21 modulation after controlled injury versus vehicle, measuring regeneration, senescence, mutation burden and lifelong tumour incidence. Include young animals and p53-intact controls, with blinded pathology. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Stem-cell regeneration after injury",
+   "Senescent cell burden",
+   "Tumour incidence and survival"
+  ],
+  "falsification": "If transient modulation does not improve regeneration or increases tumours, the proposed therapeutic window is falsified.",
+  "risks": "p53 pathway suppression risks cancer, genomic instability and impaired wound healing. Any human translation would demand tissue restriction and long surveillance. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Tyner et al., 2002, Nature, p53 mutant mice that display early ageing-associated phenotypes",
+   "García-Cao et al., 2002, EMBO Journal, 'Super p53' mice exhibit enhanced DNA damage response, are tumor resistant and age normally",
+   "Vousden & Prives, 2009, Cell, Blinded by the light: the growing complexity of p53"
+  ]
+ },
+ {
+  "id": 100,
+  "slug": "replication-stress-stem-cells",
+  "title": "Replication stress exhausts aged stem cells through fork collapse",
+  "domain": "DNA Damage, Repair & Telomeres",
+  "hypothesis": "Increased replication stress in aged stem cells causally causes fork collapse, DNA damage and loss of regenerative capacity, and stabilising replication forks will preserve stem-cell function.",
+  "mechanism": "Stem cells must replicate large genomes accurately during regeneration. Aged cells face altered nucleotide pools, chromatin changes, transcription-replication conflicts and reduced fork-protection factors. Stalled forks can collapse into breaks, triggering senescence, differentiation or apoptosis and depleting the stem-cell pool. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Haematopoietic and muscle stem cells from aged animals show increased DNA damage and replication stress markers, with impaired regeneration. Human stem-cell evidence is limited to ex vivo studies and disease models. Fork-protection defects cause genome instability in cell and animal systems. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Quiescent stem cells replicate rarely, so damage may accumulate through other mechanisms. Replication stress markers can reflect increased proliferation demand rather than intrinsic fork defects. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Aged stem cells show slower, asymmetric replication forks",
+   "Fork stabilisation reduces breaks and senescence",
+   "Regeneration improves without increasing mutations"
+  ],
+  "experiment": "Perform DNA fibre assays and damage mapping in young and aged stem cells under matched proliferation. Test fork-stabilising interventions versus control in aged animals during regeneration, measuring fork speed, breaks, mutation burden, stem-cell output and cancer. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Replication fork speed and symmetry",
+   "DNA break and senescence burden",
+   "Regenerative output and mutation rate"
+  ],
+  "falsification": "If aged stem cells show normal fork dynamics or stabilisation does not improve regeneration, the hypothesis is rejected.",
+  "risks": "Promoting replication may expand mutated clones and cancer risk. Interventions must preserve checkpoints that eliminate severely damaged cells. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Flach et al., 2014, Nature, Replication stress is a potent driver of functional decline in ageing haematopoietic stem cells",
+   "Zeman & Cimprich, 2014, Nature Cell Biology, Causes and consequences of replication stress",
+   "Maya-Mendoza et al., 2018, Nature, High speed of fork progression induces DNA replication stress and genomic instability"
+  ]
+ },
+ {
+  "id": 101,
+  "slug": "inflammaging-il6-crp",
+  "title": "Chronic IL-6 signalling causally contributes to frailty and multimorbidity",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Sustained elevation of IL-6 signalling in older adults causally contributes to frailty, muscle loss and cardiovascular risk, and selective pathway reduction will improve function without disabling acute host defence.",
+  "mechanism": "IL-6 is produced by immune, adipose, muscle and senescent cells. Acute IL-6 aids exercise adaptation and infection response, but chronic trans-signalling promotes hepatic CRP production, insulin resistance, muscle catabolism, anaemia and endothelial dysfunction, linking inflammation to geriatric syndromes. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Prospective human cohorts consistently associate IL-6 and CRP with frailty, disability, cardiovascular events and mortality. Genetic studies support IL-6 receptor signalling in coronary disease. Trials of anti-inflammatory drugs in selected patients reduce cardiovascular events, but benefits for general aging function remain unproven. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "IL-6 rises with obesity, infection, smoking and existing disease, so confounding and reverse causation are substantial. Blocking IL-6 can increase infection and lipid levels, and muscle-derived IL-6 during exercise is beneficial. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "IL-6 predicts frailty progression after adjustment for disease burden",
+   "Pathway reduction lowers CRP and improves physical function",
+   "Benefit concentrates in those with high baseline IL-6"
+  ],
+  "experiment": "Randomise older adults with elevated IL-6 but no acute infection to selective IL-6 pathway modulation or placebo, stratified by frailty and comorbidity. Measure CRP, muscle mass, gait speed, cognition, infections and cardiovascular events with pre-registered stopping rules. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "IL-6 signalling and CRP",
+   "Gait speed, strength and frailty score",
+   "Infections and cardiovascular events"
+  ],
+  "falsification": "If verified IL-6 pathway suppression does not improve function or clinical outcomes versus placebo, causality for those endpoints is falsified.",
+  "risks": "IL-6 blockade may increase serious infection, neutropenia, lipid abnormalities and mask fever. Screening, vaccination and monitoring would be required. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Franceschi et al., 2018, Nature Reviews Endocrinology, Inflammaging: a new immune-metabolic viewpoint for age-related diseases",
+   "Ferrucci & Fabbri, 2018, Nature Reviews Cardiology, Inflammaging: chronic inflammation in ageing, cardiovascular disease, and frailty",
+   "Ridker et al., 2017, New England Journal of Medicine, Antiinflammatory therapy with canakinumab for atherosclerotic disease"
+  ]
+ },
+ {
+  "id": 102,
+  "slug": "senescent-cell-immune-clearance",
+  "title": "Failed immune clearance allows senescent cells to accumulate with age",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Age-related decline in NK-cell and macrophage clearance causally permits senescent cells to accumulate, and restoring immune surveillance will reduce senescent burden and SASP-driven dysfunction.",
+  "mechanism": "Senescent cells secrete cytokines, proteases and growth factors known as SASP. Young immune systems recognise stress ligands and clear many senescent cells. Aging, immune exhaustion and senescent-cell immune evasion allow persistence, spreading inflammation and tissue dysfunction to neighbours. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Mouse studies show senescent-cell clearance improves healthspan in several models, and NK cells can kill senescent cells in vitro and in vivo. Human evidence links senescence markers to age-related disease observationally; whether immune failure initiates accumulation in normal human aging is not proven. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Senescent cells also aid wound healing and tumour suppression, and markers lack specificity. Clearance benefits in engineered mice may not translate to heterogeneous human aging, and SASP composition varies by inducer and tissue. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Senescent burden rises where NK surveillance is weakest",
+   "Enhancing NK clearance lowers SASP and improves function",
+   "Blocking NK recognition abolishes clearance benefit"
+  ],
+  "experiment": "Use aged mice with senescence reporters randomised to NK-enhancing, NK-depleting or control arms, measuring senescent burden, SASP, tissue function, wound healing and cancer. Validate key findings in human tissue explants with autologous immune cells. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Senescent cell burden",
+   "SASP inflammatory profile",
+   "Tissue function, wound healing and cancer"
+  ],
+  "falsification": "If enhancing immune clearance does not reduce senescent burden or improve function, the hypothesis is rejected.",
+  "risks": "Boosting cytotoxic immunity may cause autoimmunity, tissue injury or cytokine toxicity. Removing senescent cells could impair healing and tumour surveillance. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Baker et al., 2011, Nature, Clearance of p16Ink4a-positive senescent cells delays ageing-associated disorders",
+   "Sagiv et al., 2016, Aging Cell, NKG2D ligands mediate immunosurveillance of senescent cells",
+   "Xu et al., 2018, Nature Medicine, Senolytics improve physical function and increase lifespan in old age"
+  ]
+ },
+ {
+  "id": 103,
+  "slug": "thymic-involution-naive-t",
+  "title": "Thymic involution restricts naive T-cell diversity and vaccine response",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Progressive thymic involution causally reduces naive T-cell output and repertoire diversity with age, impairing responses to new pathogens and vaccines, and thymic regeneration will restore diversity.",
+  "mechanism": "The thymus generates naive T cells and establishes self-tolerance. From puberty onward, thymic epithelial space is replaced by fat, reducing recent thymic emigrants. Peripheral homeostatic proliferation maintains numbers but narrows repertoire and accumulates memory phenotypes. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Human studies show thymic output and naive T cells decline with age, associating with poorer vaccine and infection outcomes. Mouse thymic regeneration strategies restore naive output and immune function in some models. Human causal trials of thymic regeneration for aging immunity remain early and small. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Peripheral T-cell maintenance can compensate for decades, and repertoire diversity is also shaped by infections, especially CMV. Regenerating thymic tissue risks autoimmunity if selection is defective. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Recent thymic emigrants predict response to neoantigen vaccines",
+   "Thymic regeneration increases naive repertoire diversity",
+   "Diversity gain precedes improved pathogen control"
+  ],
+  "experiment": "Randomise aged animals to thymic regeneration or sham, measuring thymic epithelial function, recent emigrants, TCR diversity, neoantigen vaccine response and autoimmunity. Human pilot studies should use placebo control, repertoire sequencing and vaccine challenge endpoints. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Naive T-cell output and TCR diversity",
+   "Neoantigen vaccine response",
+   "Autoimmune and infection adverse events"
+  ],
+  "falsification": "If thymic regeneration does not increase naive diversity or vaccine response, the functional hypothesis is falsified.",
+  "risks": "Thymic manipulation may cause autoimmunity, lymphoproliferation or ectopic tissue growth. Hormonal approaches have systemic metabolic and reproductive effects. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Palmer et al., 2018, Frontiers in Immunology, Thymic involution and rising disease incidence with age",
+   "Dudakov et al., 2012, Science Translational Medicine, Sex steroid ablation with LHRH analogues increases thymic output",
+   "Fahy et al., 2019, Aging Cell, Reversal of epigenetic aging and immunosenescent trends in humans"
+  ]
+ },
+ {
+  "id": 104,
+  "slug": "cmv-t-cell-expansion",
+  "title": "Cytomegalovirus-driven T-cell expansion accelerates immune aging",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Chronic cytomegalovirus infection causally expands late-differentiated T cells, narrows repertoire diversity and worsens vaccine and infection outcomes in older adults.",
+  "mechanism": "CMV establishes lifelong latency with periodic reactivation. Repeated antigen stimulation drives large CMV-specific CD8 T-cell clones, loss of CD28, gain of CD57 and KLRG1, and reduced naive space. This immune remodelling may impair responses to new antigens and amplify inflammation. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Human cohorts associate CMV seropositivity with T-cell differentiation, frailty and mortality, especially in very old adults. Animal cytomegalovirus models show repertoire inflation. Causality in humans is confounded by socioeconomic status, co-infections and survival bias, and antiviral prevention trials for aging endpoints are lacking. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "CMV-specific cells may provide effective viral control, and many CMV-positive older adults remain healthy. Associations weaken after adjustment in some cohorts, suggesting CMV is one contributor rather than sole driver. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "CMV clone size predicts naive repertoire narrowing",
+   "Suppressing CMV reactivation slows T-cell differentiation",
+   "Effects are strongest with high CMV antibody titres"
+  ],
+  "experiment": "Follow older adults longitudinally with CMV viral shedding, TCR sequencing, vaccine responses and clinical outcomes, adjusting for socioeconomic and health confounders. Where ethical, test antiviral suppression versus placebo in high-risk groups with immune endpoints. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "CMV reactivation and clone size",
+   "Naive T-cell repertoire diversity",
+   "Vaccine response and infection outcomes"
+  ],
+  "falsification": "If CMV suppression does not alter T-cell differentiation or outcomes, or clone size does not predict impairment, causality is weakened.",
+  "risks": "Antivirals can cause myelosuppression and renal toxicity. Vaccination against CMV requires long-term safety and efficacy evidence across age groups. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Pawelec et al., 2010, Mechanisms of Ageing and Development, Human immunosenescence: is it infectious?",
+   "Derhovanessian et al., 2011, Age, Biomarkers of human immunosenescence: impact of cytomegalovirus infection",
+   "Wikby et al., 2002, Mechanisms of Ageing and Development, The immune risk phenotype is associated with IL-6 in the terminal decline stage"
+  ]
+ },
+ {
+  "id": 105,
+  "slug": "trained-immunity-epigenetic",
+  "title": "Maladaptive trained immunity sustains innate inflammation in aging",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Epigenetic reprogramming of innate immune progenitors with age causally produces hyper-responsive monocytes and macrophages, sustaining inflammaging, and resetting these programmes will normalise responses.",
+  "mechanism": "Trained immunity is long-term functional reprogramming of innate cells through epigenetic and metabolic changes after infections, vaccines or endogenous danger signals. In aging, persistent stimuli such as oxidised lipids, urate or microbial products may lock progenitors into pro-inflammatory states. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Human monocytes show trained responses after BCG or beta-glucan exposure, with epigenetic marks lasting months. Aged animal and human cells display altered chromatin and cytokine responses. Whether maladaptive training drives human inflammaging, rather than reflecting ongoing stimuli, remains to be proven. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Trained immunity can protect against infection and is the basis of beneficial BCG effects. Apparent reprogramming may disappear when cells are removed from aged plasma, implicating environment over intrinsic memory. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Aged progenitors retain hyper-responsiveness after differentiation ex vivo",
+   "Epigenetic marks predict cytokine output",
+   "Resetting marks normalises responses without impairing defence"
+  ],
+  "experiment": "Isolate haematopoietic progenitors from young and older donors, differentiate them in identical conditions, and compare chromatin, metabolism and cytokine responses. Test epigenetic or metabolic resetting versus control, then validate in aged animals with infection challenge. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Progenitor epigenetic programme",
+   "Monocyte cytokine responsiveness",
+   "Pathogen defence and inflammation resolution"
+  ],
+  "falsification": "If aged progenitors normalise in young conditions or resetting marks does not change function, intrinsic trained-immunity causality is falsified.",
+  "risks": "Suppressing innate training may increase infection susceptibility. Epigenetic drugs have broad effects and potential carcinogenicity. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "D — early/speculative",
+  "references": [
+   "Netea et al., 2016, Nature Reviews Immunology, Trained immunity: a program of innate immune memory in health and disease",
+   "Arts et al., 2018, Cell Host & Microbe, BCG vaccination protects against experimental viral infection in humans through the induction of cytokines associated with trained immunity",
+   "Mitroulis et al., 2018, Cell, Modulation of myelopoiesis progenitors is an integral component of trained immunity"
+  ]
+ },
+ {
+  "id": 106,
+  "slug": "neutrophil-net-dysfunction",
+  "title": "Aged neutrophil dysfunction and NETs promote thrombosis and tissue injury",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Aging neutrophils causally contribute to tissue injury through impaired chemotaxis and phagocytosis combined with excessive neutrophil extracellular trap formation, increasing thrombosis and delaying resolution.",
+  "mechanism": "Neutrophils kill microbes by phagocytosis, degranulation and extracellular traps of DNA and proteases. Aging alters signalling, migration accuracy and bacterial killing, while priming by inflammatory mediators can increase NET release, damaging endothelium and promoting clotting. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Human studies show aged neutrophils migrate less accurately and kill some pathogens less effectively, while NET markers associate with cardiovascular and inflammatory disease. Animal models support NET-mediated thrombosis and tissue injury. Causal evidence that NET excess drives normal human aging outcomes is incomplete. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "NETs are essential for containing certain infections, and circulating NET markers are non-specific. Neutrophil changes may reflect comorbidities, medications or chronic inflammation rather than intrinsic aging. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Aged neutrophils show impaired chemotaxis but increased NET release",
+   "NET burden predicts thrombotic events in older adults",
+   "NET inhibition reduces injury without impairing bacterial clearance"
+  ],
+  "experiment": "Compare neutrophils from young and older donors under standardised conditions for chemotaxis, phagocytosis, killing and NET formation. In aged animals, randomise to NET inhibition or control during infection and thrombosis models, measuring clearance and tissue injury. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Neutrophil chemotaxis and bacterial killing",
+   "NET formation and endothelial injury",
+   "Thrombosis and infection outcomes"
+  ],
+  "falsification": "If aged neutrophils function normally under controlled conditions or NET inhibition does not reduce injury, the hypothesis is rejected.",
+  "risks": "Inhibiting NETs or neutrophil proteases may worsen infection, impair wound healing or alter coagulation. Patient selection by NET burden would be essential. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Hazeldine et al., 2014, Aging Cell, Impaired neutrophil extracellular trap formation: a novel defect in the innate immune system of aged individuals",
+   "Brinkmann et al., 2004, Science, Neutrophil extracellular traps kill bacteria",
+   "Fuchs et al., 2010, Proceedings of the National Academy of Sciences, Extracellular DNA traps promote thrombosis"
+  ]
+ },
+ {
+  "id": 107,
+  "slug": "macrophage-efferocytosis-failure",
+  "title": "Defective macrophage efferocytosis prolongs inflammation in aged tissues",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Age-related impairment of macrophage efferocytosis causally delays clearance of apoptotic cells, sustaining inflammation and impairing tissue repair, and restoring efferocytosis will accelerate resolution.",
+  "mechanism": "Macrophages clear apoptotic cells through receptors such as MerTK and bridging molecules, triggering anti-inflammatory programmes. Aging, oxidative stress and receptor cleavage reduce efferocytosis, allowing secondary necrosis, autoantigen exposure and persistent cytokine production in tissues. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Aged mouse macrophages show reduced efferocytosis and delayed repair in several injury models; enhancing MerTK or related pathways improves resolution. Human evidence is mainly ex vivo and disease-associated, without trials targeting efferocytosis for aging outcomes. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Macrophage phenotypes are highly tissue- and context-dependent, and increased clearance could suppress needed anti-tumour or antimicrobial responses. Defects may result from aged tissue environment rather than macrophage-intrinsic aging. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Aged macrophages clear apoptotic cells more slowly ex vivo",
+   "Restoring efferocytosis lowers inflammatory cytokines",
+   "Repair improves only when clearance is restored early after injury"
+  ],
+  "experiment": "Use aged animals with macrophage-specific enhancement or blockade of efferocytosis during standardised injury, measuring apoptotic-cell clearance, cytokine resolution, tissue repair and infection defence. Validate in human macrophage assays across age groups. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Efferocytosis rate",
+   "Inflammation resolution kinetics",
+   "Tissue repair and infection defence"
+  ],
+  "falsification": "If efferocytosis is intact with age or restoring it does not improve resolution and repair, the hypothesis is falsified.",
+  "risks": "Enhancing apoptotic-cell clearance may promote tumour immune evasion or suppress host defence. Receptor agonists require tissue and timing control. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Perry et al., 2010, Journal of Immunology, Apoptotic cell clearance: efferocytosis",
+   "Vandivier et al., 2002, Journal of Cell Biology, Role of the phosphatidylserine receptor in clearance of apoptotic cells",
+   "Arandjelovic & Ravichandran, 2015, Nature Immunology, Phagocytosis of apoptotic cells in homeostasis"
+  ]
+ },
+ {
+  "id": 108,
+  "slug": "vaccine-response-immunosenescence",
+  "title": "Adjuvanted and high-dose vaccines can overcome age-related vaccine hyporesponsiveness",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Age-related innate and adaptive immune decline causally reduces vaccine responses, and enhanced formulations using higher antigen dose or adjuvants will restore protection in older adults.",
+  "mechanism": "Aging reduces naive T-cell diversity, B-cell repertoire, germinal-centre reactions and innate sensing. Enhanced vaccines increase antigen availability or innate stimulation, improving antibody titres, T-cell help and durability against influenza, herpes zoster and other pathogens. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Randomised human trials show high-dose influenza vaccine improves efficacy versus standard dose in older adults, and adjuvanted recombinant zoster vaccine is highly effective in older age groups. These are causal human findings for specific vaccines, not proof of general immune rejuvenation. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Benefits vary by pathogen, prior exposure, frailty and immune compromise. Higher reactogenicity occurs, and antibody titres do not always predict clinical protection, especially for respiratory viruses. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Enhanced formulations raise functional antibody and T-cell responses",
+   "Clinical protection improves most in the oldest adults",
+   "Responses remain below young-adult levels for novel antigens"
+  ],
+  "experiment": "Randomise older adults stratified by frailty and prior vaccination to enhanced versus standard formulations, measuring functional antibodies, T-cell responses, laboratory-confirmed disease, hospitalisation and adverse events over multiple seasons. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Functional antibody and T-cell response",
+   "Laboratory-confirmed disease and hospitalisation",
+   "Reactogenicity and serious adverse events"
+  ],
+  "falsification": "If enhanced formulations do not improve clinical protection despite higher titres, surrogate-based claims are falsified for that vaccine.",
+  "risks": "Adjuvants and high doses increase local and systemic reactions and rare immune-mediated events. Recommendations must balance absolute benefit, cost and supply. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "A — human causal",
+  "references": [
+   "DiazGranados et al., 2014, New England Journal of Medicine, Efficacy of high-dose versus standard-dose influenza vaccine in older adults",
+   "Lal et al., 2015, New England Journal of Medicine, Efficacy of an adjuvanted herpes zoster subunit vaccine in older adults",
+   "Cunningham et al., 2016, New England Journal of Medicine, Efficacy of the herpes zoster subunit vaccine in adults 70 years of age or older"
+  ]
+ },
+ {
+  "id": 109,
+  "slug": "nk-cell-surveillance-decline",
+  "title": "NK-cell surveillance decline permits senescent and malignant cell escape",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Age-related changes in NK-cell subset composition and cytotoxicity causally reduce surveillance of senescent and transformed cells, and restoring NK function will improve clearance.",
+  "mechanism": "Natural killer cells detect stress ligands and missing self, killing infected, senescent and malignant cells without prior sensitisation. Aging shifts NK subsets, alters receptor expression and may reduce per-cell cytotoxicity and cytokine production despite preserved or increased total numbers. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Human studies show age-associated NK phenotype and functional changes, with associations to infection and cancer outcomes. Animal depletion and adoptive-transfer studies support NK surveillance of senescent and tumour cells. Causal human evidence for aging intervention remains limited. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "NK cell numbers often increase with age and function varies by CMV status, exercise and disease. Enhancing cytotoxicity could damage stressed healthy tissues or amplify inflammation. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Per-cell NK cytotoxicity predicts senescent-cell burden",
+   "Restoring NK function increases clearance in aged tissues",
+   "CMV status modifies NK ageing trajectories"
+  ],
+  "experiment": "Profile NK subsets and function in young and older donors against senescent and tumour targets under standardised conditions. In aged animals, randomise to NK enhancement, depletion or control, measuring senescent burden, tumour growth, infection and tissue injury. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "NK per-cell cytotoxicity",
+   "Senescent and malignant cell clearance",
+   "Infection and tissue injury outcomes"
+  ],
+  "falsification": "If NK function does not decline or enhancement does not improve clearance, the hypothesis is rejected.",
+  "risks": "NK activation may cause cytokine toxicity, autoimmunity or tissue damage. Cell therapies carry manufacturing, persistence and malignancy risks. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Solana et al., 2012, Immunity & Ageing, NK cells in immunosenescence",
+   "Sagiv et al., 2016, Aging Cell, NKG2D ligands mediate immunosurveillance of senescent cells",
+   "Campos et al., 2014, Age, NK cells in aging"
+  ]
+ },
+ {
+  "id": 110,
+  "slug": "loss-of-immune-tolerance",
+  "title": "Loss of immune tolerance with age increases autoimmunity and chronic inflammation",
+  "domain": "Immunity & Inflammaging",
+  "hypothesis": "Age-related defects in regulatory T cells, B-cell tolerance checkpoints and apoptotic-cell clearance causally increase autoreactivity, contributing to autoimmune disease and inflammaging in older adults.",
+  "mechanism": "Central and peripheral tolerance delete or control self-reactive lymphocytes. Thymic involution, altered regulatory T-cell function, chronic antigen exposure and defective clearance of apoptotic material can permit autoreactive clones to expand, producing autoantibodies and tissue inflammation. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Autoantibodies and some autoimmune diseases become more common with age in humans, and aged animals show tolerance defects. Regulatory T-cell manipulation alters autoimmunity in models. Distinguishing pathogenic autoreactivity from benign age-associated autoantibodies in humans remains difficult. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Many autoantibodies in older adults cause no disease and may aid debris clearance. Immunosuppression for presumed tolerance loss could increase infection and cancer without proven benefit. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Pathogenic autoantibody profiles predict incident autoimmune disease",
+   "Regulatory T-cell dysfunction precedes autoreactive expansion",
+   "Restoring tolerance reduces inflammation without broad immunosuppression"
+  ],
+  "experiment": "Follow older adults longitudinally with autoantigen arrays, regulatory T-cell function, B-cell repertoire and clinical outcomes, distinguishing pathogenic from benign profiles. Test tolerance-restoring interventions in aged animals with autoimmunity, infection and cancer endpoints. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Autoreactive lymphocyte and autoantibody profiles",
+   "Regulatory T-cell suppressive function",
+   "Autoimmune disease, infection and inflammation"
+  ],
+  "falsification": "If autoreactivity does not predict disease or restoring tolerance does not reduce pathology, the causal claim is weakened.",
+  "risks": "Tolerance manipulation may impair pathogen and tumour immunity or, paradoxically, trigger autoimmunity. Biomarker-guided selection is essential. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Thewissen et al., 2007, Annals of the New York Academy of Sciences, Immunosenescence and autoimmunity",
+   "Goronzy & Weyand, 2012, Nature Immunology, Immune aging and autoimmunity",
+   "Liston & Gray, 2014, Nature Reviews Immunology, Homeostatic control of regulatory T cell diversity"
+  ]
+ },
+ {
+  "id": 111,
+  "slug": "microbiome-diversity-centenarians",
+  "title": "Loss of gut microbiome diversity and resilience accelerates aging phenotypes",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Age-related loss of gut microbial diversity and ecological resilience causally contributes to inflammation and frailty, and restoring a diverse, stable community will improve host function.",
+  "mechanism": "A diverse gut microbiota provides colonisation resistance, metabolises fibre and bile acids, and trains mucosal immunity. Aging, antibiotics, diet change, institutionalisation and disease can reduce diversity and beneficial taxa, allowing pathobiont expansion and inflammatory metabolite production. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Human studies associate lower diversity and altered composition with frailty, inflammation and mortality, while centenarians show distinctive enriched taxa. Animal transfer studies demonstrate causal effects of aged microbiota on inflammation and cognition. Human causality is confounded by diet, medication and disease. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Diversity alone is a crude metric; some low-diversity communities are stable and healthy. Centenarian signatures may reflect survival, geography and diet rather than causes of longevity. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Diversity and resilience predict frailty progression",
+   "Restoring diversity reduces inflammatory markers",
+   "Recovery after antibiotics is slower in aged microbiomes"
+  ],
+  "experiment": "Follow older adults longitudinally with shotgun metagenomics, diet and medication records, frailty and inflammatory outcomes. Test defined microbial consortia versus placebo in randomised trials, measuring engraftment, metabolites, function and adverse events. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Microbial diversity and resilience after perturbation",
+   "Inflammatory markers and metabolites",
+   "Frailty and physical function"
+  ],
+  "falsification": "If restoring diversity does not improve inflammation or function versus placebo, diversity as a causal target is falsified.",
+  "risks": "Microbial interventions can transmit pathogens or antibiotic resistance and cause gastrointestinal or systemic infection, especially in immunocompromised hosts. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Claesson et al., 2012, Nature, Gut microbiota composition correlates with diet and health in the elderly",
+   "Biagi et al., 2016, Current Biology, Gut microbiota and extreme longevity",
+   "Thevaranjan et al., 2017, Cell Host & Microbe, Age-associated microbial dysbiosis promotes intestinal permeability, systemic inflammation, and macrophage dysfunction"
+  ]
+ },
+ {
+  "id": 112,
+  "slug": "butyrate-scfa-barrier",
+  "title": "Butyrate-producing bacteria sustain gut barrier and immune regulation",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Decline in butyrate-producing gut bacteria with age causally weakens epithelial barrier and regulatory immunity, and restoring butyrate production will reduce permeability and inflammation.",
+  "mechanism": "Gut bacteria ferment fibre to short-chain fatty acids, especially butyrate, which fuels colonocytes, strengthens tight junctions and mucus, and promotes regulatory T cells through histone deacetylase inhibition and G-protein-coupled receptors. Loss of producers may starve epithelium and skew immunity. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Animal studies show butyrate and producer consortia improve barrier, colitis and metabolic phenotypes. Human fibre and fermented-food trials alter microbiota and inflammatory markers, but direct proof that raising butyrate improves aging outcomes is limited and strain-dependent. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Butyrate can inhibit stem-cell proliferation at crypt bases and effects depend on concentration and location. Faecal butyrate poorly reflects mucosal production and absorption. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Butyrate production capacity predicts barrier integrity",
+   "Restoring producers raises mucosal butyrate and regulatory T cells",
+   "Benefit requires fermentable substrate availability"
+  ],
+  "experiment": "Randomise older adults to defined butyrate-producer consortium plus fibre, fibre alone, consortium alone or placebo. Measure metagenomic function, faecal and blood short-chain fatty acids, permeability, inflammation, function and safety over at least six months. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Butyrate production capacity",
+   "Gut permeability and inflammation",
+   "Physical function and adverse events"
+  ],
+  "falsification": "If butyrate production rises without improving barrier or inflammation versus control, the hypothesis is falsified for that intervention.",
+  "risks": "Live consortia may cause bloating, infection or ecological disruption. Butyrate supplements can cause gastrointestinal effects and may interact with cancer therapies. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Furusawa et al., 2013, Nature, Commensal microbe-derived butyrate induces the differentiation of colonic regulatory T cells",
+   "Koh et al., 2016, Cell, From dietary fiber to host physiology: short-chain fatty acids as key bacterial metabolites",
+   "Wrzosek et al., 2013, British Journal of Nutrition, Bacteroides thetaiotaomicron and Faecalibacterium prausnitzii influence the production of mucus glycans"
+  ]
+ },
+ {
+  "id": 113,
+  "slug": "gut-permeability-endotoxemia",
+  "title": "Increased gut permeability and endotoxin translocation drive inflammaging",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Age-related gut barrier failure permits microbial products such as lipopolysaccharide to enter circulation, causally sustaining systemic inflammation, and restoring barrier integrity will lower inflammatory burden.",
+  "mechanism": "Intestinal epithelium, mucus and tight junctions separate microbes from host tissue. Aging, dysbiosis, alcohol, drugs and disease can increase permeability. Translocated lipopolysaccharide activates TLR4 on innate immune cells, promoting cytokines, insulin resistance and endothelial dysfunction. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Aged mice show increased permeability, microbial translocation and inflammation, reversible by microbiota manipulation in some models. Human studies associate permeability and endotoxin markers with inflammation, frailty and metabolic disease, but assays are variable and causality is not established. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Lipopolysaccharide measurements suffer contamination and biological variability. Permeability may result from systemic disease rather than initiate it, and tightening barrier could impair nutrient or drug absorption. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Permeability predicts subsequent inflammatory rise",
+   "Barrier restoration lowers endotoxin activity and cytokines",
+   "Effects are largest with dysbiotic microbiota"
+  ],
+  "experiment": "Measure permeability with validated dual-sugar tests and endotoxin activity under contamination-controlled conditions in older adults, longitudinally and in randomised barrier-targeted trials. Parallel animal studies should manipulate barrier genes and microbiota independently. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Intestinal permeability",
+   "Endotoxin activity and cytokines",
+   "Metabolic and physical function"
+  ],
+  "falsification": "If permeability does not predict inflammation or barrier restoration does not lower endotoxin activity and cytokines, causality is weakened.",
+  "risks": "Barrier drugs may alter absorption, immunity or microbiota. Endotoxin-lowering strategies could impair host defence if broadly immunosuppressive. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Thevaranjan et al., 2017, Cell Host & Microbe, Age-associated microbial dysbiosis promotes intestinal permeability, systemic inflammation, and macrophage dysfunction",
+   "Cani et al., 2007, Diabetes, Metabolic endotoxemia initiates obesity and insulin resistance",
+   "Bischoff et al., 2014, BMC Gastroenterology, Intestinal permeability—a new target for disease prevention and therapy"
+  ]
+ },
+ {
+  "id": 114,
+  "slug": "akkermansia-mucin-layer",
+  "title": "Akkermansia muciniphila supports mucus turnover and metabolic health in aging",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Maintaining Akkermansia muciniphila abundance and mucin turnover with age causally preserves gut barrier and metabolic function, whereas its loss contributes to permeability and inflammation.",
+  "mechanism": "Akkermansia muciniphila degrades mucin, stimulating goblet-cell mucus renewal and producing short-chain fatty acids that cross-feed other bacteria. Balanced mucin turnover maintains barrier separation; excessive degradation or loss of renewal could thin mucus and expose epithelium to microbes. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Human observational studies link Akkermansia abundance to metabolic health, and a randomised trial of pasteurised Akkermansia improved insulin sensitivity markers in overweight adults. Animal studies show barrier and metabolic benefits. Evidence specific to aging and frailty remains preliminary. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Abundance associations vary by disease and diet, and mucin degradation could be harmful when fibre is scarce or mucus production impaired. Pasteurised and live preparations may act differently. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Akkermansia abundance predicts mucus thickness and barrier function",
+   "Supplementation improves metabolic and inflammatory markers",
+   "Low-fibre conditions modify or reverse benefit"
+  ],
+  "experiment": "Randomise older adults stratified by baseline Akkermansia and fibre intake to live, pasteurised or placebo preparations. Measure engraftment, mucus and permeability markers, glucose metabolism, inflammation, function and safety for at least six months. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Akkermansia abundance and mucus markers",
+   "Permeability and inflammation",
+   "Glucose metabolism and adverse events"
+  ],
+  "falsification": "If supplementation does not improve barrier or metabolic endpoints versus placebo, the aging hypothesis is falsified for that formulation.",
+  "risks": "Live bacteria may infect vulnerable hosts or disrupt mucus ecology. Long-term effects in frail, immunocompromised older adults are unknown. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Depommier et al., 2019, Nature Medicine, Supplementation with Akkermansia muciniphila in overweight and obese human volunteers: a proof-of-concept exploratory study",
+   "Everard et al., 2013, Proceedings of the National Academy of Sciences, Cross-talk between Akkermansia muciniphila and intestinal epithelium controls diet-induced obesity",
+   "Cani & de Vos, 2017, Frontiers in Microbiology, Next-generation beneficial microbes: the case of Akkermansia muciniphila"
+  ]
+ },
+ {
+  "id": 115,
+  "slug": "young-donor-fmt",
+  "title": "Young-donor faecal microbiota transfer rejuvenates aged gut and systemic function",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Transferring young gut microbiota to aged hosts causally improves barrier, inflammation and cognition, while aged microbiota transfers dysfunction, demonstrating microbiome-mediated aging effects.",
+  "mechanism": "Faecal microbiota transfer replaces or supplements recipient communities with donor microbes and metabolites. Young communities may restore short-chain fatty acids, bile-acid metabolism and immune regulation, whereas aged communities carry pathobionts and inflammatory signals that affect gut, immune system and brain. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Mouse studies show young-to-old transfer improves cognition, immunity and gut function, and old-to-young transfer induces inflammation. Human faecal transfer is effective for recurrent Clostridioides difficile infection, but trials for aging, frailty or cognition are small and inconclusive. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Donor effects are highly variable, engraftment is unpredictable, and animal housing and diet strongly influence results. Benefits may come from metabolites or phages rather than bacterial colonisation. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Young-donor transfer improves aged recipient function",
+   "Aged-donor transfer induces inflammation in young recipients",
+   "Engraftment of donor functions predicts benefit"
+  ],
+  "experiment": "Use aged animals randomised to young-donor, aged-donor, autologous or sterile-filtrate transfer with controlled diet and housing. Human trials require screened donors, placebo control, metagenomic engraftment, function, cognition and long-term safety follow-up. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Donor engraftment and microbial function",
+   "Inflammation, barrier and cognition",
+   "Infection and long-term adverse events"
+  ],
+  "falsification": "If young-donor transfer does not outperform aged or autologous control on pre-registered endpoints, rejuvenation claims are falsified.",
+  "risks": "Faecal transfer can transmit infections, antibiotic resistance and potentially metabolic or immune traits. Rigorous donor screening and recipient monitoring are mandatory. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Boehme et al., 2021, Nature Aging, Microbiota from young mice counteracts selective age-associated behavioral deficits",
+   "Parker et al., 2022, Nature Aging, Fecal microbiota transfer between young and aged mice impacts host circadian rhythms",
+   "van Nood et al., 2013, New England Journal of Medicine, Duodenal infusion of donor feces for recurrent Clostridium difficile"
+  ]
+ },
+ {
+  "id": 116,
+  "slug": "fibre-diet-microbiome-inflammation",
+  "title": "Fermentable fibre reshapes aged microbiome to reduce inflammation",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Increasing fermentable fibre intake in older adults causally shifts gut microbial metabolism toward short-chain fatty acids, reducing systemic inflammation and improving function, especially in low-fibre consumers.",
+  "mechanism": "Fibre provides substrate for bacterial fermentation, lowers colonic pH, increases short-chain fatty acids and bile-acid transformation, and can displace proteolytic fermentation producing potentially harmful metabolites. Aged microbiomes may respond differently depending on baseline taxa and medication use. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Human trials and cohorts link higher fibre intake to lower inflammation, cardiovascular disease and mortality. Controlled feeding studies show microbiome and metabolite changes within days. A trial in older adults found Mediterranean diet altered microbiota and frailty markers. Causal effects on hard aging outcomes remain incompletely quantified. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Fibre type, dose and baseline diet matter; benefits may reflect overall dietary quality. Rapid increases cause bloating and can affect medication absorption or glycaemic control. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Fibre increases short-chain fatty acid production capacity",
+   "Inflammation falls most in low-baseline-fibre participants",
+   "Microbial response predicts functional improvement"
+  ],
+  "experiment": "Randomise older adults with low fibre intake to gradual fermentable-fibre supplementation or matched placebo, controlling total diet and medications. Measure metagenomics, metabolites, inflammation, glucose, strength, cognition and gastrointestinal tolerance for 12 months. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Microbial fermentation and short-chain fatty acids",
+   "Inflammatory markers",
+   "Strength, cognition and tolerance"
+  ],
+  "falsification": "If fibre changes microbiota without reducing inflammation or improving function versus placebo, the proposed mediation is falsified.",
+  "risks": "Fibre can cause bloating, diarrhoea or obstruction in susceptible people and alter drug absorption. Gradual titration and medical review are needed in frailty. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings.",
+  "evidence_grade": "A — human causal",
+  "references": [
+   "Reynolds et al., 2019, Lancet, Carbohydrate quality and human health: a series of systematic reviews and meta-analyses",
+   "Ghosh et al., 2020, Gut, Mediterranean diet intervention alters the gut microbiome in older people reducing frailty and improving health status",
+   "David et al., 2014, Nature, Diet rapidly and reproducibly alters the human gut microbiome"
+  ]
+ },
+ {
+  "id": 117,
+  "slug": "oral-microbiome-systemic",
+  "title": "Oral dysbiosis and periodontitis amplify systemic inflammaging",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Chronic oral dysbiosis and periodontitis causally contribute to systemic inflammation and age-related disease through bacteraemia, swallowed microbes and immune activation, and periodontal treatment will reduce inflammatory burden.",
+  "mechanism": "Periodontal pockets harbour anaerobic biofilms that ulcerate gingival epithelium, allowing bacteria and endotoxin into blood during chewing and brushing. Swallowed oral microbes can colonise gut, especially with reduced gastric acid. Chronic immune activation may worsen vascular, metabolic and cognitive disease. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Human epidemiology links periodontitis to cardiovascular disease, diabetes and dementia. Periodontal treatment improves endothelial function and some inflammatory and glycaemic markers in trials. Hard-outcome causality and effects on aging trajectories remain uncertain. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Smoking, diabetes, socioeconomic status and health behaviour confound associations. Oral microbes detected in plaques or brain may be contaminants or passengers rather than drivers. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Periodontal pathogen burden predicts systemic inflammation",
+   "Intensive periodontal treatment lowers CRP and improves endothelial function",
+   "Gut colonisation by oral taxa mediates part of the effect"
+  ],
+  "experiment": "Randomise older adults with periodontitis to intensive periodontal therapy or delayed treatment, measuring oral and gut metagenomics, bacteraemia markers, CRP, endothelial function, cognition and clinical events with blinded outcome assessment. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Periodontal pathogen burden",
+   "Systemic inflammation and endothelial function",
+   "Cognitive and cardiovascular outcomes"
+  ],
+  "falsification": "If successful periodontal treatment does not reduce systemic inflammation or improve vascular function, systemic causality is weakened.",
+  "risks": "Dental treatment can cause pain, bleeding, infection and transient bacteraemia. Antibiotic use risks resistance and microbiome disruption. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Tonetti et al., 2007, New England Journal of Medicine, Treatment of periodontitis and endothelial function",
+   "Hajishengallis, 2015, Nature Reviews Immunology, Periodontitis: from microbial immune subversion to systemic inflammation",
+   "Dominy et al., 2019, Science Advances, Porphyromonas gingivalis in Alzheimer's disease brains: evidence for disease causation and treatment with small-molecule inhibitors"
+  ]
+ },
+ {
+  "id": 118,
+  "slug": "bile-acid-microbiome-signalling",
+  "title": "Microbial bile-acid metabolism regulates metabolic aging through FXR and TGR5",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Age-related shifts in microbial bile-acid transformation causally alter FXR and TGR5 signalling, contributing to metabolic dysfunction and inflammation, and restoring bile-acid profiles will improve host metabolism.",
+  "mechanism": "Gut bacteria deconjugate and convert primary bile acids to secondary forms that signal through FXR and TGR5 in liver, gut, adipose and immune cells. These pathways regulate glucose, lipids, energy expenditure, barrier function and inflammation. Dysbiosis can distort bile-acid pools with age and disease. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Animal studies show bile-acid signalling manipulation alters metabolism, longevity pathways and inflammation. Human studies associate bile-acid profiles with metabolic disease and microbiome composition. Causal trials targeting microbial bile-acid metabolism for aging outcomes are lacking. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "Bile acids are also detergents and potential carcinogens at high concentrations. FXR and TGR5 effects are tissue-specific and sometimes opposing, making systemic manipulation unpredictable. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "Secondary bile-acid profile predicts insulin resistance",
+   "Restoring microbial conversion normalises FXR/TGR5 signalling",
+   "Metabolic benefit tracks bile-acid change, not diversity alone"
+  ],
+  "experiment": "Profile bile acids and metagenomic bile-acid genes longitudinally in older adults, then test defined consortia or bile-acid modulators versus placebo. Measure glucose, lipids, liver fat, inflammation and safety, with animal tissue-specific receptor knockouts for mechanism. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Bile-acid pool composition",
+   "FXR/TGR5 signalling markers",
+   "Glucose, lipid and liver outcomes"
+  ],
+  "falsification": "If normalising bile-acid profiles does not improve metabolic or inflammatory endpoints, the hypothesis is falsified.",
+  "risks": "Bile-acid manipulation can cause diarrhoea, liver injury, gallstones or altered drug metabolism. Long-term cancer risk requires monitoring. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "C — animal/cell causal",
+  "references": [
+   "Wahlström et al., 2016, Cell Metabolism, Intestinal crosstalk between bile acids and microbiota and its impact on host metabolism",
+   "Ridlon et al., 2016, Journal of Lipid Research, Consequences of bile salt biotransformations by intestinal bacteria",
+   "Fiorucci et al., 2018, Trends in Molecular Medicine, Bile acid-activated receptors regulate innate immunity"
+  ]
+ },
+ {
+  "id": 119,
+  "slug": "probiotic-strain-specificity",
+  "title": "Probiotic benefits in aging are strain-, dose- and context-specific",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Specific probiotic strains, at verified viable doses, causally improve defined aging-related endpoints such as infection resistance or inflammation, while generic multi-strain claims without strain evidence will fail.",
+  "mechanism": "Probiotic effects depend on strain genetics, survival through stomach acid, transient metabolic activity and immune interactions. Most strains do not permanently colonise. Benefits for antibiotic-associated diarrhoea or specific infections cannot be extrapolated to frailty, cognition or lifespan. This mechanism predicts measurable intermediates rather than vague global rejuvenation, allowing each causal step to be tested, quantified and potentially refuted in relevant tissues.",
+  "evidence": "Human randomised trials support certain strains for particular indications, including some respiratory or gastrointestinal outcomes, with heterogeneous quality. Trials in older adults show modest immune or infection effects for selected strains. Evidence for broad anti-aging benefit is insufficient. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults.",
+  "counterevidence": "Product viability, dose and labelling vary, and publication bias is substantial. Effects disappear after cessation for many strains, and immunocompromised hosts face infection risk. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit.",
+  "predictions": [
+   "Verified strain and dose predict trial success",
+   "Benefit is endpoint-specific, not global rejuvenation",
+   "Engraftment or metabolite change mediates response"
+  ],
+  "experiment": "Conduct placebo-controlled trials of single characterised strains with verified viability in older adults, pre-registering one primary endpoint such as respiratory infection incidence. Measure strain recovery, metabolites, immune markers, function and serious adverse events. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone.",
+  "endpoints": [
+   "Strain recovery and viability",
+   "Pre-registered clinical endpoint",
+   "Infection and serious adverse events"
+  ],
+  "falsification": "If a verified strain does not improve its pre-registered endpoint versus placebo, claims for that strain and indication are falsified.",
+  "risks": "Probiotics can cause bacteraemia or fungaemia in vulnerable hosts, transfer resistance genes and delay effective treatment if overclaimed. Quality control is essential. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "A — human causal",
+  "references": [
+   "Hempel et al., 2012, JAMA, Safety of probiotics used to reduce risk and prevent or treat disease",
+   "Sanders et al., 2019, Nature Reviews Gastroenterology & Hepatology, Probiotics and prebiotics in intestinal health and disease",
+   "McFarland et al., 2018, Frontiers in Microbiology, Strain-specificity and disease-specificity of probiotic efficacy"
+  ]
+ },
+ {
+  "id": 120,
+  "slug": "microbial-metabolite-tmao",
+  "title": "Microbial TMAO production links diet, kidney function and cardiovascular aging",
+  "domain": "Microbiome & Gut Barrier",
+  "hypothesis": "Gut microbial production of trimethylamine, converted to TMAO in liver, causally contributes to cardiovascular and kidney aging in susceptible hosts, and reducing TMA production will lower risk markers.",
+  "mechanism": "Gut bacteria convert dietary choline, carnitine and related nutrients to trimethylamine. Hepatic FMO3 oxidises it to TMAO, which may promote platelet reactivity, endothelial dysfunction, foam-cell formation and renal fibrosis. Kidney impairment reduces TMAO clearance, amplifying exposure with age. The pathway interacts with nutrient sensing, stress responses and tissue-specific reserve, so effect size should vary by age, sex, genotype, disease burden and environmental exposure.",
+  "evidence": "Human cohorts associate higher TMAO with cardiovascular events, mortality and kidney disease. Animal studies show dietary precursors and microbial TMA production accelerate atherosclerosis, reversible by pathway inhibition. Human causal trials lowering TMAO to improve outcomes are lacking. Replication across cohorts, orthogonal assays and pre-registered analyses is required before treating these associations as dependable foundations for intervention in older adults. Human evidence must be separated from animal and cell findings, because dose, lifespan, tissue access and confounding differ substantially across those systems and study designs.",
+  "counterevidence": "TMAO also rises with fish intake, which is generally associated with cardiovascular benefit, and with reduced kidney clearance, creating confounding. FMO3 genetics and diet quality complicate interpretation. Effect heterogeneity across tissues, sexes and disease states further limits any universal claim about aging mechanisms or expected intervention benefit. Alternative explanations, compensatory pathways and measurement artefacts therefore remain plausible and must be excluded by design rather than dismissed by narrative plausibility alone.",
+  "predictions": [
+   "TMA production capacity predicts TMAO better than diet alone",
+   "Inhibiting microbial TMA formation lowers platelet reactivity",
+   "Benefit concentrates in high producers with impaired clearance"
+  ],
+  "experiment": "Stratify older adults by microbial TMA-production capacity and kidney function, then randomise to dietary precursor reduction, microbial pathway inhibitor or placebo. Measure TMAO, platelet function, endothelial markers, kidney progression and clinical events. Sample size should be powered for functional endpoints, not only biomarkers, and analyses should test mediation through the proposed mechanism rather than association alone. Randomisation, blinding, appropriate negative and positive controls, pre-registered primary endpoints and independent replication are essential, with sex, age and comorbidity reported transparently.",
+  "endpoints": [
+   "Microbial TMA production and plasma TMAO",
+   "Platelet and endothelial function",
+   "Cardiovascular and kidney outcomes"
+  ],
+  "falsification": "If lowering TMAO does not improve vascular or kidney endpoints versus control, causal claims are falsified for that population.",
+  "risks": "Restricting choline or carnitine may cause nutrient deficiency. Pathway inhibitors may disturb microbiota, liver metabolism or drug handling. Regulatory oversight, informed consent and exclusion of high-risk participants are necessary before any experimental use beyond controlled research settings. Translation requires staged safety evaluation, biomarker-guided selection, stopping rules and long-term follow-up, because benefits on surrogate markers may not outweigh harms in frail populations.",
+  "evidence_grade": "B — human observational + animal causal",
+  "references": [
+   "Tang et al., 2013, New England Journal of Medicine, Intestinal microbial metabolism of phosphatidylcholine and cardiovascular risk",
+   "Wang et al., 2011, Nature, Gut flora metabolism of phosphatidylcholine promotes cardiovascular disease",
+   "Koeth et al., 2013, Nature Medicine, Intestinal microbiota metabolism of L-carnitine, a nutrient in red meat, promotes atherosclerosis"
+  ]
+ }
+]
